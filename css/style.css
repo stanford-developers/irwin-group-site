@@ -7,7 +7,7 @@
   --accent-hover: #1f4268;
   --ink: #1e2126;           /* headings */
   --ink-2: #34383f;         /* body text */
-  --muted: #6a7078;         /* secondary text */
+  --muted: #5d636b;         /* secondary text (AA contrast on all backgrounds) */
   --line: #dcdcd6;          /* thin rules */
   --bg: #f4f4f0;            /* page background: soft off-white */
   --bg-soft: #e9e9e4;       /* cards, placeholders */
@@ -723,3 +723,91 @@ figure.fig-sm img { max-width: 420px; width: 100%; }
 /* Research-page slideshows (RQU + Scanning SQUID): larger */
 .mss-stage, .mss-meta { max-width: 1080px; }
 .alum-name a { color: var(--ink); } .alum-name a:hover { color: var(--accent); }
+
+/* =========================================================
+   Stanford Minimum Web Standards (MinWeb) + accessibility
+   ========================================================= */
+
+/* Skip link: hidden until focused with the keyboard */
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 1000;
+  background: #fff; color: #000; padding: 10px 16px; border-radius: 4px;
+  font-weight: 600; text-decoration: underline; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+.skip-link:focus { top: 12px; }
+main:focus { outline: none; }
+
+/* Stanford Identity Bar (black) */
+.su-brand-bar { background: #181d1c; padding: 7px 0 5px; }
+.su-brand-bar__logo {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600;
+  font-size: 1.12rem; line-height: 1; color: #fff; letter-spacing: .01em; text-decoration: none;
+}
+.su-brand-bar__logo:hover, .su-brand-bar__logo:focus { color: #fff; text-decoration: underline; }
+.site-header { border-top: none; }
+
+/* Stanford Global Footer (black) */
+.su-global-footer { background: #181d1c; color: #fff; padding: 22px 0 20px; font-size: .85rem; line-height: 1.5; }
+.site-footer { margin-top: 40px; }
+.su-gf-inner { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
+.su-gf-logo a {
+  display: inline-block; font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600;
+  font-size: 1.55rem; line-height: 1.05; color: #fff; text-decoration: none;
+}
+.su-gf-logo a:hover, .su-gf-logo a:focus { color: #fff; text-decoration: underline; }
+.su-gf-content { flex: 1; min-width: 240px; }
+.su-gf-content ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.su-gf-main { font-size: 1.02rem; margin-bottom: 4px !important; }
+.su-gf-content a { color: #fff; text-decoration: none; }
+.su-gf-content a:hover, .su-gf-content a:focus { color: #fff; text-decoration: underline; }
+.su-gf-copyright { margin: 6px 0 0; color: #fff; }
+@media (max-width: 620px) { .su-gf-inner { gap: 14px; } .su-gf-logo a { font-size: 1.3rem; } }
+
+/* Visible keyboard focus on everything interactive */
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible, .card:focus-visible {
+  outline: 3px solid #4b9be0; outline-offset: 2px; border-radius: 3px;
+}
+.site-header a:focus-visible, .site-footer a:focus-visible, .su-global-footer a:focus-visible, .su-brand-bar a:focus-visible { outline-color: #fff; }
+
+/* Links inside text are underlined (not distinguished by color alone) */
+main p a, main li a, .news-body a, .nc-text a, .callout a, figcaption a, .contact-body a:not(.contact-cta),
+.plinks a, .links a, .breadcrumb a, .subnav a, .section-head a, .site-footer a, .alum-name a, .ap-note a {
+  text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px;
+}
+/* ...except buttons, tags, cards and menus */
+main .tag, main .card, main .contact-cta, .nav-links a, .sub a, .su-gf-content a, .awards-list a,
+.pubs .title a, main a.person, .person h3 a { text-decoration: none; }
+.pubs .title a:hover, .awards-list a:hover { text-decoration: underline; }
+
+/* Mobile menu button (replaces the checkbox toggle) */
+.nav-burger { background: none; border: 0; padding: 6px 8px; line-height: 1; }
+@media (max-width: 1020px) { .nav.open .nav-links { display: flex; } }
+
+/* Slideshow controls: pause button + higher-contrast dots */
+.ss-controls { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 12px; }
+.ss-controls .ss-dots { margin-top: 0; }
+.ss-pause {
+  font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; padding: 4px 12px; border-radius: 999px;
+  color: #fff; background: rgba(0,0,0,.35); border: 1px solid rgba(255,255,255,.6);
+}
+.ss-pause:hover { background: rgba(0,0,0,.55); }
+.ss-dots button { background: #8a8f96; }
+.ss-stage .ss-dots button { background: rgba(255,255,255,.55); }
+.mss-dots button { background: #8a8f96; }
+.mss-dots button.on { background: var(--ink); }
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Research banner: darker band behind the title so the text stays readable over the CMB map */
+.page-research .photo-head::before { background: linear-gradient(180deg, rgba(14,16,20,.10) 0%, rgba(14,16,20,.55) 55%, rgba(14,16,20,.82) 100%); }
+.photo-head h1, .photo-head p, .photo-head .breadcrumb { text-shadow: 0 1px 3px rgba(0,0,0,.6), 0 2px 14px rgba(0,0,0,.45); }
+@media (max-width: 620px) { .page-research .photo-head::before { background: rgba(14,16,20,.62); } }
+
+/* Pictures slideshow on phones: frame follows the photo shape instead of a tall empty box */
+@media (max-width: 620px) { .ss-stage .slideshow { height: auto; aspect-ratio: 4/3; } }
+
+/* Contact email button wraps cleanly on phones */
+.contact-cta { word-break: normal; overflow-wrap: anywhere; }

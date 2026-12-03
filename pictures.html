@@ -3,21 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pictures | Irwin Group</title>
-  <meta name="description" content="Irwin Group photos.">
+  <title>Pictures | Irwin Group | Stanford University</title>
+  <meta name="description" content="Photos from the Irwin Group: lab work, group outings, and events.">
+  <link rel="canonical" href="https://irwinlab.stanford.edu/pictures.html">
+  <meta name="theme-color" content="#2a2f36">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Irwin Group, Stanford University">
+  <meta property="og:title" content="Pictures | Irwin Group">
+  <meta property="og:description" content="Photos from the Irwin Group: lab work, group outings, and events.">
+  <meta property="og:url" content="https://irwinlab.stanford.edu/pictures.html">
+  <meta property="og:image" content="https://irwinlab.stanford.edu/images/home.jpg">
+  <meta property="og:image:alt" content="Members of the Irwin Group at Stanford University">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page-pictures">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== STANFORD IDENTITY BAR (required on stanford.edu sites) ===== -->
+  <div class="su-brand-bar">
+    <div class="container"><a class="su-brand-bar__logo" href="https://www.stanford.edu">Stanford University</a></div>
+  </div>
 
   <!-- ===== HEADER (same on every page) ===== -->
   <header class="site-header">
-    <nav class="container nav">
+    <nav class="container nav" aria-label="Main">
       <a class="brand" href="index.html"><strong>Irwin Group</strong><small>Quantum Measurement for Fundamental Physics</small></a>
-      <input type="checkbox" id="nav-toggle">
-      <label for="nav-toggle" class="nav-burger" aria-label="Menu">&#9776;</label>
-      <ul class="nav-links">
+      <button type="button" class="nav-burger" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-links" id="site-nav">
         <li class="has-sub"><a href="research.html">Research</a>
           <ul class="sub">
             <li><a href="research-dmradio.html">Dark Matter Radio</a></li>
@@ -29,13 +48,13 @@
         <li><a href="people.html">People</a></li>
         <li><a href="publications.html">Publications</a></li>
         <li><a href="news.html">News</a></li>
-        <li><a href="pictures.html" class="active">Pictures</a></li>
+        <li><a href="pictures.html" class="active" aria-current="page">Pictures</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="ss-stage">
       <div class="ss-bg" id="ss-bg"></div>
       <div class="container">
@@ -81,11 +100,11 @@
             <figcaption>Opening up the DMRadio-50L cryostat after the first magnet cooldown 2026</figcaption>
           </figure>
           </div>
-          <button class="ss-btn prev" aria-label="Previous photo">&#8249;</button>
-          <button class="ss-btn next" aria-label="Next photo">&#8250;</button>
+          <button type="button" class="ss-btn prev" aria-label="Previous photo">&#8249;</button>
+          <button type="button" class="ss-btn next" aria-label="Next photo">&#8250;</button>
         </div>
-        <div class="ss-meta"><span class="ss-caption"></span><span class="ss-count"></span></div>
-        <div class="ss-dots"></div>
+        <div class="ss-meta"><span class="ss-caption" aria-live="polite"></span><span class="ss-count"></span></div>
+        <div class="ss-controls"><button type="button" class="ss-pause" aria-pressed="false">Pause</button><div class="ss-dots"></div></div>
       </div>
     </section>
 
@@ -97,13 +116,23 @@
       var cap = document.querySelector(".ss-caption");
       var count = document.querySelector(".ss-count");
       var AUTO_MS = 6000;   /* auto-advance every 6 s; set to 0 to turn off */
-      var i = 0, timer = null;
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) AUTO_MS = 0;
+      var i = 0, timer = null, paused = false;
+      var pauseBtn = document.querySelector(".ss-pause");
+      if (!AUTO_MS) { paused = true; pauseBtn.textContent = "Play"; pauseBtn.setAttribute("aria-pressed", "true"); }
+      pauseBtn.onclick = function () {
+        paused = !paused;
+        pauseBtn.textContent = paused ? "Play" : "Pause";
+        pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
+        if (paused) { if (timer) clearInterval(timer); } else { if (!AUTO_MS) AUTO_MS = 6000; restart(); }
+      };
 
       slides.forEach(function (s, n) {
         var img = s.querySelector("img");
         img.onerror = function () { s.classList.add("missing"); };
         if (img.complete && img.naturalWidth === 0) s.classList.add("missing");
         var d = document.createElement("button");
+        d.type = "button";
         d.setAttribute("aria-label", "Show photo " + (n + 1));
         d.onclick = function () { go(n); restart(); };
         dotsBox.appendChild(d);
@@ -123,7 +152,7 @@
       }
       function restart() {
         if (timer) clearInterval(timer);
-        if (AUTO_MS) timer = setInterval(function () { go(i + 1); }, AUTO_MS);
+        if (AUTO_MS && !paused) timer = setInterval(function () { go(i + 1); }, AUTO_MS);
       }
       root.querySelector(".prev").onclick = function () { go(i - 1); restart(); };
       root.querySelector(".next").onclick = function () { go(i + 1); restart(); };
@@ -146,19 +175,54 @@
     </script>
   </main>
 
-  <!-- ===== FOOTER (same on every page) ===== -->
+  <!-- ===== GROUP FOOTER (same on every page) ===== -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
         Irwin Group &middot; Quantum Measurement for Fundamental Physics<br>
-        Department of Physics, Stanford University · SLAC National Accelerator Laboratory
+        Department of Physics, Stanford University &middot; SLAC National Accelerator Laboratory
       </div>
       <div>
         <a href="mailto:irwin-group-interest@lists.stanford.edu">irwin-group-interest@lists.stanford.edu</a><br>
-        &copy; 2026 Irwin Group
+        <a href="contact.html">Contact us</a>
       </div>
     </div>
   </footer>
+  <!-- ===== STANFORD GLOBAL FOOTER (required on stanford.edu sites; do not edit) ===== -->
+  <div class="su-global-footer">
+    <div class="container su-gf-inner">
+      <div class="su-gf-logo"><a href="https://www.stanford.edu">Stanford<br>University</a></div>
+      <div class="su-gf-content">
+        <nav aria-label="Stanford University global links">
+          <ul class="su-gf-main">
+            <li><a href="https://www.stanford.edu">Stanford Home</a></li>
+            <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
+            <li><a href="https://www.stanford.edu/search/">Search Stanford</a></li>
+            <li><a href="https://emergency.stanford.edu">Emergency Info</a></li>
+          </ul>
+          <ul class="su-gf-policy">
+            <li><a href="https://www.stanford.edu/site/terms/" title="Terms of use for sites">Terms of Use</a></li>
+            <li><a href="https://www.stanford.edu/site/privacy/" title="Privacy and cookie policy">Privacy</a></li>
+            <li><a href="https://uit.stanford.edu/security/copyright-infringement" title="Report alleged copyright infringement">Copyright</a></li>
+            <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4" title="Ownership and use of Stanford trademarks and images">Trademarks</a></li>
+            <li><a href="https://bulletin.stanford.edu/academic-polices/student-conduct-and-policies/non-discrimination" title="Non-discrimination policy">Non-Discrimination</a></li>
+            <li><a href="https://www.stanford.edu/site/accessibility" title="Report web accessibility issues">Accessibility</a></li>
+          </ul>
+        </nav>
+        <p class="su-gf-copyright">&copy; Stanford University. Stanford, California 94305.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var b = document.querySelector(".nav-burger"), n = document.querySelector(".nav");
+      if (!b) return;
+      b.addEventListener("click", function () {
+        var open = n.classList.toggle("open");
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    })();
+  </script>
 
 </body>
 </html>

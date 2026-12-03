@@ -3,24 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dark Matter Radio | Irwin Group</title>
-  <meta name="description" content="The DMRadio search for axion dark matter.">
+  <title>Dark Matter Radio | Irwin Group | Stanford University</title>
+  <meta name="description" content="DMRadio uses tunable superconducting resonators and quantum sensors to search for axion dark matter, including DMRadio-50L at Stanford, DMRadio-Core, and DMRadio-GUT.">
+  <link rel="canonical" href="https://irwinlab.stanford.edu/research-dmradio.html">
+  <meta name="theme-color" content="#2a2f36">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Irwin Group, Stanford University">
+  <meta property="og:title" content="Dark Matter Radio | Irwin Group">
+  <meta property="og:description" content="DMRadio uses tunable superconducting resonators and quantum sensors to search for axion dark matter, including DMRadio-50L at Stanford, DMRadio-Core, and DMRadio-GUT.">
+  <meta property="og:url" content="https://irwinlab.stanford.edu/research-dmradio.html">
+  <meta property="og:image" content="https://irwinlab.stanford.edu/images/home.jpg">
+  <meta property="og:image:alt" content="Members of the Irwin Group at Stanford University">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page-research-dmradio">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ===== STANFORD IDENTITY BAR (required on stanford.edu sites) ===== -->
+  <div class="su-brand-bar">
+    <div class="container"><a class="su-brand-bar__logo" href="https://www.stanford.edu">Stanford University</a></div>
+  </div>
 
   <!-- ===== HEADER (same on every page) ===== -->
   <header class="site-header">
-    <nav class="container nav">
+    <nav class="container nav" aria-label="Main">
       <a class="brand" href="index.html"><strong>Irwin Group</strong><small>Quantum Measurement for Fundamental Physics</small></a>
-      <input type="checkbox" id="nav-toggle">
-      <label for="nav-toggle" class="nav-burger" aria-label="Menu">&#9776;</label>
-      <ul class="nav-links">
-        <li class="has-sub"><a href="research.html" class="active">Research</a>
+      <button type="button" class="nav-burger" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span aria-hidden="true">&#9776;</span></button>
+      <ul class="nav-links" id="site-nav">
+        <li class="has-sub"><a href="research.html" class="active" aria-current="page">Research</a>
           <ul class="sub">
-            <li><a href="research-dmradio.html" class="active">Dark Matter Radio</a></li>
+            <li><a href="research-dmradio.html" class="active" aria-current="page">Dark Matter Radio</a></li>
             <li><a href="research-rqu.html">Radio-frequency Quantum Upconverters</a></li>
             <li><a href="research-squid-noise.html">Quantum Backaction and Correlated Noise</a></li>
             <li><a href="research-scanning-squid.html">Scanning SQUID Microscopy</a></li>
@@ -35,7 +54,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <!-- Banner photo: save as images/banners/dmradio-page.jpg -->
     <section class="page-head photo-head"><img class="banner-bg" src="images/banners/dmradio-page.jpg" alt="" style="object-position:center 78%" onerror="this.remove()"><div class="container"><div class="breadcrumb"><a href="research.html">Research</a> /</div><h1>Dark Matter Radio</h1></div></section>
     <section>
@@ -49,26 +68,59 @@
         <p><strong>DMRadio-50L</strong>, located in Stanford&rsquo;s Physics and Astrophysics Building, searches at 5&nbsp;kHz&ndash;5&nbsp;MHz, corresponding to axion masses of about 20&nbsp;peV/c&sup2;&ndash;20&nbsp;neV/c&sup2;. A superconducting sheath around a 1&nbsp;T, 50-liter toroidal magnet couples the axion signal to a tunable, high-Q superconducting LC resonator, and a custom hybrid cryogenic system cools the detector to 50&nbsp;mK to suppress thermal noise. Initial readout uses dc SQUIDs; later runs will test quantum sensors designed to surpass the Standard Quantum Limit, including <a href="research-rqu.html">Radio-frequency Quantum Upconverters</a>.</p>
         <p><strong>DMRadio-Core</strong> is a proposed experiment targeting QCD axions at 70&ndash;140&nbsp;MHz (about 290&ndash;580&nbsp;neV/c&sup2;), with possible extensions to 30&ndash;200&nbsp;MHz. It uses a narrow-bore, segmented solenoid with superconducting pickups in the low-field region outside the magnet. Separating the pickups from the magnet bore gives sensitivity comparable to the previously proposed DMRadio-m&sup3; with roughly one-tenth the stored magnetic energy, offering both a near-term QCD axion search and a scalable magnet design for DMRadio-GUT.</p>
         <p><strong>DMRadio-GUT</strong> is a proposed future experiment targeting QCD axions tied to physics near the grand unification scale. It plans to search at 100&nbsp;kHz&ndash;30&nbsp;MHz (about 0.4&ndash;120&nbsp;neV/c&sup2;), with sensitivity reaching the axion&ndash;photon couplings predicted by the DFSZ model. These low masses probe energy scales far beyond the reach of accelerators. Reaching this sensitivity will require strong magnets, high-Q resonators, and quantum readout beyond the Standard Quantum Limit; DMRadio-50L&rsquo;s sensor development and DMRadio-Core&rsquo;s magnet geometry provide a staged path toward this.</p>
-        <!-- TODO: replace # with the DMRadio collaboration website URL -->
-        <p class="callout">For more information about the experiments, collaboration, and latest developments, visit the <a href="#">DMRadio collaboration website</a>.</p>
         <div class="subnav"><a href="research.html">&larr; All research</a><a href="research-rqu.html">Radio-frequency Quantum Upconverters &rarr;</a></div>
       </div>
     </section>
   </main>
 
-  <!-- ===== FOOTER (same on every page) ===== -->
+  <!-- ===== GROUP FOOTER (same on every page) ===== -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
         Irwin Group &middot; Quantum Measurement for Fundamental Physics<br>
-        Department of Physics, Stanford University · SLAC National Accelerator Laboratory
+        Department of Physics, Stanford University &middot; SLAC National Accelerator Laboratory
       </div>
       <div>
         <a href="mailto:irwin-group-interest@lists.stanford.edu">irwin-group-interest@lists.stanford.edu</a><br>
-        &copy; 2026 Irwin Group
+        <a href="contact.html">Contact us</a>
       </div>
     </div>
   </footer>
+  <!-- ===== STANFORD GLOBAL FOOTER (required on stanford.edu sites; do not edit) ===== -->
+  <div class="su-global-footer">
+    <div class="container su-gf-inner">
+      <div class="su-gf-logo"><a href="https://www.stanford.edu">Stanford<br>University</a></div>
+      <div class="su-gf-content">
+        <nav aria-label="Stanford University global links">
+          <ul class="su-gf-main">
+            <li><a href="https://www.stanford.edu">Stanford Home</a></li>
+            <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
+            <li><a href="https://www.stanford.edu/search/">Search Stanford</a></li>
+            <li><a href="https://emergency.stanford.edu">Emergency Info</a></li>
+          </ul>
+          <ul class="su-gf-policy">
+            <li><a href="https://www.stanford.edu/site/terms/" title="Terms of use for sites">Terms of Use</a></li>
+            <li><a href="https://www.stanford.edu/site/privacy/" title="Privacy and cookie policy">Privacy</a></li>
+            <li><a href="https://uit.stanford.edu/security/copyright-infringement" title="Report alleged copyright infringement">Copyright</a></li>
+            <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4" title="Ownership and use of Stanford trademarks and images">Trademarks</a></li>
+            <li><a href="https://bulletin.stanford.edu/academic-polices/student-conduct-and-policies/non-discrimination" title="Non-discrimination policy">Non-Discrimination</a></li>
+            <li><a href="https://www.stanford.edu/site/accessibility" title="Report web accessibility issues">Accessibility</a></li>
+          </ul>
+        </nav>
+        <p class="su-gf-copyright">&copy; Stanford University. Stanford, California 94305.</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var b = document.querySelector(".nav-burger"), n = document.querySelector(".nav");
+      if (!b) return;
+      b.addEventListener("click", function () {
+        var open = n.classList.toggle("open");
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    })();
+  </script>
 
 </body>
 </html>
