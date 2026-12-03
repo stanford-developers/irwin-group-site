@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radio-frequency Quantum Upconverters | Irwin Group</title>
+  <meta name="description" content="Radio-frequency Quantum Upconverters (RQUs).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-research-rqu">
+
+  <!-- ===== HEADER (same on every page) ===== -->
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="index.html"><strong>Irwin Group</strong><small>Quantum Measurement for Fundamental Physics</small></a>
+      <input type="checkbox" id="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Menu">&#9776;</label>
+      <ul class="nav-links">
+        <li class="has-sub"><a href="research.html" class="active">Research</a>
+          <ul class="sub">
+            <li><a href="research-dmradio.html">Dark Matter Radio</a></li>
+            <li><a href="research-rqu.html" class="active">Radio-frequency Quantum Upconverters</a></li>
+            <li><a href="research-squid-noise.html">Quantum Backaction and Correlated Noise</a></li>
+            <li><a href="research-scanning-squid.html">Scanning SQUID Microscopy</a></li>
+          </ul>
+        </li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="pictures.html">Pictures</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Banner photo: save as images/banners/rqu.jpg -->
+    <section class="page-head photo-head"><img class="banner-bg" src="images/banners/rqu.jpg" alt="" style="object-position:center 50%" onerror="this.remove()"><div class="container"><div class="breadcrumb"><a href="research.html">Research</a> /</div><h1>Radio-frequency Quantum Upconverters</h1></div></section>
+    <section>
+      <div class="container article">
+        <p>Many experiments searching for physics beyond the Standard Model, including <a href="research-dmradio.html">DMRadio</a>, have reached the point where quantum noise limits their sensitivity. Improving them further requires quantum sensing techniques that reach, and ultimately surpass, the Standard Quantum Limit (SQL) of measurement.</p>
+        <p>The Irwin Group focuses on quantum sensing of electromagnetic signals in the VHF band (below 300 MHz), the frequency range of the axions targeted by DMRadio. We develop new quantum sensors, such as the Radio-frequency Quantum Upconverter (RQU), and use them to carry out quantum measurement protocols like backaction evasion for more sensitive searches for new physics.</p>
+        <p>Established quantum metrology techniques such as photon counting and squeezing already enable sensitivity beyond the SQL, but mostly at GHz frequencies. At MHz frequencies, thermal noise dominates on resonance, so the benefit of beyond-SQL readout appears when detuned from resonance, where amplifier noise sets the sensitivity. Reducing amplifier noise below the SQL widens the bandwidth over which a search is sensitive, enabling faster scans. The RQU is designed to overcome this. It embeds a network of Josephson junctions in a superconducting microwave resonator and uses their nonlinearity to upconvert MHz signals to GHz frequencies, where well-established quantum measurement protocols can be applied. This brings beyond-SQL sensitivity within reach in the VHF band.</p>
+        <p>We are currently optimizing the fabrication of our RQUs and using them to demonstrate quantum protocols such as backaction evasion. Next, we plan to build optimized devices with improved coupling and sensitivity, with the goal of integrating them into the DMRadio readout.</p>
+        <div class="mini-ss">
+          <div class="mss-stage">
+            <figure class="mslide"><img src="images/rqu-gallery/rqu-2.jpg" alt="RQU wafer develop process"><figcaption>RQU wafer develop process</figcaption></figure>
+            <figure class="mslide show-bottom-left"><img src="images/rqu-gallery/rqu-sem.jpg" alt="SEM image of an Al-AlOx-Al Josephson junction in the RQU"><figcaption>SEM image of Al-AlO<sub>x</sub>-Al Josephson junction in the RQU</figcaption></figure>
+            <figure class="mslide"><img src="images/rqu-gallery/rqu-3.jpg" alt="Lesker SIS tool in the SLAC Superconducting Quantum Foundry"><figcaption>Lesker SIS tool, SLAC Superconducting Quantum Foundry (SSQF)</figcaption></figure>
+            <figure class="mslide"><img src="images/rqu-gallery/rqu-1.jpg" alt="Packaged RQU chip"><figcaption>Packaged RQU chip</figcaption></figure>
+            <figure class="mslide show-bottom-left"><img src="images/rqu-device.jpg" alt="Josephson junction network at the heart of the RQU"><figcaption>Josephson junction network at the heart of the RQU, which is embedded in a microwave resonator</figcaption></figure>
+            <button class="ss-btn prev" aria-label="Previous photo">&#8249;</button>
+            <button class="ss-btn next" aria-label="Next photo">&#8250;</button>
+          </div>
+          <div class="mss-meta"><span class="mss-caption"></span><span class="mss-dots"></span></div>
+        </div>
+        <script>
+        document.querySelectorAll(".mini-ss").forEach(function (root) {
+          var slides = Array.prototype.slice.call(root.querySelectorAll(".mslide"));
+          var cap = root.querySelector(".mss-caption"), dotsBox = root.querySelector(".mss-dots");
+          var i = 0, dots = [];
+          slides.forEach(function (s, k) {
+            var d = document.createElement("button");
+            d.setAttribute("aria-label", "Show photo " + (k + 1));
+            d.onclick = function () { go(k); };
+            dotsBox.appendChild(d); dots.push(d);
+          });
+          function go(n) {
+            i = (n + slides.length) % slides.length;
+            slides.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+            var fc = slides[i].querySelector("figcaption");
+            if (cap) cap.textContent = fc ? fc.textContent : "";
+            dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+          }
+          root.querySelector(".prev").onclick = function () { go(i - 1); };
+          root.querySelector(".next").onclick = function () { go(i + 1); };
+          go(0);
+        });
+        </script>
+        <div class="subnav"><a href="research-dmradio.html">&larr; Dark Matter Radio</a><a href="research-squid-noise.html">Quantum Backaction and Correlated Noise &rarr;</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        Irwin Group &middot; Quantum Measurement for Fundamental Physics<br>
+        Department of Physics, Stanford University · SLAC National Accelerator Laboratory
+      </div>
+      <div>
+        <a href="mailto:irwin-group-interest@lists.stanford.edu">irwin-group-interest@lists.stanford.edu</a><br>
+        &copy; 2026 Irwin Group
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
