@@ -18,17 +18,18 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://www-media.stanford.edu" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261203">
+  <link rel="stylesheet" href="css/style.css?v=20261204">
 </head>
 <body class="page-research-scanning-squid">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- ===== STANFORD IDENTITY BAR (required on stanford.edu sites) ===== -->
-  <div class="su-brand-bar">
-    <div class="container"><a class="su-brand-bar__logo" href="https://www.stanford.edu">Stanford University</a></div>
+  <div id="su-identity" class="su-brand-bar px-20 pt-5 pb-1 sm:px-30 md:px-50 lg:px-30">
+    <a class="logo inline-block text-20 leading-none text-white no-underline hocus:text-white hocus:underline" href="https://www.stanford.edu">Stanford University<span class="sr-only"> (link is external)</span></a>
   </div>
 
   <!-- ===== HEADER (same on every page) ===== -->
@@ -104,7 +105,7 @@
   </main>
 
   <!-- ===== GROUP FOOTER (same on every page) ===== -->
-  <footer class="site-footer">
+  <div class="site-footer">
     <div class="container footer-grid">
       <div>
         Irwin Group &middot; Quantum Measurement for Fundamental Physics<br>
@@ -115,13 +116,13 @@
         <a href="contact.html">Contact us</a>
       </div>
     </div>
-  </footer>
+  </div>
   <!-- ===== STANFORD GLOBAL FOOTER (required on stanford.edu sites; do not edit) ===== -->
-  <div class="su-global-footer">
+  <footer class="su-global-footer">
     <div class="container su-gf-inner">
-      <div class="su-gf-logo"><a href="https://www.stanford.edu">Stanford<br>University</a></div>
+      <div class="su-gf-logo"><a class="logo" href="https://www.stanford.edu">Stanford<br>University<span class="sr-only"> (link is external)</span></a></div>
       <div class="su-gf-content">
-        <nav aria-label="Stanford University global links">
+        <nav aria-label="global footer menu">
           <ul class="su-gf-main">
             <li><a href="https://www.stanford.edu">Stanford Home</a></li>
             <li><a href="https://visit.stanford.edu/plan/">Maps &amp; Directions</a></li>
@@ -133,14 +134,14 @@
             <li><a href="https://www.stanford.edu/site/privacy/" title="Privacy and cookie policy">Privacy</a></li>
             <li><a href="https://uit.stanford.edu/security/copyright-infringement" title="Report alleged copyright infringement">Copyright</a></li>
             <li><a href="https://adminguide.stanford.edu/chapter-1/subchapter-5/policy-1-5-4" title="Ownership and use of Stanford trademarks and images">Trademarks</a></li>
-            <li><a href="https://bulletin.stanford.edu/academic-polices/student-conduct-and-policies/non-discrimination" title="Non-discrimination policy">Non-Discrimination</a></li>
+            <li><a href="https://studentservices.stanford.edu/more-resources/student-policies/non-academic/non-discrimination" title="Non-discrimination policy">Non-Discrimination</a></li>
             <li><a href="https://www.stanford.edu/site/accessibility" title="Report web accessibility issues">Accessibility</a></li>
           </ul>
         </nav>
-        <p class="su-gf-copyright">&copy; Stanford University. Stanford, California 94305.</p>
+        <p class="su-gf-copyright"><span>&copy; Stanford University.</span> <span>Stanford, California 94305.</span></p>
       </div>
     </div>
-  </div>
+  </footer>
   <script>
     (function () {
       var b = document.querySelector(".nav-burger"), n = document.querySelector(".nav");
