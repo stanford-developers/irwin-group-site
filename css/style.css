@@ -11,7 +11,7 @@
   --line: #dcdcd6;          /* thin rules */
   --bg: #f4f4f0;            /* page background: soft off-white */
   --bg-soft: #e9e9e4;       /* cards, placeholders */
-  --bar: #3d4652;           /* Irwin Group bar + footer (slate gray, lighter than the black Stanford bar) */
+  --bar: #2f3640;           /* Irwin Group bar + footer (slate gray, lighter than the black Stanford bar) */
   --bar-text: #dde0e4;      /* text on the dark bar */
   --bar-muted: #e1e4e8;      /* secondary text on the slate bar (AA+ contrast) */
   --red: #b5302a;           /* red highlight (years, awards, hover accents) */
@@ -738,30 +738,19 @@ figure.fig-sm img { max-width: 420px; width: 100%; }
 main:focus { outline: none; }
 
 /* Stanford Identity Bar (black) */
-.su-brand-bar { background: #181d1c; padding: 7px 0 5px; }
-.su-brand-bar__logo {
-  font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600;
-  font-size: 1.12rem; line-height: 1; color: #fff; letter-spacing: .01em; text-decoration: none;
-}
-.su-brand-bar__logo:hover, .su-brand-bar__logo:focus { color: #fff; text-decoration: underline; }
 .site-header { border-top: none; }
 
 /* Stanford Global Footer (black) */
 .su-global-footer { background: #181d1c; color: #fff; padding: 22px 0 20px; font-size: .85rem; line-height: 1.5; }
 .site-footer { margin-top: 40px; }
 .su-gf-inner { display: flex; gap: 32px; align-items: flex-start; flex-wrap: wrap; }
-.su-gf-logo a {
-  display: inline-block; font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600;
-  font-size: 1.55rem; line-height: 1.05; color: #fff; text-decoration: none;
-}
-.su-gf-logo a:hover, .su-gf-logo a:focus { color: #fff; text-decoration: underline; }
 .su-gf-content { flex: 1; min-width: 240px; }
 .su-gf-content ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; }
 .su-gf-main { font-size: 1.02rem; margin-bottom: 4px !important; }
 .su-gf-content a { color: #fff; text-decoration: none; }
 .su-gf-content a:hover, .su-gf-content a:focus { color: #fff; text-decoration: underline; }
 .su-gf-copyright { margin: 6px 0 0; color: #fff; }
-@media (max-width: 620px) { .su-gf-inner { gap: 14px; } .su-gf-logo a { font-size: 1.3rem; } }
+@media (max-width: 620px) { .su-gf-inner { gap: 14px; } }
 
 /* Visible keyboard focus on everything interactive */
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible, .card:focus-visible {
@@ -852,7 +841,7 @@ main .tag, main .card, main .contact-cta, .nav-links a, .sub a, .su-gf-content a
 .hocus\:underline:hover, .hocus\:underline:focus { text-decoration: underline !important; }
 
 /* Global footer: stacked white Stanford logo */
-.su-gf-logo a.logo { font-family: Stanford, "Source Serif 4", Georgia, serif; font-weight: 400;
+.su-gf-logo a.logo { font-family: Stanford, "Source Serif 4", Georgia, Times, "Times New Roman", serif; font-weight: 400;
   font-size: 2.2rem; line-height: .85; color: #fff; text-decoration: none; }
 .su-gf-logo a.logo:hover, .su-gf-logo a.logo:focus { color: #fff; text-decoration: underline; }
 @media (max-width: 620px) { .su-gf-logo a.logo { font-size: 1.9rem; } }
@@ -870,3 +859,8 @@ main .tag, main .card, main .contact-cta, .nav-links a, .sub a, .su-gf-content a
     box-shadow: inset 4px 0 0 #fff !important; }
   .sub a, .nav-links li a { color: #eef0f2; }
 }
+
+/* Identity bar in Stanford Cardinal Red (Decanter default). To go back to black, delete this line. */
+.su-brand-bar.bg-cardinal-red { background: #8c1515; }
+/* Stanford Global Footer in Cardinal Red (Decanter default). To go back to black, delete this line. */
+.su-global-footer { background: #8c1515; }
