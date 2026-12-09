@@ -15,7 +15,7 @@
 "authors": "S. Zhang, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "36 (6)",
+"vol": "36 (6): 2103707",
 "doi": "https://doi.org/10.1109/TASC.2026.3698692",
 "num": 2
 },
@@ -25,7 +25,7 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "113 (12)",
+"vol": "113 (12): 123536",
 "doi": "https://doi.org/10.1103/v8y3-m75b",
 "num": 3
 },
@@ -35,7 +35,7 @@
 "authors": "K. Kornoelje, L. E. Bleem, E. S. Rykoff, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "1004 (1)",
+"vol": "1004 (1): 48",
 "doi": "https://doi.org/10.3847/1538-4357/ae5f7b",
 "num": 4
 },
@@ -55,7 +55,7 @@
 "authors": "S. Raghunathan, P. R. Ade, D. Anbajagane, et al.",
 "venue": "Astrophysical Journal Letters",
 "tag": "ApJL",
-"vol": "1002 (1)",
+"vol": "1002 (1): L22",
 "doi": "https://doi.org/10.3847/2041-8213/ae5c07",
 "num": 6
 },
@@ -65,9 +65,9 @@
 "authors": "I. Abril-Cabezas, S. Adachi, P. Ade, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2026 (04): 051",
 "doi": "https://doi.org/10.1088/1475-7516/2026/04/051",
-"num": 8
+"num": 7
 },
 {
 "year": 2026,
@@ -75,9 +75,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "1000 (2)",
+"vol": "1000 (2): 238",
 "doi": "https://doi.org/10.3847/1538-4357/ae486d",
-"num": 9
+"num": 8
 },
 {
 "year": 2026,
@@ -85,9 +85,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "999 (1)",
+"vol": "999 (1): 89",
 "doi": "https://doi.org/10.3847/1538-4357/ae3e53",
-"num": 10
+"num": 9
 },
 {
 "year": 2026,
@@ -95,9 +95,139 @@
 "authors": "A. R. Polish, P. R. Ade, Z. Ahmed, et al.",
 "venue": "EPJ Web of Conferences",
 "tag": "EPJ Web Conf.",
-"vol": "",
+"vol": "353: 01013",
 "doi": "https://doi.org/10.1051/epjconf/202635301013",
+"num": 10
+},
+{
+"year": 2026,
+"title": "Advanced time-division multiplexed readout chain for the BICEP array 90/150 GHz receiver",
+"authors": "B. Cantrall, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3105310",
 "num": 11
+},
+{
+"year": 2026,
+"title": "Aliased noise characterization and mitigation in BICEP Array 150, 220 and 270GHz time-division multiplexed detectors",
+"authors": "S. Fatigoni, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3105308",
+"num": 12
+},
+{
+"year": 2026,
+"title": "Engineering of titanium transition edge sensor wafers for the BA4-90/150 receiver of BICEP Array",
+"authors": "A. A. Patel, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3104107",
+"num": 13
+},
+{
+"year": 2026,
+"title": "Optical characterization of the BICEP array 150 and 220/270GHz CMB polarimeters in the 2026 season",
+"authors": "M. I. Poza, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3104091",
+"num": 14
+},
+{
+"year": 2026,
+"title": "Optics and broadband antireflection coatings for the BA4-90/150 receiver",
+"authors": "A. R. Polish, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3105361",
+"num": 15
+},
+{
+"year": 2026,
+"title": "Overview and status of BICEP Array's BA4-90/150 CMB polarimeter",
+"authors": "M. A. Petroff, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3105460",
+"num": 16
+},
+{
+"year": 2026,
+"title": "Quantifying the systematic impact of differential beam response on the BICEP CMB polarization data from 2016 through 2024",
+"authors": "B. D. Elwood, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3104013",
+"num": 17
+},
+{
+"year": 2026,
+"title": "Status of BICEP array and integration of the 220/270GHz receiver",
+"authors": "S. Steiger, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "",
+"doi": "https://doi.org/10.1117/12.3104106",
+"num": 18
+},
+{
+"year": 2026,
+"title": "The South Pole Telescope AGN Monitoring Campaign: First Release of SPTpol Bright AGN Light Curves",
+"authors": "J. C. Hood II, P. A. R. Ade, A. J. Anderson, et al.",
+"venue": "Publications of the Astronomical Society of Australia",
+"tag": "PASA",
+"vol": "43: e139",
+"doi": "https://doi.org/10.1017/pasa.2026.10269",
+"num": 19
+},
+{
+"year": 2026,
+"title": "DMRadio-Core: A new approach for GUT-scale axion searches",
+"authors": "V. Ankel, C. Bartram, J. Begin, et al.",
+"venue": "Physical Review D",
+"tag": "Phys. Rev. D",
+"vol": "114 (9): 092004",
+"doi": "https://doi.org/10.1103/rwv6-8hr3",
+"num": 20
+},
+{
+"year": 2026,
+"title": "BICEP/Keck XXII: Analysis of the South Pole Atmosphere for CMB Observations",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2609.02090",
+"doi": "https://arxiv.org/abs/2609.02090",
+"num": 21
+},
+{
+"year": 2026,
+"title": "Controlling instrumental systematics for the BICEP inflation survey",
+"authors": "C. Verg\u00e8s, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2606.13942",
+"doi": "https://arxiv.org/abs/2606.13942",
+"num": 22
+},
+{
+"year": 2026,
+"title": "The Cryogenic System of DMRadio-50L",
+"authors": "V. Ankel, C. Bartram, J. Begin, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2607.05771",
+"doi": "https://arxiv.org/abs/2607.05771",
+"num": 23
 },
 {
 "year": 2025,
@@ -105,9 +235,9 @@
 "authors": "E. Calabrese, J. Hill, H. T. Jense, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2025 (11): 063",
 "doi": "https://doi.org/10.1088/1475-7516/2025/11/063",
-"num": 12
+"num": 24
 },
 {
 "year": 2025,
@@ -115,9 +245,9 @@
 "authors": "S. Naess, Y. Guan, A. J. Duivenvoorden, M. Hasselfield, Y. Wang",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2025 (11): 061",
 "doi": "https://doi.org/10.1088/1475-7516/2025/11/061",
-"num": 13
+"num": 25
 },
 {
 "year": 2025,
@@ -125,9 +255,9 @@
 "authors": "T. Louis, A. La Posta, Z. Atkins, H. T. Jense, Atacama Cosmology Telescope Collaboration",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2025 (11): 062",
 "doi": "https://doi.org/10.1088/1475-7516/2025/11/062",
-"num": 14
+"num": 26
 },
 {
 "year": 2025,
@@ -135,9 +265,9 @@
 "authors": "V. Ankel, C. Bartram, J. Begin, et al.",
 "venue": "Journal of Applied Physics",
 "tag": "J. Appl. Phys.",
-"vol": "138 (9)",
+"vol": "138 (9): 094505",
 "doi": "https://doi.org/10.1063/5.0280831",
-"num": 15
+"num": 27
 },
 {
 "year": 2025,
@@ -145,9 +275,9 @@
 "authors": "A. Alshirawi, V. Ankel, C. Bartram, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "112 (5)",
+"vol": "112 (5): 052001",
 "doi": "https://doi.org/10.1103/bwgd-kxsb",
-"num": 16
+"num": 28
 },
 {
 "year": 2025,
@@ -155,9 +285,9 @@
 "authors": "M. Abitbol, I. Abril-Cabezas, S. Adachi, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2025 (08): 034",
 "doi": "https://doi.org/10.1088/1475-7516/2025/08/034",
-"num": 17
+"num": 29
 },
 {
 "year": 2025,
@@ -165,9 +295,9 @@
 "authors": "A. Braun, C. J. Titus, L. B. Gee, et al.",
 "venue": "Journal of the American Chemical Society",
 "tag": "JACS",
-"vol": "",
+"vol": "147 (25): 21313\u201321318",
 "doi": "https://doi.org/10.1021/jacs.5c05261",
-"num": 18
+"num": 30
 },
 {
 "year": 2025,
@@ -175,9 +305,9 @@
 "authors": "T. Chou, P. R. Ade, A. J. Anderson, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "111 (12)",
+"vol": "111 (12): 123513",
 "doi": "https://doi.org/10.1103/PhysRevD.111.123513",
-"num": 19
+"num": 31
 },
 {
 "year": 2025,
@@ -185,9 +315,9 @@
 "authors": "P. Peille, D. Barret, E. Cucchetti, et al.",
 "venue": "Experimental Astronomy",
 "tag": "Exp. Astron.",
-"vol": "59 (2)",
+"vol": "59 (2): 18",
 "doi": "https://doi.org/10.1007/s10686-025-09984-w",
-"num": 20
+"num": 32
 },
 {
 "year": 2025,
@@ -195,9 +325,9 @@
 "authors": "S. E. Kuenstner, E. C. van Assendelft, S. Chaudhuri, et al.",
 "venue": "Physical Review Research",
 "tag": "Phys. Rev. Research",
-"vol": "7 (1)",
+"vol": "7 (1): 013281",
 "doi": "https://doi.org/10.1103/PhysRevResearch.7.013281",
-"num": 21
+"num": 33
 },
 {
 "year": 2025,
@@ -205,9 +335,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "111 (6)",
+"vol": "111 (6): 063505",
 "doi": "https://doi.org/10.1103/PhysRevD.111.063505",
-"num": 22
+"num": 34
 },
 {
 "year": 2025,
@@ -215,9 +345,19 @@
 "authors": "P. R. Ade, M. Amiri, S. J. Benton, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "978 (2)",
+"vol": "978 (2): 130",
 "doi": "https://doi.org/10.3847/1538-4357/ad900c",
-"num": 23
+"num": 35
+},
+{
+"year": 2025,
+"title": "Multiprobe cosmology from the abundance of SPT clusters and DES galaxy clustering and weak lensing",
+"authors": "S. Bocquet, S. Grandis, E. Krause, et al.",
+"venue": "Physical Review D",
+"tag": "Phys. Rev. D",
+"vol": "111 (6): 063533",
+"doi": "https://doi.org/10.1103/physrevd.111.063533",
+"num": 36
 },
 {
 "year": 2024,
@@ -225,9 +365,9 @@
 "authors": "S. Bocquet, S. Grandis, L. E. Bleem, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "110 (8)",
+"vol": "110 (8): 083510",
 "doi": "https://doi.org/10.1103/PhysRevD.110.083510",
-"num": 24
+"num": 37
 },
 {
 "year": 2024,
@@ -235,9 +375,9 @@
 "authors": "E. C. Shaw, P. A. R. Ade, S. Akers, et al.",
 "venue": "Journal of Astronomical Telescopes, Instruments, and Systems",
 "tag": "JATIS",
-"vol": "10 (4)",
+"vol": "10 (4): 1\u201316",
 "doi": "https://doi.org/10.1117/1.JATIS.10.4.044012",
-"num": 25
+"num": 38
 },
 {
 "year": 2024,
@@ -247,7 +387,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "133 (12): 121004",
 "doi": "https://doi.org/10.1103/PhysRevLett.133.121004",
-"num": 26
+"num": 39
 },
 {
 "year": 2024,
@@ -255,9 +395,9 @@
 "authors": "S. Fatigoni, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "216 (1-2): 29\u201338",
 "doi": "https://doi.org/10.1007/s10909-024-03100-6",
-"num": 27
+"num": 40
 },
 {
 "year": 2024,
@@ -265,9 +405,9 @@
 "authors": "D. C. Goldfinger, Z. Ahmed, D. R. Barron, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "215 (3-4): 143\u2013151",
 "doi": "https://doi.org/10.1007/s10909-024-03077-2",
-"num": 28
+"num": 41
 },
 {
 "year": 2024,
@@ -275,9 +415,9 @@
 "authors": "W. Coulton, M. S. Madhavacheril, A. J. Duivenvoorden, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "109 (6)",
+"vol": "109 (6): 063530",
 "doi": "https://doi.org/10.1103/PhysRevD.109.063530",
-"num": 29
+"num": 42
 },
 {
 "year": 2024,
@@ -285,9 +425,9 @@
 "authors": "F. Qu, B. D. Sherwin, M. S. Madhavacheril, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "962 (2)",
+"vol": "962 (2): 112",
 "doi": "https://doi.org/10.3847/1538-4357/acfe06",
-"num": 30
+"num": 43
 },
 {
 "year": 2024,
@@ -295,9 +435,49 @@
 "authors": "M. S. Madhavacheril, F. J. Qu, B. D. Sherwin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "962 (2)",
+"vol": "962 (2): 113",
 "doi": "https://doi.org/10.3847/1538-4357/acff5f",
-"num": 31
+"num": 44
+},
+{
+"year": 2024,
+"title": "Calibration measurements of the BICEP3 and BICEP array CMB polarimeters from 2017 to 2024",
+"authors": "C. Giannakopoulos, C. Verg\u00e8s, P. A. R. Ade, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "13102",
+"doi": "https://doi.org/10.1117/12.3020443",
+"num": 45
+},
+{
+"year": 2024,
+"title": "Development of the 220/270 GHz BICEP Array CMB receiver",
+"authors": "Y. Nakato, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "13102",
+"doi": "https://doi.org/10.1117/12.3018462",
+"num": 46
+},
+{
+"year": 2024,
+"title": "Galaxy Clusters Discovered via the Thermal Sunyaev-Zel\u2019dovich Effect in the 500-square-degree SPTpol Survey",
+"authors": "L. E. Bleem, M. Klein, T. M. C. Abbott, et al.",
+"venue": "Open Journal of Astrophysics",
+"tag": "OJAp",
+"vol": "7: astro.2311.07512",
+"doi": "https://doi.org/10.21105/astro.2311.07512",
+"num": 47
+},
+{
+"year": 2024,
+"title": "Constraining Inflation with the BICEP/Keck CMB Polarization Experiments",
+"authors": "BICEP/Keck Collaboration, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proc. 58th Rencontres de Moriond, Cosmology 2024",
+"tag": "arXiv",
+"vol": "arXiv:2405.19469",
+"doi": "https://arxiv.org/abs/2405.19469",
+"num": 48
 },
 {
 "year": 2023,
@@ -307,7 +487,7 @@
 "tag": "ACS Nanosci. Au",
 "vol": "3 (6): 462-474",
 "doi": "https://doi.org/10.1021/acsnanoscienceau.3c00033",
-"num": 33
+"num": 49
 },
 {
 "year": 2023,
@@ -315,9 +495,9 @@
 "authors": "Z. Pan, F. Bianchini, W. K. Wu, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "108 (12)",
+"vol": "108 (12): 122005",
 "doi": "https://doi.org/10.1103/PhysRevD.108.122005",
-"num": 34
+"num": 50
 },
 {
 "year": 2023,
@@ -327,7 +507,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "213 (5-6): 317-326",
 "doi": "https://doi.org/10.1007/s10909-023-03005-w",
-"num": 35
+"num": 51
 },
 {
 "year": 2023,
@@ -337,7 +517,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "33 (5)",
 "doi": "https://doi.org/10.1109/TASC.2023.3261261",
-"num": 37
+"num": 52
 },
 {
 "year": 2023,
@@ -345,9 +525,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "949 (2)",
+"vol": "949 (2): 43",
 "doi": "https://doi.org/10.3847/1538-4357/acc85c",
-"num": 38
+"num": 53
 },
 {
 "year": 2023,
@@ -355,9 +535,9 @@
 "authors": "M. Dierickx, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "211 (5-6): 366\u2013374",
 "doi": "https://doi.org/10.1007/s10909-023-02967-1",
-"num": 39
+"num": 54
 },
 {
 "year": 2023,
@@ -365,9 +545,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "945 (1)",
+"vol": "945 (1): 72",
 "doi": "https://doi.org/10.3847/1538-4357/acb64c",
-"num": 40
+"num": 55
 },
 {
 "year": 2023,
@@ -375,9 +555,9 @@
 "authors": "J. C. Hood II, A. Simpson, A. McDaniel, et al.",
 "venue": "Astrophysical Journal Letters",
 "tag": "ApJL",
-"vol": "945 (2)",
+"vol": "945 (2): L23",
 "doi": "https://doi.org/10.3847/2041-8213/acbf45",
-"num": 41
+"num": 56
 },
 {
 "year": 2023,
@@ -385,19 +565,39 @@
 "authors": "D. Barret, V. Albouys, J. den Herder, et al.",
 "venue": "Experimental Astronomy",
 "tag": "Exp. Astron.",
-"vol": "",
+"vol": "55 (2): 373\u2013426",
 "doi": "https://doi.org/10.1007/s10686-022-09880-7",
-"num": 42
+"num": 57
 },
 {
 "year": 2023,
 "title": "SLAC microresonator RF (SMuRF) electronics: A tone-tracking readout system for superconducting microwave resonator arrays. The Review of scientific instruments",
 "authors": "C. Yu, Z. Ahmed, J. C. Frisch, et al.",
-"venue": null,
-"tag": null,
+"venue": "Review of Scientific Instruments",
+"tag": "Rev. Sci. Instrum.",
 "vol": "94 (1): 014712",
 "doi": "https://doi.org/10.1063/5.0125084",
-"num": 43
+"num": 58
+},
+{
+"year": 2023,
+"title": "Status of DMRadio-50L and DMRadio-m\u00b3",
+"authors": "N. M. Rapidis, on behalf of the DMRadio Collaboration",
+"venue": "SciPost Physics Proceedings",
+"tag": "SciPost Phys. Proc.",
+"vol": "12: 036",
+"doi": "https://doi.org/10.21468/SciPostPhysProc.12.036",
+"num": 59
+},
+{
+"year": 2023,
+"title": "Quantum Sensors for High Energy Physics",
+"authors": "A. Chou, K. Irwin, R. H. Maruyama, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2311.01930",
+"doi": "https://arxiv.org/abs/2311.01930",
+"num": 60
 },
 {
 "year": 2022,
@@ -405,9 +605,9 @@
 "authors": "L. Brouwer, S. Chaudhuri, H. Cho, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "106 (11)",
+"vol": "106 (11): 112003",
 "doi": "https://doi.org/10.1103/PhysRevD.106.112003",
-"num": 44
+"num": 61
 },
 {
 "year": 2022,
@@ -415,9 +615,9 @@
 "authors": "L. Brouwer, S. Chaudhuri, H. Cho, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "106 (10)",
+"vol": "106 (10): 103008",
 "doi": "https://doi.org/10.1103/PhysRevD.106.103008",
-"num": 45
+"num": 62
 },
 {
 "year": 2022,
@@ -425,9 +625,9 @@
 "authors": "P. M. Chichura, A. Foster, C. Patel, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "936 (2)",
+"vol": "936 (2): 173",
 "doi": "https://doi.org/10.3847/1538-4357/ac89ec",
-"num": 46
+"num": 63
 },
 {
 "year": 2022,
@@ -435,9 +635,9 @@
 "authors": "J. P. Filippini, A. E. Gambrel, A. S. Rahlin, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "209 (3-4): 649\u2013657",
 "doi": "https://doi.org/10.1007/s10909-022-02729-5",
-"num": 47
+"num": 64
 },
 {
 "year": 2022,
@@ -445,9 +645,9 @@
 "authors": "J. Leung, J. Hartley, J. M. Nagy, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "928 (2)",
+"vol": "928 (2): 109",
 "doi": "https://doi.org/10.3847/1538-4357/ac562f",
-"num": 48
+"num": 65
 },
 {
 "year": 2022,
@@ -455,9 +655,9 @@
 "authors": "P. R. Ade, M. Amiri, S. J. Benton, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "927 (2)",
+"vol": "927 (2): 174",
 "doi": "https://doi.org/10.3847/1538-4357/ac20df",
-"num": 49
+"num": 66
 },
 {
 "year": 2022,
@@ -465,9 +665,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "927 (1)",
+"vol": "927 (1): 77",
 "doi": "https://doi.org/10.3847/1538-4357/ac4886",
-"num": 50
+"num": 67
 },
 {
 "year": 2022,
@@ -475,9 +675,9 @@
 "authors": "J. A. Sobrin, A. J. Anderson, A. N. Bender, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
-"vol": "258 (2)",
+"vol": "258 (2): 42",
 "doi": "https://doi.org/10.3847/1538-4365/ac374f",
-"num": 51
+"num": 68
 },
 {
 "year": 2022,
@@ -485,9 +685,9 @@
 "authors": "K. Abazajian, G. E. Addison, P. Adshead, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "926 (1)",
+"vol": "926 (1): 54",
 "doi": "https://doi.org/10.3847/1538-4357/ac1596",
-"num": 52
+"num": 69
 },
 {
 "year": 2022,
@@ -495,9 +695,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "105 (2)",
+"vol": "105 (2): 022006",
 "doi": "https://doi.org/10.1103/PhysRevD.105.022006",
-"num": 53
+"num": 70
 },
 {
 "year": 2022,
@@ -505,9 +705,9 @@
 "authors": "J. Montgomery, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Astronomical Telescopes, Instruments, and Systems",
 "tag": "JATIS",
-"vol": "8 (1)",
+"vol": "8 (1): 1\u201322",
 "doi": "https://doi.org/10.1117/1.JATIS.8.1.014001",
-"num": 55
+"num": 71
 },
 {
 "year": 2022,
@@ -515,9 +715,9 @@
 "authors": "J. Cornelison, C. Verges, P. R. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "12190",
 "doi": "https://doi.org/10.1117/12.2620212",
-"num": 56
+"num": 72
 },
 {
 "year": 2022,
@@ -525,9 +725,9 @@
 "authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "12190",
 "doi": "https://doi.org/10.1117/12.2628058",
-"num": 57
+"num": 73
 },
 {
 "year": 2022,
@@ -535,9 +735,59 @@
 "authors": "D. C. Goldfinger, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "12190",
 "doi": "https://doi.org/10.1117/12.2629490",
-"num": 58
+"num": 74
+},
+{
+"year": 2022,
+"title": "Metastable Brominated Nanodiamond Surface Enables Room Temperature and Catalysis-Free Amine Chemistry",
+"authors": "C. Melendrez, J. A. Lopez-Rosas, C. X. Stokes, et al.",
+"venue": "Journal of Physical Chemistry Letters",
+"tag": "J. Phys. Chem. Lett.",
+"vol": "13 (4): 1147\u20131158",
+"doi": "https://doi.org/10.1021/acs.jpclett.1c04090",
+"num": 75
+},
+{
+"year": 2022,
+"title": "A Roadmap for Quantum Interconnects",
+"authors": "Q-NEXT, D. D. Awschalom, H. Bernien, et al.",
+"venue": "Argonne National Laboratory report",
+"tag": "OSTI",
+"vol": "OSTI 1900586",
+"doi": "https://doi.org/10.2172/1900586",
+"num": 76
+},
+{
+"year": 2022,
+"title": "The Latest Constraints on Inflationary B-modes from the BICEP/Keck Telescopes",
+"authors": "BICEP/Keck Collaboration, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2203.16556",
+"doi": "https://arxiv.org/abs/2203.16556",
+"num": 77
+},
+{
+"year": 2022,
+"title": "Report of the Topical Group on Quantum Sensors for Snowmass 2021",
+"authors": "T. Cecil, K. Irwin, R. Maruyama, M. Pyle, S. Zorzetti",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2208.13310",
+"doi": "https://arxiv.org/abs/2208.13310",
+"num": 78
+},
+{
+"year": 2022,
+"title": "Report of the Instrumentation Frontier Working Group for Snowmass 2021",
+"authors": "P. S. Barbeau, P. Merkel, J. Zhang, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2209.14111",
+"doi": "https://arxiv.org/abs/2209.14111",
+"num": 79
 },
 {
 "year": 2021,
@@ -545,9 +795,9 @@
 "authors": "M. Millea, C. M. Daley, T. Chou, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "922 (2)",
+"vol": "922 (2): 259",
 "doi": "https://doi.org/10.3847/1538-4357/ac02bb",
-"num": 59
+"num": 80
 },
 {
 "year": 2021,
@@ -555,9 +805,9 @@
 "authors": "A. E. Gambrel, A. S. Rahlin, X. Song, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "922 (2)",
+"vol": "922 (2): 132",
 "doi": "https://doi.org/10.3847/1538-4357/ac230b",
-"num": 60
+"num": 81
 },
 {
 "year": 2021,
@@ -565,9 +815,9 @@
 "authors": "L. Balkenhol, D. Dutcher, P. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "104 (8)",
+"vol": "104 (8): 083509",
 "doi": "https://doi.org/10.1103/PhysRevD.104.083509",
-"num": 61
+"num": 82
 },
 {
 "year": 2021,
@@ -577,7 +827,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "31 (5)",
 "doi": "https://doi.org/10.1109/TASC.2021.3065279",
-"num": 62
+"num": 83
 },
 {
 "year": 2021,
@@ -585,9 +835,9 @@
 "authors": "S. Guns, A. Foster, C. Daley, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "916 (2)",
+"vol": "916 (2): 98",
 "doi": "https://doi.org/10.3847/1538-4357/ac06a3",
-"num": 63
+"num": 84
 },
 {
 "year": 2021,
@@ -597,7 +847,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "31 (5)",
 "doi": "https://doi.org/10.1109/TASC.2021.3061918",
-"num": 64
+"num": 85
 },
 {
 "year": 2021,
@@ -605,9 +855,9 @@
 "authors": "B. Godfrey, J. Tyson, S. Hillbrand, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "104 (1)",
+"vol": "104 (1): 012013",
 "doi": "https://doi.org/10.1103/PhysRevD.104.012013",
-"num": 65
+"num": 86
 },
 {
 "year": 2021,
@@ -615,9 +865,9 @@
 "authors": "D. Dutcher, L. Balkenhol, P. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "104 (2)",
+"vol": "104 (2): 022003",
 "doi": "https://doi.org/10.1103/PhysRevD.104.022003",
-"num": 66
+"num": 87
 },
 {
 "year": 2021,
@@ -625,9 +875,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "103 (4)",
+"vol": "103 (4): 042002",
 "doi": "https://doi.org/10.1103/PhysRevD.103.042002",
-"num": 67
+"num": 88
 },
 {
 "year": 2021,
@@ -635,9 +885,9 @@
 "authors": "C. L. Reichardt, S. Patil, P. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "908 (2)",
+"vol": "908 (2): 199",
 "doi": "https://doi.org/10.3847/1538-4357/abd407",
-"num": 68
+"num": 89
 },
 {
 "year": 2021,
@@ -645,9 +895,9 @@
 "authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "103 (2)",
+"vol": "103 (2): 022004",
 "doi": "https://doi.org/10.1103/PhysRevD.103.022004",
-"num": 69
+"num": 90
 },
 {
 "year": 2021,
@@ -657,7 +907,17 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "127 (15): 151301",
 "doi": "https://doi.org/10.1103/PhysRevLett.127.151301",
-"num": 70
+"num": 91
+},
+{
+"year": 2021,
+"title": "Opportunities for DOE National Laboratory-led QuantISED Experiments",
+"authors": "P. Barry, K. Berggren, A. B. Balantekin, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:2102.10996",
+"doi": "https://arxiv.org/abs/2102.10996",
+"num": 92
 },
 {
 "year": 2020,
@@ -667,7 +927,7 @@
 "tag": "Nat. Commun.",
 "vol": "11 (1): 6342",
 "doi": "https://doi.org/10.1038/s41467-020-20198-w",
-"num": 71
+"num": 93
 },
 {
 "year": 2020,
@@ -675,9 +935,9 @@
 "authors": "S. K. Choi, M. Hasselfield, S. Ho, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2020 (12): 045",
 "doi": "https://doi.org/10.1088/1475-7516/2020/12/045",
-"num": 72
+"num": 94
 },
 {
 "year": 2020,
@@ -685,19 +945,19 @@
 "authors": "S. Aiola, E. Calabrese, L. Maurin, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2020 (12): 047",
 "doi": "https://doi.org/10.1088/1475-7516/2020/12/047",
-"num": 73
+"num": 95
 },
 {
 "year": 2020,
 "title": "SQUIDs and Transition-Edge Sensors",
-"authors": " Irwin",
+"authors": "K. D. Irwin",
 "venue": "Journal of Superconductivity and Novel Magnetism",
 "tag": "J. Supercond. Nov. Magn.",
-"vol": "",
+"vol": "34 (6): 1601\u20131606",
 "doi": "https://doi.org/10.1007/s10948-020-05730-9",
-"num": 74
+"num": 96
 },
 {
 "year": 2020,
@@ -705,9 +965,9 @@
 "authors": "F. Bianchini, W. K. Wu, P. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "102 (8)",
+"vol": "102 (8): 083504",
 "doi": "https://doi.org/10.1103/PhysRevD.102.083504",
-"num": 75
+"num": 97
 },
 {
 "year": 2020,
@@ -715,9 +975,9 @@
 "authors": "J. T. Sayre, C. L. Reichardt, J. W. Henning, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "101 (12)",
+"vol": "101 (12): 122003",
 "doi": "https://doi.org/10.1103/PhysRevD.101.122003",
-"num": 76
+"num": 98
 },
 {
 "year": 2020,
@@ -727,7 +987,7 @@
 "tag": "Chem. Sci.",
 "vol": "11 (17): 4360\u201373",
 "doi": "https://doi.org/10.1039/c9sc06272f",
-"num": 77
+"num": 99
 },
 {
 "year": 2020,
@@ -737,7 +997,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 1127\u201336",
 "doi": "https://doi.org/10.1007/s10909-020-02415-4",
-"num": 78
+"num": 100
 },
 {
 "year": 2020,
@@ -747,7 +1007,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 858\u201366",
 "doi": "https://doi.org/10.1007/s10909-019-02296-2",
-"num": 79
+"num": 101
 },
 {
 "year": 2020,
@@ -757,7 +1017,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 320\u201329",
 "doi": "https://doi.org/10.1007/s10909-019-02259-7",
-"num": 81
+"num": 102
 },
 {
 "year": 2020,
@@ -767,7 +1027,7 @@
 "tag": "Appl. Opt.",
 "vol": "59 (10): 3285\u201395",
 "doi": "https://doi.org/10.1364/AO.383921",
-"num": 82
+"num": 103
 },
 {
 "year": 2020,
@@ -777,7 +1037,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 182\u201391",
 "doi": "https://doi.org/10.1007/s10909-019-02280-w",
-"num": 83
+"num": 104
 },
 {
 "year": 2020,
@@ -785,9 +1045,9 @@
 "authors": "J. Meinke, P. Mauskopf, B. R. Johnson, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (1-2): 281\u2013288",
 "doi": "https://doi.org/10.1007/s10909-020-02427-0",
-"num": 84
+"num": 105
 },
 {
 "year": 2020,
@@ -795,9 +1055,9 @@
 "authors": "N. Huang, L. E. Bleem, B. Stalder, et al.",
 "venue": "Astronomical Journal",
 "tag": "AJ",
-"vol": "159 (3)",
+"vol": "159 (3): 110",
 "doi": "https://doi.org/10.3847/1538-3881/ab6a96",
-"num": 85
+"num": 106
 },
 {
 "year": 2020,
@@ -805,9 +1065,9 @@
 "authors": "L. E. Bleem, S. Bocquet, B. Stalder, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
-"vol": "247 (1)",
+"vol": "247 (1): 25",
 "doi": "https://doi.org/10.3847/1538-4365/ab6993",
-"num": 86
+"num": 107
 },
 {
 "year": 2020,
@@ -815,9 +1075,9 @@
 "authors": "C. Zhang, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (3-4): 968\u2013975",
 "doi": "https://doi.org/10.1007/s10909-020-02411-8",
-"num": 87
+"num": 108
 },
 {
 "year": 2020,
@@ -825,9 +1085,9 @@
 "authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (3-4): 1118\u20131126",
 "doi": "https://doi.org/10.1007/s10909-019-02299-z",
-"num": 88
+"num": 109
 },
 {
 "year": 2020,
@@ -835,9 +1095,9 @@
 "authors": "T. St Germaine, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (3-4): 824\u2013832",
 "doi": "https://doi.org/10.1007/s10909-020-02392-8",
-"num": 89
+"num": 110
 },
 {
 "year": 2020,
@@ -845,9 +1105,9 @@
 "authors": "C. J. Titus, D. Li, B. K. Alpert, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (3-4): 1038\u20131045",
 "doi": "https://doi.org/10.1007/s10909-020-02379-5",
-"num": 90
+"num": 111
 },
 {
 "year": 2020,
@@ -855,9 +1115,9 @@
 "authors": "A. Schillaci, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
-"vol": "",
+"vol": "199 (3-4): 976\u2013984",
 "doi": "https://doi.org/10.1007/s10909-020-02394-6",
-"num": 91
+"num": 112
 },
 {
 "year": 2020,
@@ -865,9 +1125,69 @@
 "authors": "F. Bianchini, W. K. Wu, P. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "888 (2)",
+"vol": "888 (2): 119",
 "doi": "https://doi.org/10.3847/1538-4357/ab6082",
-"num": 92
+"num": 113
+},
+{
+"year": 2020,
+"title": "An impedance-modulated code-division microwave SQUID multiplexer",
+"authors": "C. Yu, A. Ames, S. Chaudhuri, et al.",
+"venue": "Engineering Research Express",
+"tag": "Eng. Res. Express",
+"vol": "2 (1): 015011",
+"doi": "https://doi.org/10.1088/2631-8695/ab68a4",
+"num": 114
+},
+{
+"year": 2020,
+"title": "Analysis of Temperature-to-Polarization Leakage in BICEP3 and Keck CMB Data from 2016 to 2018",
+"authors": "T. St. Germaine, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "11453",
+"doi": "https://doi.org/10.1117/12.2562729",
+"num": 115
+},
+{
+"year": 2020,
+"title": "Design and pre-flight performance of SPIDER 280 GHz receivers",
+"authors": "E. C. Shaw, P. A. R. Ade, S. Akers, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "11453",
+"doi": "https://doi.org/10.1117/12.2562941",
+"num": 116
+},
+{
+"year": 2020,
+"title": "Observing low elevation sky and the CMB Cold Spot with BICEP3 at the South Pole",
+"authors": "J. Kang, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "11453",
+"doi": "https://doi.org/10.1117/12.2562066",
+"num": 117
+},
+{
+"year": 2020,
+"title": "Receiver development for BICEP Array, a next-generation CMB polarimeter at the South Pole",
+"authors": "L. Moncelsi, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "11453",
+"doi": "https://doi.org/10.1117/12.2561995",
+"num": 118
+},
+{
+"year": 2020,
+"title": "Exclusion Limits on Hidden-Photon Dark Matter Near 2 neV from a Fixed-Frequency Superconducting Lumped-Element Resonator",
+"authors": "A. Phipps, S. E. Kuenstner, S. Chaudhuri, et al.",
+"venue": "Springer Proceedings in Physics",
+"tag": "Springer",
+"vol": "pp. 139\u2013145",
+"doi": "https://doi.org/10.1007/978-3-030-43761-9_16",
+"num": 119
 },
 {
 "year": 2019,
@@ -877,7 +1197,7 @@
 "tag": "MNRAS",
 "vol": "490 (4): 5712\u201321",
 "doi": "https://doi.org/10.1093/mnras/stz2905",
-"num": 93
+"num": 120
 },
 {
 "year": 2019,
@@ -887,7 +1207,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "123 (18): 181301",
 "doi": "https://doi.org/10.1103/PhysRevLett.123.181301",
-"num": 94
+"num": 121
 },
 {
 "year": 2019,
@@ -895,9 +1215,9 @@
 "authors": "P. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "884 (2)",
+"vol": "884 (2): 114",
 "doi": "https://doi.org/10.3847/1538-4357/ab391d",
-"num": 96
+"num": 122
 },
 {
 "year": 2019,
@@ -905,19 +1225,19 @@
 "authors": "W. K. Wu, L. M. Mocanu, P. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "884 (1)",
+"vol": "884 (1): 70",
 "doi": "https://doi.org/10.3847/1538-4357/ab4186",
-"num": 97
+"num": 123
 },
 {
 "year": 2019,
 "title": "Synthesis of a copper-supported triplet nitrene complex pertinent to copper-catalyzed amination. Science (New",
-"authors": "York, K. M. N.Y.) Carsch, I. M. DiMucci, et al.",
-"venue": null,
-"tag": null,
+"authors": "K. M. Carsch, I. M. DiMucci, D. A. Iovan, et al.",
+"venue": "Science",
+"tag": "Science",
 "vol": "365 (6458): 1138\u201343",
 "doi": "https://doi.org/10.1126/science.aax4423",
-"num": 98
+"num": 124
 },
 {
 "year": 2019,
@@ -927,7 +1247,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "90 (9): 095104",
 "doi": "https://doi.org/10.1063/1.5108649",
-"num": 99
+"num": 125
 },
 {
 "year": 2019,
@@ -937,7 +1257,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "29 (5)",
 "doi": "https://doi.org/10.1109/TASC.2019.2905577",
-"num": 100
+"num": 126
 },
 {
 "year": 2019,
@@ -947,7 +1267,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "29 (5)",
 "doi": "https://doi.org/10.1109/TASC.2019.2903394",
-"num": 101
+"num": 127
 },
 {
 "year": 2019,
@@ -957,7 +1277,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "29 (5)",
 "doi": "https://doi.org/10.1109/TASC.2019.2904472",
-"num": 102
+"num": 128
 },
 {
 "year": 2019,
@@ -967,7 +1287,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "29 (5)",
 "doi": "https://doi.org/10.1109/TASC.2019.2903032",
-"num": 103
+"num": 129
 },
 {
 "year": 2019,
@@ -977,7 +1297,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "29 (5)",
 "doi": "https://doi.org/10.1109/TASC.2019.2904594",
-"num": 104
+"num": 130
 },
 {
 "year": 2019,
@@ -987,7 +1307,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "196 (3-4): 410",
 "doi": "https://doi.org/10.1007/s10909-018-2083-0",
-"num": 106
+"num": 131
 },
 {
 "year": 2019,
@@ -997,7 +1317,7 @@
 "tag": "Proc. SPIE",
 "vol": "5 (2): 021017",
 "doi": "https://doi.org/10.1117/1.JATIS.5.2.021017",
-"num": 107
+"num": 132
 },
 {
 "year": 2019,
@@ -1005,19 +1325,19 @@
 "authors": "D. A. Bennett, J. A. B. Mates, S. R. Bandler, et al.",
 "venue": "Journal of Astronomical Telescopes, Instruments, and Systems",
 "tag": "JATIS",
-"vol": "5 (2)",
+"vol": "5 (2): 1\u201310",
 "doi": "https://doi.org/10.1117/1.JATIS.5.2.021007",
-"num": 108
+"num": 133
 },
 {
 "year": 2019,
 "title": "Development of space-flight compatible room-temperature electronics for the Lynx x-ray microcalorimeter",
-"authors": "K. Sakai, J. S. Adams, S. R. Bandler, D. A. Bennett, K. D. Irwin,  Mate",
+"authors": "K. Sakai, J. S. Adams, S. R. Bandler, D. A. Bennett, K. D. Irwin, J. A. B. Mates",
 "venue": "Journal of Astronomical Telescopes, Instruments, and Systems",
 "tag": "JATIS",
-"vol": "5 (2)",
+"vol": "5 (2): 1\u201312",
 "doi": "https://doi.org/10.1117/1.JATIS.5.2.021013",
-"num": 110
+"num": 134
 },
 {
 "year": 2019,
@@ -1027,7 +1347,7 @@
 "tag": "J. Phys. Chem. C",
 "vol": "123 (10): 6114\u201320",
 "doi": "https://doi.org/10.1021/acs.jpcc.9b00714",
-"num": 112
+"num": 135
 },
 {
 "year": 2019,
@@ -1037,7 +1357,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 443\u201352",
 "doi": "https://doi.org/10.1007/s10909-019-02150-5",
-"num": 113
+"num": 136
 },
 {
 "year": 2019,
@@ -1045,9 +1365,9 @@
 "authors": "S. Raghunathan, S. Patil, E. Baxter, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "872 (2)",
+"vol": "872 (2): 170",
 "doi": "https://doi.org/10.3847/1538-4357/ab01ca",
-"num": 114
+"num": 137
 },
 {
 "year": 2019,
@@ -1055,19 +1375,19 @@
 "authors": "P. Ade, J. Aguirre, Z. Ahmed, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2019 (02): 056",
 "doi": "https://doi.org/10.1088/1475-7516/2019/02/056",
-"num": 115
+"num": 138
 },
 {
 "year": 2019,
 "title": "Surface-to-Bulk Redox Coupling through Thermally Driven Li Redistribution in Li- and Mn-Rich Layered Cathode Materials",
-"authors": "Li, Lee S. n., Wang S. j., et al.",
+"authors": "S. Li, S.-J. Lee, X. Wang, et al.",
 "venue": "Journal of the American Chemical Society",
 "tag": "JACS",
-"vol": "",
+"vol": "141 (30): 12079\u201312086",
 "doi": "https://doi.org/10.1021/jacs.9b05349",
-"num": 116
+"num": 139
 },
 {
 "year": 2019,
@@ -1077,7 +1397,57 @@
 "tag": "AIP Conf. Proc.",
 "vol": "90 (11): 113101",
 "doi": "https://doi.org/10.1063/1.5119155",
-"num": 118
+"num": 140
+},
+{
+"year": 2019,
+"title": "Basic Research Needs for High Energy Physics Detector Research & Development: Report of the Office of Science Workshop on Basic Research Needs for HEP Detector Research and Development",
+"authors": "B. T. Fleming, I. P. J. Shipsey, M. Demarteau, et al.",
+"venue": "U.S. DOE Office of Science report",
+"tag": "OSTI",
+"vol": "OSTI 1659761",
+"doi": "https://doi.org/10.2172/1659761",
+"num": 141
+},
+{
+"year": 2019,
+"title": "CMB-S4 Decadal Survey APC White Paper",
+"authors": "K. N. Abazajian, G. E. Addison, P. Adshead, et al.",
+"venue": "Bulletin of the American Astronomical Society",
+"tag": "OSTI",
+"vol": "51 (7)",
+"doi": "https://doi.org/10.2172/1556957",
+"num": 142
+},
+{
+"year": 2019,
+"title": "The Simons Observatory: Astro2020 Decadal Project Whitepaper",
+"authors": "The Simons Observatory Collaboration, M. H. Abitbol, S. Adachi, et al.",
+"venue": "Bulletin of the American Astronomical Society",
+"tag": "arXiv",
+"vol": "51 (7): 147",
+"doi": "https://arxiv.org/abs/1907.08284",
+"num": 143
+},
+{
+"year": 2019,
+"title": "CMB-S4 Science Case, Reference Design, and Project Plan",
+"authors": "K. Abazajian, G. Addison, P. Adshead, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1907.04473",
+"doi": "https://arxiv.org/abs/1907.04473",
+"num": 144
+},
+{
+"year": 2019,
+"title": "Optimal Electromagnetic Searches for Axion and Hidden-Photon Dark Matter",
+"authors": "S. Chaudhuri, K. D. Irwin, P. W. Graham, J. Mardon",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1904.05806",
+"doi": "https://arxiv.org/abs/1904.05806",
+"num": 145
 },
 {
 "year": 2018,
@@ -1087,7 +1457,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1287\u201397",
 "doi": "https://doi.org/10.1007/s10909-018-2053-6",
-"num": 119
+"num": 146
 },
 {
 "year": 2018,
@@ -1095,9 +1465,9 @@
 "authors": "D. A. Harper, M. C. Runyan, C. Dowell, et al.",
 "venue": "Journal of Astronomical Instrumentation",
 "tag": "J. Astron. Instrum.",
-"vol": "7 (4)",
+"vol": "7 (4): 1840008",
 "doi": "https://doi.org/10.1142/S2251171718400081",
-"num": 120
+"num": 147
 },
 {
 "year": 2018,
@@ -1107,7 +1477,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1048\u201356",
 "doi": "https://doi.org/10.1007/s10909-018-1947-7",
-"num": 121
+"num": 148
 },
 {
 "year": 2018,
@@ -1117,7 +1487,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 703\u201311",
 "doi": "https://doi.org/10.1007/s10909-018-1924-1",
-"num": 122
+"num": 149
 },
 {
 "year": 2018,
@@ -1127,7 +1497,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1057\u201365",
 "doi": "https://doi.org/10.1007/s10909-018-2007-z",
-"num": 123
+"num": 150
 },
 {
 "year": 2018,
@@ -1137,7 +1507,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 712\u201319",
 "doi": "https://doi.org/10.1007/s10909-018-1907-2",
-"num": 124
+"num": 151
 },
 {
 "year": 2018,
@@ -1147,7 +1517,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1085\u201393",
 "doi": "https://doi.org/10.1007/s10909-018-2057-2",
-"num": 125
+"num": 152
 },
 {
 "year": 2018,
@@ -1157,7 +1527,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 695\u2013702",
 "doi": "https://doi.org/10.1007/s10909-018-1910-7",
-"num": 126
+"num": 153
 },
 {
 "year": 2018,
@@ -1167,7 +1537,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1075\u201384",
 "doi": "https://doi.org/10.1007/s10909-018-2065-2",
-"num": 127
+"num": 154
 },
 {
 "year": 2018,
@@ -1177,7 +1547,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 841\u201350",
 "doi": "https://doi.org/10.1007/s10909-018-1915-2",
-"num": 128
+"num": 155
 },
 {
 "year": 2018,
@@ -1187,7 +1557,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1112\u201321",
 "doi": "https://doi.org/10.1007/s10909-018-2078-x",
-"num": 129
+"num": 156
 },
 {
 "year": 2018,
@@ -1197,7 +1567,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 732\u201338",
 "doi": "https://doi.org/10.1007/s10909-018-2040-y",
-"num": 130
+"num": 157
 },
 {
 "year": 2018,
@@ -1207,7 +1577,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "121 (22): 221301",
 "doi": "https://doi.org/10.1103/PhysRevLett.121.221301",
-"num": 131
+"num": 158
 },
 {
 "year": 2018,
@@ -1215,9 +1585,9 @@
 "authors": "M. Abitbol, A. M. Aboobaker, P. Ade, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
-"vol": "239 (1)",
+"vol": "239 (1): 8",
 "doi": "https://doi.org/10.3847/1538-4365/aae436",
-"num": 133
+"num": 159
 },
 {
 "year": 2018,
@@ -1227,7 +1597,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 547\u201355",
 "doi": "https://doi.org/10.1007/s10909-018-1965-5",
-"num": 134
+"num": 160
 },
 {
 "year": 2018,
@@ -1237,7 +1607,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 305\u201313",
 "doi": "https://doi.org/10.1007/s10909-018-1935-y",
-"num": 135
+"num": 161
 },
 {
 "year": 2018,
@@ -1247,7 +1617,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 476\u201384",
 "doi": "https://doi.org/10.1007/s10909-018-1987-z",
-"num": 136
+"num": 162
 },
 {
 "year": 2018,
@@ -1257,7 +1627,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 556\u201361",
 "doi": "https://doi.org/10.1007/s10909-018-1979-z",
-"num": 137
+"num": 163
 },
 {
 "year": 2018,
@@ -1267,7 +1637,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 570\u201377",
 "doi": "https://doi.org/10.1007/s10909-018-1981-5",
-"num": 138
+"num": 164
 },
 {
 "year": 2018,
@@ -1277,7 +1647,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 103\u201312",
 "doi": "https://doi.org/10.1007/s10909-018-2032-y",
-"num": 139
+"num": 165
 },
 {
 "year": 2018,
@@ -1287,7 +1657,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 288\u201397",
 "doi": "https://doi.org/10.1007/s10909-018-1920-5",
-"num": 140
+"num": 166
 },
 {
 "year": 2018,
@@ -1295,9 +1665,9 @@
 "authors": "A. Kusaka, J. Appel, T. Essinger-Hileman, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2018 (09): 005",
 "doi": "https://doi.org/10.1088/1475-7516/2018/09/005",
-"num": 141
+"num": 167
 },
 {
 "year": 2018,
@@ -1305,9 +1675,9 @@
 "authors": "M. Tanabashi, P. Grp, K. Hagiwara, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "98 (3)",
+"vol": "98 (3): 030001",
 "doi": "https://doi.org/10.1103/PhysRevD.98.030001",
-"num": 142
+"num": 168
 },
 {
 "year": 2018,
@@ -1315,9 +1685,9 @@
 "authors": "J. W. Henning, J. T. Sayre, C. L. Reichardt, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "852 (2)",
+"vol": "852 (2): 97",
 "doi": "https://doi.org/10.3847/1538-4357/aa9ff4",
-"num": 143
+"num": 169
 },
 {
 "year": 2018,
@@ -1325,9 +1695,9 @@
 "authors": "S. W. Henderson, Z. Ahmed, J. Austermann, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2314435",
-"num": 144
+"num": 170
 },
 {
 "year": 2018,
@@ -1335,9 +1705,9 @@
 "authors": "H. Hui, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2311725",
-"num": 145
+"num": 171
 },
 {
 "year": 2018,
@@ -1345,9 +1715,9 @@
 "authors": "E. M. Vavagiakis, Z. Ahmed, A. Ali, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2313868",
-"num": 146
+"num": 172
 },
 {
 "year": 2018,
@@ -1355,9 +1725,9 @@
 "authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2312942",
-"num": 147
+"num": 173
 },
 {
 "year": 2018,
@@ -1365,9 +1735,9 @@
 "authors": "A. Nadolski, A. M. Kofman, J. D. Vieira, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2315674",
-"num": 148
+"num": 174
 },
 {
 "year": 2018,
@@ -1375,9 +1745,9 @@
 "authors": "S. Pawlyk, P. A. R. Ade, D. Benford, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2313874",
-"num": 149
+"num": 175
 },
 {
 "year": 2018,
@@ -1385,9 +1755,109 @@
 "authors": "J. Kang, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "10708",
 "doi": "https://doi.org/10.1117/12.2313854",
-"num": 150
+"num": 176
+},
+{
+"year": 2018,
+"title": "BICEP array cryostat and mount design",
+"authors": "M. Crumrine, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2312829",
+"num": 177
+},
+{
+"year": 2018,
+"title": "Characterization and performance of the second-year SPT-3G focal plane",
+"authors": "Z. Ahmed, R. Basu Thakur, A. N. Bender, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2312451",
+"num": 178
+},
+{
+"year": 2018,
+"title": "Comparison of NIST SA13a and SA4b SQUID Array Amplifiers",
+"authors": "M. Silva-Feaver, K. Arnold, D. R. Barron, et al.",
+"venue": "Journal of Low Temperature Physics",
+"tag": "J. Low Temp. Phys.",
+"vol": "193 (3-4): 600\u2013610",
+"doi": "https://doi.org/10.1007/s10909-018-2052-7",
+"num": 179
+},
+{
+"year": 2018,
+"title": "Design and characterization of the SPT-3G receiver",
+"authors": "J. A. Sobrin, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2314366",
+"num": 180
+},
+{
+"year": 2018,
+"title": "Development of a robust, efficient process to produce scalable, superconducting kilopixel far-IR detector arrays",
+"authors": "J. G. Staguhn, S. H. Moseley, A. Brown, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2312737",
+"num": 181
+},
+{
+"year": 2018,
+"title": "Ultra-thin large-aperture vacuum windows for millimeter wavelengths receivers",
+"authors": "M. I. P. Dierickx, D. Barkats, J. M. Kovac, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2312585",
+"num": 182
+},
+{
+"year": 2018,
+"title": "Year two instrument status of the SPT-3G cosmic microwave background receiver",
+"authors": "F. W. Carter, T. Cecil, C. L. Chang, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "10708",
+"doi": "https://doi.org/10.1117/12.2312426",
+"num": 183
+},
+{
+"year": 2018,
+"title": "Quantum Sensing for High Energy Physics",
+"authors": "K. van Bibber, M. G. Boshier, M. Demarteau, et al.",
+"venue": "U.S. DOE workshop report",
+"tag": "OSTI",
+"vol": "OSTI 1437899",
+"doi": "https://doi.org/10.2172/1437899",
+"num": 184
+},
+{
+"year": 2018,
+"title": "Optimal Impedance Matching and Quantum Limits of Electromagnetic Axion and Hidden-Photon Dark Matter Searches",
+"authors": "S. Chaudhuri, K. Irwin, P. W. Graham, J. Mardon",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1803.01627",
+"doi": "https://arxiv.org/abs/1803.01627",
+"num": 185
+},
+{
+"year": 2018,
+"title": "Measurements of Degree-Scale B-mode Polarization with the BICEP/Keck Experiments at South Pole",
+"authors": "BICEP/Keck Collaboration, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proc. 53rd Rencontres de Moriond, Cosmology 2018",
+"tag": "arXiv",
+"vol": "pp. 113\u2013120; arXiv:1807.02199",
+"doi": "https://arxiv.org/abs/1807.02199",
+"num": 186
 },
 {
 "year": 2017,
@@ -1397,7 +1867,7 @@
 "tag": "J. Chem. Phys.",
 "vol": "147 (21): 214201",
 "doi": "https://doi.org/10.1063/1.5000755",
-"num": 156
+"num": 187
 },
 {
 "year": 2017,
@@ -1405,9 +1875,9 @@
 "authors": "P. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "96 (10)",
+"vol": "96 (10): 102003",
 "doi": "https://doi.org/10.1103/PhysRevD.96.102003",
-"num": 157
+"num": 188
 },
 {
 "year": 2017,
@@ -1415,9 +1885,9 @@
 "authors": "A. Manzotti, K. T. Story, W. K. Wu, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "846 (1)",
+"vol": "846 (1): 45",
 "doi": "https://doi.org/10.3847/1538-4357/aa82bb",
-"num": 158
+"num": 189
 },
 {
 "year": 2017,
@@ -1425,9 +1895,9 @@
 "authors": "J. M. Nagy, P. R. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "844 (2)",
+"vol": "844 (2): 151",
 "doi": "https://doi.org/10.3847/1538-4357/aa7cfd",
-"num": 159
+"num": 190
 },
 {
 "year": 2017,
@@ -1435,9 +1905,9 @@
 "authors": "T. Louis, E. Grace, M. Hasselfield, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2017 (06): 031",
 "doi": "https://doi.org/10.1088/1475-7516/2017/06/031",
-"num": 160
+"num": 191
 },
 {
 "year": 2017,
@@ -1447,7 +1917,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "27 (4)",
 "doi": "https://doi.org/10.1109/TASC.2016.2639378",
-"num": 161
+"num": 192
 },
 {
 "year": 2017,
@@ -1455,9 +1925,9 @@
 "authors": "G. Jones, B. R. Johnson, M. H. Abitbol, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "110 (22)",
+"vol": "110 (22): 222601",
 "doi": "https://doi.org/10.1063/1.4984105",
-"num": 162
+"num": 193
 },
 {
 "year": 2017,
@@ -1465,9 +1935,9 @@
 "authors": "S. Chaudhuri, D. Li, K. D. Irwin, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "110 (15)",
+"vol": "110 (15): 152601",
 "doi": "https://doi.org/10.1063/1.4980102",
-"num": 163
+"num": 194
 },
 {
 "year": 2017,
@@ -1475,9 +1945,9 @@
 "authors": "E. Calabrese, R. A. Hlozek, J. R. Bond, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "95 (6)",
+"vol": "95 (6): 063525",
 "doi": "https://doi.org/10.1103/PhysRevD.95.063525",
-"num": 164
+"num": 195
 },
 {
 "year": 2017,
@@ -1485,9 +1955,29 @@
 "authors": "F. De Bernardis, S. Aiola, E. M. Vavagiakis, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2017 (03): 008",
 "doi": "https://doi.org/10.1088/1475-7516/2017/03/008",
-"num": 165
+"num": 196
+},
+{
+"year": 2017,
+"title": "CMB-S4 Technology Book, First Edition",
+"authors": "M. H. Abitbol, Z. Ahmed, D. Barron, et al.",
+"venue": "CMB-S4 Collaboration report",
+"tag": "OSTI",
+"vol": "OSTI 1414402",
+"doi": "https://doi.org/10.2172/1414402",
+"num": 197
+},
+{
+"year": 2017,
+"title": "US Cosmic Visions: New Ideas in Dark Matter 2017: Community Report",
+"authors": "M. Battaglieri, A. Belloni, A. Chou, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1707.04591",
+"doi": "https://arxiv.org/abs/1707.04591",
+"num": 198
 },
 {
 "year": 2016,
@@ -1495,9 +1985,9 @@
 "authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "833 (2)",
+"vol": "833 (2): 228",
 "doi": "https://doi.org/10.3847/1538-4357/833/2/228",
-"num": 166
+"num": 199
 },
 {
 "year": 2016,
@@ -1505,9 +1995,9 @@
 "authors": "R. J. Thornton, P. A. Ade, S. Aiola, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
-"vol": "227 (2)",
+"vol": "227 (2): 21",
 "doi": "https://doi.org/10.3847/1538-4365/227/2/21",
-"num": 167
+"num": 200
 },
 {
 "year": 2016,
@@ -1515,9 +2005,9 @@
 "authors": "N. Whitehorn, T. Natoli, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "830 (2)",
+"vol": "830 (2): 143",
 "doi": "https://doi.org/10.3847/0004-637X/830/2/143",
-"num": 168
+"num": 201
 },
 {
 "year": 2016,
@@ -1525,9 +2015,9 @@
 "authors": "C. Patrignani, K. Agashe, G. Aielli, et al.",
 "venue": "Chinese Physics C",
 "tag": "Chin. Phys. C",
-"vol": "40 (10)",
+"vol": "40 (10): 100001",
 "doi": "https://doi.org/10.1088/1674-1137/40/10/100001",
-"num": 169
+"num": 202
 },
 {
 "year": 2016,
@@ -1535,9 +2025,9 @@
 "authors": "K. M. Morgan, B. K. Alpert, D. A. Bennett, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "109 (11)",
+"vol": "109 (11): 112604",
 "doi": "https://doi.org/10.1063/1.4962636",
-"num": 170
+"num": 203
 },
 {
 "year": 2016,
@@ -1547,7 +2037,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 765-771",
 "doi": "https://doi.org/10.1007/s10909-015-1403-x",
-"num": 171
+"num": 204
 },
 {
 "year": 2016,
@@ -1557,7 +2047,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 824-831",
 "doi": "https://doi.org/10.1007/s10909-016-1542-8",
-"num": 172
+"num": 205
 },
 {
 "year": 2016,
@@ -1567,7 +2057,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 811-815",
 "doi": "https://doi.org/10.1007/s10909-016-1509-9",
-"num": 173
+"num": 206
 },
 {
 "year": 2016,
@@ -1577,7 +2067,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 615-620",
 "doi": "https://doi.org/10.1007/s10909-016-1487-y",
-"num": 174
+"num": 207
 },
 {
 "year": 2016,
@@ -1587,7 +2077,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 772-779",
 "doi": "https://doi.org/10.1007/s10909-016-1575-z",
-"num": 175
+"num": 208
 },
 {
 "year": 2016,
@@ -1597,7 +2087,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (1-2): 460-465",
 "doi": "https://doi.org/10.1007/s10909-016-1570-4",
-"num": 176
+"num": 209
 },
 {
 "year": 2016,
@@ -1607,7 +2097,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (1): 389-395",
 "doi": "https://doi.org/10.1007/s10909-015-1373-z",
-"num": 177
+"num": 210
 },
 {
 "year": 2016,
@@ -1615,9 +2105,9 @@
 "authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "825 (1)",
+"vol": "825 (1): 66",
 "doi": "https://doi.org/10.3847/0004-637X/825/1/66",
-"num": 179
+"num": 211
 },
 {
 "year": 2016,
@@ -1627,7 +2117,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (1-2): 173-179",
 "doi": "https://doi.org/10.1007/s10909-015-1434-3",
-"num": 180
+"num": 212
 },
 {
 "year": 2016,
@@ -1635,9 +2125,9 @@
 "authors": "E. Schaan, S. Ferraro, M. Vargas-Magana, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "93 (8)",
+"vol": "93 (8): 082002",
 "doi": "https://doi.org/10.1103/PhysRevD.93.082002",
-"num": 182
+"num": 213
 },
 {
 "year": 2016,
@@ -1647,7 +2137,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "182 (3-4): 139",
 "doi": "https://doi.org/10.1007/s10909-015-1354-2",
-"num": 183
+"num": 214
 },
 {
 "year": 2016,
@@ -1657,7 +2147,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "116 (3): 031302",
 "doi": "https://doi.org/10.1103/PhysRevLett.116.031302",
-"num": 184
+"num": 215
 },
 {
 "year": 2016,
@@ -1667,7 +2157,7 @@
 "tag": "Rev. Sci. Instrum.",
 "vol": "87 (1): 014501",
 "doi": "https://doi.org/10.1063/1.4939435",
-"num": 186
+"num": 216
 },
 {
 "year": 2016,
@@ -1675,9 +2165,9 @@
 "authors": "K. S. Karkare, P. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 991430",
 "doi": "https://doi.org/10.1117/12.2231747",
-"num": 187
+"num": 217
 },
 {
 "year": 2016,
@@ -1685,9 +2175,9 @@
 "authors": "T. Essinger-Hileman, A. Kusaka, J. W. Appel, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 991415",
 "doi": "https://doi.org/10.1117/12.2232711",
-"num": 188
+"num": 218
 },
 {
 "year": 2016,
@@ -1695,9 +2185,9 @@
 "authors": "S. J. Smith, J. S. Adams, S. R. Bandler, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9905: 99052H",
 "doi": "https://doi.org/10.1117/12.2231749",
-"num": 189
+"num": 219
 },
 {
 "year": 2016,
@@ -1705,9 +2195,9 @@
 "authors": "N. Galitzki, P. Ade, F. E. Angile, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 99140J",
 "doi": "https://doi.org/10.1117/12.2231167",
-"num": 190
+"num": 220
 },
 {
 "year": 2016,
@@ -1715,9 +2205,9 @@
 "authors": "S. W. Henderson, J. R. Stevens, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 99141G",
 "doi": "https://doi.org/10.1117/12.2233895",
-"num": 191
+"num": 221
 },
 {
 "year": 2016,
@@ -1725,9 +2215,9 @@
 "authors": "N. N. Gandilo, P. A. R. Ade, D. Benford, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 99141J",
 "doi": "https://doi.org/10.1117/12.2231109",
-"num": 192
+"num": 222
 },
 {
 "year": 2016,
@@ -1735,9 +2225,9 @@
 "authors": "B. Koopman, J. Austermann, H. Cho, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 99142T",
 "doi": "https://doi.org/10.1117/12.2231912",
-"num": 193
+"num": 223
 },
 {
 "year": 2016,
@@ -1745,9 +2235,9 @@
 "authors": "B. R. Johnson, D. Flanigan, M. H. Abitbol, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 99140X",
 "doi": "https://doi.org/10.1117/12.2233243",
-"num": 194
+"num": 224
 },
 {
 "year": 2016,
@@ -1755,9 +2245,9 @@
 "authors": "S. R. Bandler, J. S. Adams, J. A. Chervenak, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9905: 99050Q",
 "doi": "https://doi.org/10.1117/12.2232156",
-"num": 195
+"num": 225
 },
 {
 "year": 2016,
@@ -1765,9 +2255,59 @@
 "authors": "C. M. Posada, P. A. R. Ade, A. J. Anderson, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9914: 991417",
 "doi": "https://doi.org/10.1117/12.2232912",
-"num": 196
+"num": 226
+},
+{
+"year": 2016,
+"title": "BICEP3 focal plane design and detector performance",
+"authors": "H. Hui, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9914: 99140T",
+"doi": "https://doi.org/10.1117/12.2232986",
+"num": 227
+},
+{
+"year": 2016,
+"title": "BICEP3 performance overview and planned Keck Array upgrade",
+"authors": "J. Grayson, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9914: 99140S",
+"doi": "https://doi.org/10.1117/12.2233894",
+"num": 228
+},
+{
+"year": 2016,
+"title": "Integrated performance of a frequency domain multiplexing readout in the SPT-3G receiver",
+"authors": "A. N. Bender, P. A. R. Ade, A. J. Anderson, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9914: 99141D",
+"doi": "https://doi.org/10.1117/12.2232146",
+"num": 229
+},
+{
+"year": 2016,
+"title": "Design Overview of DM Radio Pathfinder Experiment",
+"authors": "M. Silva-Feaver, S. Chaudhuri, H.-M. Cho, et al.",
+"venue": "IEEE Transactions on Applied Superconductivity",
+"tag": "IEEE Trans. Appl. Supercond.",
+"vol": "27 (4)",
+"doi": "https://doi.org/10.1109/tasc.2016.2631425",
+"num": 230
+},
+{
+"year": 2016,
+"title": "Dark Sectors 2016 Workshop: Community Report",
+"authors": "J. Alexander, M. Battaglieri, B. Echenard, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1608.08632",
+"doi": "https://arxiv.org/abs/1608.08632",
+"num": 231
 },
 {
 "year": 2015,
@@ -1775,9 +2315,9 @@
 "authors": "P. A. Ade, R. W. Aikin, D. Barkats, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "814 (2)",
+"vol": "814 (2): 110",
 "doi": "https://doi.org/10.1088/0004-637X/814/2/110",
-"num": 201
+"num": 232
 },
 {
 "year": 2015,
@@ -1787,7 +2327,7 @@
 "tag": "Cryogenics",
 "vol": "72: 65-76",
 "doi": "https://doi.org/10.1016/j.cryogenics.2015.09.002",
-"num": 202
+"num": 233
 },
 {
 "year": 2015,
@@ -1795,9 +2335,9 @@
 "authors": "P. A. Ade, R. W. Aikin, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "812 (2)",
+"vol": "812 (2): 176",
 "doi": "https://doi.org/10.1088/0004-637X/812/2/176",
-"num": 203
+"num": 234
 },
 {
 "year": 2015,
@@ -1805,9 +2345,9 @@
 "authors": "S. Chaudhuri, P. W. Graham, K. Irwin, J. Mardon, S. Rajendran, Y. Zhao",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "92 (7)",
+"vol": "92 (7): 075012",
 "doi": "https://doi.org/10.1103/PhysRevD.92.075012",
-"num": 204
+"num": 235
 },
 {
 "year": 2015,
@@ -1815,9 +2355,9 @@
 "authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "811 (2)",
+"vol": "811 (2): 126",
 "doi": "https://doi.org/10.1088/0004-637X/811/2/126",
-"num": 205
+"num": 236
 },
 {
 "year": 2015,
@@ -1825,9 +2365,9 @@
 "authors": "C. M. Posada, P. A. Ade, Z. Ahmed, et al.",
 "venue": "Superconductor Science and Technology",
 "tag": "Supercond. Sci. Technol.",
-"vol": "28 (9)",
+"vol": "28 (9): 094002",
 "doi": "https://doi.org/10.1088/0953-2048/28/9/094002",
-"num": 206
+"num": 237
 },
 {
 "year": 2015,
@@ -1835,9 +2375,9 @@
 "authors": "K. T. Story, D. Hanson, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "810 (1)",
+"vol": "810 (1): 50",
 "doi": "https://doi.org/10.1088/0004-637X/810/1/50",
-"num": 207
+"num": 238
 },
 {
 "year": 2015,
@@ -1845,9 +2385,9 @@
 "authors": "R. Keisler, S. Hoover, N. Harrington, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "807 (2)",
+"vol": "807 (2): 151",
 "doi": "https://doi.org/10.1088/0004-637X/807/2/151",
-"num": 208
+"num": 239
 },
 {
 "year": 2015,
@@ -1855,9 +2395,9 @@
 "authors": "P. A. Ade, R. W. Aikin, D. Barkats, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "806 (2)",
+"vol": "806 (2): 206",
 "doi": "https://doi.org/10.1088/0004-637X/806/2/206",
-"num": 209
+"num": 240
 },
 {
 "year": 2015,
@@ -1865,9 +2405,9 @@
 "authors": "S. Chaudhuri, J. Gao, K. Irwin",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "25 (3)",
+"vol": "pp. 1",
 "doi": "https://doi.org/10.1109/TASC.2014.2378059",
-"num": 210
+"num": 241
 },
 {
 "year": 2015,
@@ -1877,7 +2417,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "25 (3)",
 "doi": "https://doi.org/10.1109/TASC.2014.2369231",
-"num": 211
+"num": 242
 },
 {
 "year": 2015,
@@ -1885,9 +2425,9 @@
 "authors": "A. T. Crites, J. W. Henning, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "805 (1)",
+"vol": "805 (1): 36",
 "doi": "https://doi.org/10.1088/0004-637X/805/1/36",
-"num": 212
+"num": 243
 },
 {
 "year": 2015,
@@ -1895,9 +2435,9 @@
 "authors": "H. S. Ku, W. F. Kindel, F. Mallet, et al.",
 "venue": "Physical Review A",
 "tag": "Phys. Rev. A",
-"vol": "91 (4)",
+"vol": "91 (4): 042305",
 "doi": "https://doi.org/10.1103/PhysRevA.91.042305",
-"num": 213
+"num": 244
 },
 {
 "year": 2015,
@@ -1907,7 +2447,7 @@
 "tag": "Astropart. Phys.",
 "vol": "63: 66-80",
 "doi": "https://doi.org/10.1016/j.astropartphys.2014.05.014",
-"num": 214
+"num": 245
 },
 {
 "year": 2015,
@@ -1917,7 +2457,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "114 (10): 101301",
 "doi": "https://doi.org/10.1103/PhysRevLett.114.101301",
-"num": 215
+"num": 246
 },
 {
 "year": 2015,
@@ -1925,9 +2465,9 @@
 "authors": "J. Hubmayr, J. Beall, D. Becker, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "106 (7)",
+"vol": "106 (7): 073505",
 "doi": "https://doi.org/10.1063/1.4913418",
-"num": 217
+"num": 247
 },
 {
 "year": 2014,
@@ -1937,7 +2477,7 @@
 "tag": "Magn. Reson. Med.",
 "vol": "72 (6): 1793\u20131800",
 "doi": "https://doi.org/10.1002/mrm.25060",
-"num": 218
+"num": 248
 },
 {
 "year": 2014,
@@ -1945,9 +2485,9 @@
 "authors": "N. Galitzki, P. A. R. Ade, F. E. Angile, et al.",
 "venue": "Journal of Astronomical Instrumentation",
 "tag": "J. Astron. Instrum.",
-"vol": "3 (2)",
+"vol": "3 (2): 1440001",
 "doi": "https://doi.org/10.1142/S2251171714400017",
-"num": 219
+"num": 249
 },
 {
 "year": 2014,
@@ -1955,9 +2495,9 @@
 "authors": "S. Naess, M. Hasselfield, J. McMahon, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2014 (10): 007",
 "doi": "https://doi.org/10.1088/1475-7516/2014/10/007",
-"num": 220
+"num": 250
 },
 {
 "year": 2014,
@@ -1967,7 +2507,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 829\u201334",
 "doi": "https://doi.org/10.1007/s10909-014-1086-8",
-"num": 221
+"num": 251
 },
 {
 "year": 2014,
@@ -1977,7 +2517,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 670\u201376",
 "doi": "https://doi.org/10.1007/s10909-014-1134-4",
-"num": 222
+"num": 252
 },
 {
 "year": 2014,
@@ -1987,7 +2527,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 705\u201311",
 "doi": "https://doi.org/10.1007/s10909-014-1125-5",
-"num": 223
+"num": 253
 },
 {
 "year": 2014,
@@ -1997,7 +2537,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 749\u201354",
 "doi": "https://doi.org/10.1007/s10909-013-1066-4",
-"num": 224
+"num": 254
 },
 {
 "year": 2014,
@@ -2007,7 +2547,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 808\u201314",
 "doi": "https://doi.org/10.1007/s10909-013-1070-8",
-"num": 225
+"num": 255
 },
 {
 "year": 2014,
@@ -2017,7 +2557,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 1015\u201321",
 "doi": "https://doi.org/10.1007/s10909-014-1137-1",
-"num": 226
+"num": 256
 },
 {
 "year": 2014,
@@ -2025,9 +2565,9 @@
 "authors": "P. A. Ade, R. W. Aikin, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "792 (1)",
+"vol": "792 (1): 62",
 "doi": "https://doi.org/10.1088/0004-637X/792/1/62",
-"num": 227
+"num": 257
 },
 {
 "year": 2014,
@@ -2037,7 +2577,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 712-718",
 "doi": "https://doi.org/10.1007/s10909-013-0999-y",
-"num": 228
+"num": 258
 },
 {
 "year": 2014,
@@ -2047,7 +2587,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (3-4): 476\u201382",
 "doi": "https://doi.org/10.1007/s10909-013-1042-z",
-"num": 229
+"num": 259
 },
 {
 "year": 2014,
@@ -2057,7 +2597,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (3-4): 136\u201341",
 "doi": "https://doi.org/10.1007/s10909-014-1089-5",
-"num": 230
+"num": 260
 },
 {
 "year": 2014,
@@ -2067,7 +2607,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (3-4): 383\u201391",
 "doi": "https://doi.org/10.1007/s10909-013-0994-3",
-"num": 231
+"num": 261
 },
 {
 "year": 2014,
@@ -2077,17 +2617,17 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (3-4): 490\u201396",
 "doi": "https://doi.org/10.1007/s10909-014-1160-2",
-"num": 232
+"num": 262
 },
 {
 "year": 2014,
 "title": "An Efficient Superconducting Transformer Design for SQUID Magnetometry",
-"authors": "J. B. Mates, K. D. Irwin, L. R. Vale, G. C. Hilton,  Cho",
+"authors": "J. A. B. Mates, K. D. Irwin, L. R. Vale, G. C. Hilton, H. M. Cho",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (3-4): 483\u201389",
 "doi": "https://doi.org/10.1007/s10909-014-1092-x",
-"num": 233
+"num": 263
 },
 {
 "year": 2014,
@@ -2095,9 +2635,9 @@
 "authors": "J. G. Staguhn, A. Kovacs, R. G. Arendt, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "790 (1)",
+"vol": "790 (1): 77",
 "doi": "https://doi.org/10.1088/0004-637X/790/1/77",
-"num": 234
+"num": 264
 },
 {
 "year": 2014,
@@ -2107,7 +2647,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "112 (24): 241101",
 "doi": "https://doi.org/10.1103/PhysRevLett.112.241101",
-"num": 235
+"num": 265
 },
 {
 "year": 2014,
@@ -2115,9 +2655,9 @@
 "authors": "S. Das, T. Louis, M. R. Nolta, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2014 (04): 014",
 "doi": "https://doi.org/10.1088/1475-7516/2014/04/014",
-"num": 236
+"num": 266
 },
 {
 "year": 2014,
@@ -2127,7 +2667,7 @@
 "tag": "MNRAS",
 "vol": "439 (2): 1556\u201374",
 "doi": "https://doi.org/10.1093/mnras/stu001",
-"num": 237
+"num": 267
 },
 {
 "year": 2014,
@@ -2135,9 +2675,9 @@
 "authors": "A. Kusaka, T. Essinger-Hileman, J. W. Appel, et al.",
 "venue": "Review of Scientific Instruments",
 "tag": "Rev. Sci. Instrum.",
-"vol": "85 (3)",
+"vol": "85 (3): 039901",
 "doi": "https://doi.org/10.1063/1.4867655",
-"num": 238
+"num": 268
 },
 {
 "year": 2014,
@@ -2145,9 +2685,9 @@
 "authors": "C. Ferkinhoff, D. Brisbin, S. Parshley, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "780 (2)",
+"vol": "780 (2): 142",
 "doi": "https://doi.org/10.1088/0004-637X/780/2/142",
-"num": 240
+"num": 269
 },
 {
 "year": 2014,
@@ -2155,9 +2695,9 @@
 "authors": "G. L. Betancourt-Martinez, J. Adams, S. Bandler, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9144: 91443U",
 "doi": "https://doi.org/10.1117/12.2055568",
-"num": 241
+"num": 270
 },
 {
 "year": 2014,
@@ -2165,9 +2705,9 @@
 "authors": "K. MacDermid, A. M. Aboobaker, P. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 915311",
 "doi": "https://doi.org/10.1117/12.2056267",
-"num": 242
+"num": 271
 },
 {
 "year": 2014,
@@ -2175,9 +2715,9 @@
 "authors": "J. Lazear, P. A. R. Ade, D. Benford, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91531L",
 "doi": "https://doi.org/10.1117/12.2056806",
-"num": 243
+"num": 272
 },
 {
 "year": 2014,
@@ -2185,9 +2725,9 @@
 "authors": "T. Essinger-Hileman, A. Ali, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91531I",
 "doi": "https://doi.org/10.1117/12.2056701",
-"num": 244
+"num": 273
 },
 {
 "year": 2014,
@@ -2195,9 +2735,9 @@
 "authors": "J. W. Appel, A. Ali, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91531J",
 "doi": "https://doi.org/10.1117/12.2056530",
-"num": 245
+"num": 274
 },
 {
 "year": 2014,
@@ -2205,9 +2745,9 @@
 "authors": "C. A. Jhabvala, D. J. Benford, R. P. Brekosky, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91533C",
 "doi": "https://doi.org/10.1117/12.2056995",
-"num": 246
+"num": 275
 },
 {
 "year": 2014,
@@ -2215,9 +2755,9 @@
 "authors": "S. R. Dicker, P. R. Ade, J. Aguirre, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91530J",
 "doi": "https://doi.org/10.1117/12.2056455",
-"num": 247
+"num": 276
 },
 {
 "year": 2014,
@@ -2225,9 +2765,9 @@
 "authors": "S. M. Simon, S. Raghunathan, J. W. Appel, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9153: 91530Y",
 "doi": "https://doi.org/10.1117/12.2055576",
-"num": 248
+"num": 277
 },
 {
 "year": 2014,
@@ -2235,9 +2775,9 @@
 "authors": "J. A. Shariff, P. A. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
-"vol": "",
+"vol": "9145: 91450U",
 "doi": "https://doi.org/10.1117/12.2055166",
-"num": 249
+"num": 278
 },
 {
 "year": 2014,
@@ -2245,9 +2785,9 @@
 "authors": "J. D. Soler, P. A. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
-"vol": "",
+"vol": "9145: 91450T",
 "doi": "https://doi.org/10.1117/12.2055413",
-"num": 250
+"num": 279
 },
 {
 "year": 2014,
@@ -2255,9 +2795,9 @@
 "authors": "N. N. Gandilo, P. A. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
-"vol": "",
+"vol": "9145: 91452U",
 "doi": "https://doi.org/10.1117/12.2055156",
-"num": 251
+"num": 280
 },
 {
 "year": 2014,
@@ -2265,9 +2805,9 @@
 "authors": "S. J. Benton, P. A. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
-"vol": "",
+"vol": "9145: 91450V",
 "doi": "https://doi.org/10.1117/12.2056693",
-"num": 252
+"num": 281
 },
 {
 "year": 2014,
@@ -2275,9 +2815,9 @@
 "authors": "I. Buder, P. A. Ade, Z. Ahmed, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VII",
 "tag": null,
-"vol": "",
+"vol": "9153: 915312",
 "doi": "https://doi.org/10.1117/12.2055713",
-"num": 253
+"num": 282
 },
 {
 "year": 2014,
@@ -2285,9 +2825,9 @@
 "authors": "K. S. Karkare, P. A. Ade, Z. Ahmed, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VII",
 "tag": null,
-"vol": "",
+"vol": "9153: 91533B",
 "doi": "https://doi.org/10.1117/12.2056779",
-"num": 254
+"num": 283
 },
 {
 "year": 2014,
@@ -2295,19 +2835,79 @@
 "authors": "D. Becker, C. Gentry, I. Smirnov, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "9078: 907804",
 "doi": "https://doi.org/10.1117/12.2050712",
-"num": 255
+"num": 284
 },
 {
 "year": 2014,
 "title": "The Cosmology Large Angular Scale Surveyor (CLASS) Telescope Architecture",
 "authors": "D. T. Chuss, A. Ali, M. Amiri, et al.",
-"venue": null,
+"venue": "8th European Conference on Antennas and Propagation (EuCAP 2014)",
 "tag": "EuCAP 2014",
 "vol": "pp. 2583\u201387",
 "doi": "https://doi.org/10.1109/EuCAP.2014.6902349",
-"num": 256
+"num": 285
+},
+{
+"year": 2014,
+"title": "ACTPol: on-sky performance and characterization",
+"authors": "E. Grace, J. A. Beall, J. R. Bond, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9153: 915310",
+"doi": "https://doi.org/10.1117/12.2057243",
+"num": 286
+},
+{
+"year": 2014,
+"title": "BICEP3: a 95GHz refracting telescope for degree-scale CMB polarization",
+"authors": "Z. Ahmed, M. Amiri, S. J. Benton, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9153: 91531N",
+"doi": "https://doi.org/10.1117/12.2057224",
+"num": 287
+},
+{
+"year": 2014,
+"title": "OLIMPO: A 4-bands detectors array for balloon-borne observations of the Sunyaev-Zeldovich effect",
+"authors": "A. Coppolecchia, G. Amico, E. S. Battistelli, et al.",
+"venue": "Proceedings of the International School of Physics \"Enrico Fermi\"",
+"tag": "IOS Press",
+"vol": "186",
+"doi": "https://doi.org/10.3254/978-1-61499-476-3-257",
+"num": 288
+},
+{
+"year": 2014,
+"title": "Pre-flight integration and characterization of the SPIDER balloon-borne telescope",
+"authors": "A. S. Rahlin, P. A. R. Ade, M. Amiri, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9153: 915313",
+"doi": "https://doi.org/10.1117/12.2055683",
+"num": 289
+},
+{
+"year": 2014,
+"title": "SPT-3G: a next-generation cosmic microwave background polarization experiment on the South Pole telescope",
+"authors": "B. A. Benson, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "9153: 91531P",
+"doi": "https://doi.org/10.1117/12.2057305",
+"num": 290
+},
+{
+"year": 2014,
+"title": "Planning the Future of U.S. Particle Physics (Snowmass 2013): Chapter 8: Instrumentation Frontier",
+"authors": "M. Demarteau, R. Lipton, H. Nicholson, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:1401.6116",
+"doi": "https://arxiv.org/abs/1401.6116",
+"num": 291
 },
 {
 "year": 2013,
@@ -2317,7 +2917,7 @@
 "tag": "Appl. Opt.",
 "vol": "52 (36): 8747\u201358",
 "doi": "https://doi.org/10.1364/AO.52.008747",
-"num": 262
+"num": 292
 },
 {
 "year": 2013,
@@ -2325,9 +2925,9 @@
 "authors": "O. Noroozian, J. A. B. Mates, D. A. Bennett, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "103 (20)",
+"vol": "103 (20): 202602",
 "doi": "https://doi.org/10.1063/1.4829156",
-"num": 263
+"num": 293
 },
 {
 "year": 2013,
@@ -2337,7 +2937,7 @@
 "tag": "MNRAS",
 "vol": "435 (4): 3469\u201380",
 "doi": "https://doi.org/10.1093/mnras/stt1535",
-"num": 264
+"num": 294
 },
 {
 "year": 2013,
@@ -2345,9 +2945,9 @@
 "authors": "J. L. Sievers, R. A. Hlozek, M. R. Nolta, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2013 (10): 060",
 "doi": "https://doi.org/10.1088/1475-7516/2013/10/060",
-"num": 265
+"num": 295
 },
 {
 "year": 2013,
@@ -2355,9 +2955,9 @@
 "authors": "D. Hanson, S. Hoover, A. Crites, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
-"vol": "111 (14)",
+"vol": "111 (14): 141301",
 "doi": "https://doi.org/10.1103/PhysRevLett.111.141301",
-"num": 266
+"num": 296
 },
 {
 "year": 2013,
@@ -2365,9 +2965,9 @@
 "authors": "M. Hasselfield, M. Hilton, T. A. Marriage, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2013 (07): 008",
 "doi": "https://doi.org/10.1088/1475-7516/2013/07/008",
-"num": 267
+"num": 297
 },
 {
 "year": 2013,
@@ -2375,9 +2975,9 @@
 "authors": "J. Dunkley, E. Calabrese, J. Sievers, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2013 (07): 025",
 "doi": "https://doi.org/10.1088/1475-7516/2013/07/025",
-"num": 268
+"num": 298
 },
 {
 "year": 2013,
@@ -2385,9 +2985,9 @@
 "authors": "M. R. Vissers, J. Gao, M. Sandberg, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "102 (23)",
+"vol": "102 (23): 232603",
 "doi": "https://doi.org/10.1063/1.4804286",
-"num": 269
+"num": 299
 },
 {
 "year": 2013,
@@ -2395,9 +2995,9 @@
 "authors": "E. A. Grace, J. A. Beall, J. Britton, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "23 (3)",
+"vol": "23 (3): 2500704",
 "doi": "https://doi.org/10.1109/TASC.2013.2242191",
-"num": 270
+"num": 300
 },
 {
 "year": 2013,
@@ -2405,9 +3005,9 @@
 "authors": "V. Yefremenko, P. Ade, K. Aird, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "23 (3)",
+"vol": "23 (3): 2100605",
 "doi": "https://doi.org/10.1109/TASC.2012.2235892",
-"num": 271
+"num": 301
 },
 {
 "year": 2013,
@@ -2415,9 +3015,9 @@
 "authors": "J. Hubmayr, J. Beall, D. Becker, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "23 (3)",
+"vol": "23 (3): 2400304",
 "doi": "https://doi.org/10.1109/TASC.2012.2233857",
-"num": 272
+"num": 302
 },
 {
 "year": 2013,
@@ -2425,9 +3025,9 @@
 "authors": "D. Li, J. Gao, J. E. Austermann, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
-"vol": "23 (3)",
+"vol": "23 (3): 1501204",
 "doi": "https://doi.org/10.1109/TASC.2013.2242951",
-"num": 273
+"num": 303
 },
 {
 "year": 2013,
@@ -2435,9 +3035,9 @@
 "authors": "E. Calabrese, R. E. A. Hlozek, N. Battaglia, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
-"vol": "87 (10)",
+"vol": "87 (10): 103012",
 "doi": "https://doi.org/10.1103/PhysRevD.87.103012",
-"num": 274
+"num": 304
 },
 {
 "year": 2013,
@@ -2447,7 +3047,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "110 (14): 147002",
 "doi": "https://doi.org/10.1103/PhysRevLett.110.147002",
-"num": 275
+"num": 305
 },
 {
 "year": 2013,
@@ -2457,7 +3057,7 @@
 "tag": "MNRAS",
 "vol": "430 (4): 2513\u201333",
 "doi": "https://doi.org/10.1093/mnras/sts612",
-"num": 276
+"num": 306
 },
 {
 "year": 2013,
@@ -2465,9 +3065,9 @@
 "authors": "A. A. Fraisse, P. A. Ade, M. Amiri, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
-"vol": "",
+"vol": "2013 (04): 047",
 "doi": "https://doi.org/10.1088/1475-7516/2013/04/047",
-"num": 277
+"num": 307
 },
 {
 "year": 2013,
@@ -2477,7 +3077,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "110 (13): 138302",
 "doi": "https://doi.org/10.1103/PhysRevLett.110.138302",
-"num": 278
+"num": 308
 },
 {
 "year": 2013,
@@ -2485,29 +3085,39 @@
 "authors": "R. Duenner, M. Hasselfield, T. A. Marriage, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "762 (1)",
+"vol": "762 (1): 10",
 "doi": "https://doi.org/10.1088/0004-637X/762/1/10",
-"num": 279
+"num": 309
+},
+{
+"year": 2013,
+"title": "Sensor Compendium",
+"authors": "M. Artuso, M. Battaglia, G. Bolla, et al.",
+"venue": "Snowmass 2013 report",
+"tag": "OSTI",
+"vol": "OSTI 1128407",
+"doi": "https://doi.org/10.2172/1128407",
+"num": 310
 },
 {
 "year": 2012,
 "title": "Current distribution and transition width in superconducting transition-edge sensors",
-"authors": "D. S. Swetz, D. A. Bennett, K. D. Irwin, D. R. Schmidt,  Ullom",
+"authors": "D. S. Swetz, D. A. Bennett, K. D. Irwin, D. R. Schmidt, J. N. Ullom",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "101 (24)",
+"vol": "101 (24): 242603",
 "doi": "https://doi.org/10.1063/1.4771984",
-"num": 280
+"num": 311
 },
 {
 "year": 2012,
 "title": "The MARE project: a new Re-187 neutrino mass experiment with sub eV sensitivity",
 "authors": "D. Schaeffer, F. Gatti, G. Gallinaro, et al.",
-"venue": null,
-"tag": null,
-"vol": "394",
+"venue": "Nuclear Physics B - Proceedings Supplements",
+"tag": "Nucl. Phys. B Proc. Suppl.",
+"vol": "221: 394",
 "doi": "https://doi.org/10.1016/j.nuclphysbps.2011.10.042",
-"num": 281
+"num": 312
 },
 {
 "year": 2012,
@@ -2515,9 +3125,9 @@
 "authors": "J. Gao, M. R. Vissers, M. O. Sandberg, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "101 (14)",
+"vol": "101 (14): 142602",
 "doi": "https://doi.org/10.1063/1.4756916",
-"num": 282
+"num": 313
 },
 {
 "year": 2012,
@@ -2527,7 +3137,7 @@
 "tag": "Exp. Astron.",
 "vol": "34 (2): 519-549",
 "doi": "https://doi.org/10.1007/s10686-011-9224-7",
-"num": 283
+"num": 314
 },
 {
 "year": 2012,
@@ -2537,7 +3147,7 @@
 "tag": "Rev. Sci. Instrum.",
 "vol": "83 (9): 093113",
 "doi": "https://doi.org/10.1063/1.4754630",
-"num": 284
+"num": 315
 },
 {
 "year": 2012,
@@ -2545,9 +3155,9 @@
 "authors": "N. Hand, G. E. Addison, E. Aubourg, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
-"vol": "109 (4)",
+"vol": "109 (4): 041101",
 "doi": "https://doi.org/10.1103/PhysRevLett.109.041101",
-"num": 285
+"num": 316
 },
 {
 "year": 2012,
@@ -2555,9 +3165,9 @@
 "authors": "S. M. Anton, C. Mueller, J. S. Birenbaum, et al.",
 "venue": "Physical Review B",
 "tag": "Phys. Rev. B",
-"vol": "85 (22)",
+"vol": "85 (22): 224505",
 "doi": "https://doi.org/10.1103/PhysRevB.85.224505",
-"num": 286
+"num": 317
 },
 {
 "year": 2012,
@@ -2567,7 +3177,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 904-910",
 "doi": "https://doi.org/10.1007/s10909-011-0420-7",
-"num": 287
+"num": 318
 },
 {
 "year": 2012,
@@ -2577,7 +3187,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 865-871",
 "doi": "https://doi.org/10.1007/s10909-012-0491-0",
-"num": 288
+"num": 319
 },
 {
 "year": 2012,
@@ -2587,7 +3197,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 879\u201384",
 "doi": "https://doi.org/10.1007/s10909-012-0612-9",
-"num": 289
+"num": 320
 },
 {
 "year": 2012,
@@ -2597,7 +3207,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 713\u201320",
 "doi": "https://doi.org/10.1007/s10909-012-0463-4",
-"num": 290
+"num": 321
 },
 {
 "year": 2012,
@@ -2607,7 +3217,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 917\u201322",
 "doi": "https://doi.org/10.1007/s10909-012-0554-2",
-"num": 291
+"num": 322
 },
 {
 "year": 2012,
@@ -2617,7 +3227,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 827-833",
 "doi": "https://doi.org/10.1007/s10909-012-0510-1",
-"num": 292
+"num": 323
 },
 {
 "year": 2012,
@@ -2627,7 +3237,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 588\u201394",
 "doi": "https://doi.org/10.1007/s10909-012-0586-7",
-"num": 293
+"num": 324
 },
 {
 "year": 2012,
@@ -2637,17 +3247,17 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 595\u2013601",
 "doi": "https://doi.org/10.1007/s10909-012-0509-7",
-"num": 294
+"num": 325
 },
 {
 "year": 2012,
 "title": "Flux-Ramp Modulation for SQUID Multiplexing",
-"authors": "J. B. Mates, K. D. Irwin, L. R. Vale, G. C. Hilton, J. Gao,  Lehnert",
+"authors": "J. A. B. Mates, K. D. Irwin, L. R. Vale, G. C. Hilton, J. Gao, K. W. Lehnert",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 707\u201312",
 "doi": "https://doi.org/10.1007/s10909-012-0518-6",
-"num": 295
+"num": 326
 },
 {
 "year": 2012,
@@ -2657,7 +3267,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "167 (5-6): 1167-1172",
 "doi": "https://doi.org/10.1007/s10909-012-0584-9",
-"num": 296
+"num": 327
 },
 {
 "year": 2012,
@@ -2665,9 +3275,9 @@
 "authors": "E. D. Reese, T. Mroczkowski, F. Menanteau, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "751 (1)",
+"vol": "751 (1): 12",
 "doi": "https://doi.org/10.1088/0004-637X/751/1/12",
-"num": 298
+"num": 328
 },
 {
 "year": 2012,
@@ -2677,7 +3287,7 @@
 "tag": null,
 "vol": "pp. 522\u201327",
 "doi": "https://doi.org/10.1007/s10909-011-0428-z",
-"num": 299
+"num": 329
 },
 {
 "year": 2012,
@@ -2687,7 +3297,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 152\u201360",
 "doi": "https://doi.org/10.1007/s10909-012-0601-z",
-"num": 300
+"num": 330
 },
 {
 "year": 2012,
@@ -2697,7 +3307,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 254\u201368",
 "doi": "https://doi.org/10.1007/s10909-012-0544-4",
-"num": 301
+"num": 331
 },
 {
 "year": 2012,
@@ -2705,9 +3315,9 @@
 "authors": "R. Hlozek, J. Dunkley, G. Addison, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "749 (1)",
+"vol": "749 (1): 90",
 "doi": "https://doi.org/10.1088/0004-637X/749/1/90",
-"num": 302
+"num": 332
 },
 {
 "year": 2012,
@@ -2715,9 +3325,9 @@
 "authors": "G. M. Stiehl, W. B. Doriese, J. W. Fowler, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "100 (7)",
+"vol": "100 (7): 072601",
 "doi": "https://doi.org/10.1063/1.3684807",
-"num": 303
+"num": 333
 },
 {
 "year": 2012,
@@ -2725,9 +3335,9 @@
 "authors": "A. Hajian, M. P. Viero, G. Addison, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "744 (1)",
+"vol": "744 (1): 40",
 "doi": "https://doi.org/10.1088/0004-637X/744/1/40",
-"num": 304
+"num": 334
 },
 {
 "year": 2012,
@@ -2735,9 +3345,9 @@
 "authors": "S. Kernasovskiy, P. A. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VI",
 "tag": null,
-"vol": "",
+"vol": "8452: 84521B",
 "doi": "https://doi.org/10.1117/12.926934",
-"num": 305
+"num": 335
 },
 {
 "year": 2012,
@@ -2745,9 +3355,9 @@
 "authors": "R. W. Ogburn, P. A. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VI",
 "tag": null,
-"vol": "",
+"vol": "8452: 84521A",
 "doi": "https://doi.org/10.1117/12.925731",
-"num": 306
+"num": 336
 },
 {
 "year": 2012,
@@ -2755,9 +3365,9 @@
 "authors": "E. Figueroa-Feliciano, J. S. Adams, R. Baker, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8443: 84431B",
 "doi": "https://doi.org/10.1117/12.927167",
-"num": 307
+"num": 337
 },
 {
 "year": 2012,
@@ -2765,9 +3375,9 @@
 "authors": "D. Bintley, M. J. MacIntosh, W. S. Holland, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 845208",
 "doi": "https://doi.org/10.1117/12.926613",
-"num": 308
+"num": 338
 },
 {
 "year": 2012,
@@ -2775,9 +3385,9 @@
 "authors": "E. M. George, P. Ade, K. A. Aird, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 84521F",
 "doi": "https://doi.org/10.1117/12.925586",
-"num": 309
+"num": 339
 },
 {
 "year": 2012,
@@ -2785,9 +3395,9 @@
 "authors": "J. E. Austermann, K. A. Aird, J. A. Beall, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 84521E",
 "doi": "https://doi.org/10.1117/12.927286",
-"num": 310
+"num": 340
 },
 {
 "year": 2012,
@@ -2795,9 +3405,9 @@
 "authors": "J. T. Sayre, P. Ade, K. A. Aird, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 845239",
 "doi": "https://doi.org/10.1117/12.927035",
-"num": 311
+"num": 341
 },
 {
 "year": 2012,
@@ -2805,9 +3415,9 @@
 "authors": "J. W. Henning, P. Ade, K. A. Aird, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 84523A",
 "doi": "https://doi.org/10.1117/12.927172",
-"num": 312
+"num": 342
 },
 {
 "year": 2012,
@@ -2815,9 +3425,9 @@
 "authors": "K. Story, E. Leitch, P. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8451: 84510T",
 "doi": "https://doi.org/10.1117/12.925808",
-"num": 313
+"num": 343
 },
 {
 "year": 2012,
@@ -2825,9 +3435,9 @@
 "authors": "C. Ferkinhoff, T. Nikola, S. C. Parshley, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 845207",
 "doi": "https://doi.org/10.1117/12.927237",
-"num": 314
+"num": 344
 },
 {
 "year": 2012,
@@ -2835,9 +3445,79 @@
 "authors": "J. G. Staguhn, D. J. Benford, D. J. Fixsen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8452: 84520T",
 "doi": "https://doi.org/10.1117/12.927037",
-"num": 315
+"num": 345
+},
+{
+"year": 2012,
+"title": "An Overview of the SPTpol Experiment",
+"authors": "L. E. Bleem, P. A. R. Ade, K. A. Aird, et al.",
+"venue": "Journal of Low Temperature Physics",
+"tag": "J. Low Temp. Phys.",
+"vol": "167 (5-6): 859\u2013864",
+"doi": "https://doi.org/10.1007/s10909-012-0505-y",
+"num": 346
+},
+{
+"year": 2012,
+"title": "Antenna-coupled TES bolometers for the Keck array, Spider, and Polar-1",
+"authors": "R. C. O'Brient, P. A. R. Ade, Z. Ahmed, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "8452: 84521G",
+"doi": "https://doi.org/10.1117/12.927214",
+"num": 347
+},
+{
+"year": 2012,
+"title": "Detectors for the South Pole Telescope",
+"authors": "C. L. Chang, P. A. R. Ade, K. A. Aird, et al.",
+"venue": "Physics Procedia",
+"tag": "Phys. Procedia",
+"vol": "37: 1381\u20131388",
+"doi": "https://doi.org/10.1016/j.phpro.2012.02.476",
+"num": 348
+},
+{
+"year": 2012,
+"title": "Optical characterization of the Keck array polarimeter at the South Pole",
+"authors": "A. G. Vieregg, P. A. R. Ade, R. W. Aikin, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "8452: 845226",
+"doi": "https://doi.org/10.1117/12.926639",
+"num": 349
+},
+{
+"year": 2012,
+"title": "Progress toward BLISS, the background-limited infrared-submillimeter spectrograph for SPICA",
+"authors": "C. M. Bradford, A. D. Beyer, M. E. Kenyon, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "8442: 84420P",
+"doi": "https://doi.org/10.1117/12.926843",
+"num": 350
+},
+{
+"year": 2012,
+"title": "The EBEX cryostat and supporting electronics",
+"authors": "I. Sagiv, A. M. Aboobaker, C. Bao, et al.",
+"venue": "Twelfth Marcel Grossmann Meeting",
+"tag": "World Scientific",
+"vol": "pp. 2166\u20132176",
+"doi": "https://doi.org/10.1142/9789814374552_0429",
+"num": 351
+},
+{
+"year": 2012,
+"title": "The x-ray microcalorimeter spectrometer onboard Athena",
+"authors": "J. W. den Herder, D. Bagnali, S. R. Bandler, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "8443: 84432B",
+"doi": "https://doi.org/10.1117/12.924269",
+"num": 352
 },
 {
 "year": 2011,
@@ -2845,9 +3525,9 @@
 "authors": "A. Hajian, V. Acquaviva, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "740 (2)",
+"vol": "740 (2): 86",
 "doi": "https://doi.org/10.1088/0004-637X/740/2/86",
-"num": 316
+"num": 353
 },
 {
 "year": 2011,
@@ -2857,7 +3537,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "652 (1): 302\u20135",
 "doi": "https://doi.org/10.1016/j.nima.2010.09.154",
-"num": 317
+"num": 354
 },
 {
 "year": 2011,
@@ -2865,9 +3545,9 @@
 "authors": "J. Dunkley, R. Hlozek, J. Sievers, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "739 (1)",
+"vol": "739 (1): 52",
 "doi": "https://doi.org/10.1088/0004-637X/739/1/52",
-"num": 318
+"num": 355
 },
 {
 "year": 2011,
@@ -2875,9 +3555,9 @@
 "authors": "D. T. O'Dea, P. A. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "738 (1)",
+"vol": "738 (1): 63",
 "doi": "https://doi.org/10.1088/0004-637X/738/1/63",
-"num": 319
+"num": 356
 },
 {
 "year": 2011,
@@ -2885,9 +3565,9 @@
 "authors": "T. A. Marriage, V. Acquaviva, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "737 (2)",
+"vol": "737 (2): 61",
 "doi": "https://doi.org/10.1088/0004-637X/737/2/61",
-"num": 320
+"num": 357
 },
 {
 "year": 2011,
@@ -2895,9 +3575,9 @@
 "authors": "N. Hand, J. W. Appel, N. Battaglia, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "736 (1)",
+"vol": "736 (1): 39",
 "doi": "https://doi.org/10.1088/0004-637X/736/1/39",
-"num": 321
+"num": 358
 },
 {
 "year": 2011,
@@ -2905,9 +3585,9 @@
 "authors": "B. D. Sherwin, J. Dunkley, S. Das, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
-"vol": "107 (1)",
+"vol": "107 (2): 021302",
 "doi": "https://doi.org/10.1103/PhysRevLett.107.021302",
-"num": 322
+"num": 359
 },
 {
 "year": 2011,
@@ -2915,9 +3595,9 @@
 "authors": "S. Das, B. D. Sherwin, P. Aguirre, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
-"vol": "107 (1)",
+"vol": "107 (2): 021301",
 "doi": "https://doi.org/10.1103/PhysRevLett.107.021301",
-"num": 323
+"num": 360
 },
 {
 "year": 2011,
@@ -2925,9 +3605,9 @@
 "authors": "R. G. Arendt, J. V. George, J. G. Staguhn, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "734 (1)",
+"vol": "734 (1): 54",
 "doi": "https://doi.org/10.1088/0004-637X/734/1/54",
-"num": 324
+"num": 361
 },
 {
 "year": 2011,
@@ -2935,9 +3615,9 @@
 "authors": "J. Gao, L. R. Vale, J. B. Mates, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "98 (23)",
+"vol": "98 (23): 232508",
 "doi": "https://doi.org/10.1063/1.3597156",
-"num": 325
+"num": 362
 },
 {
 "year": 2011,
@@ -2945,9 +3625,9 @@
 "authors": "D. S. Swetz, P. A. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
-"vol": "194 (2)",
+"vol": "194 (2): 41",
 "doi": "https://doi.org/10.1088/0067-0049/194/2/41",
-"num": 326
+"num": 363
 },
 {
 "year": 2011,
@@ -2957,7 +3637,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "21 (3): 196\u201398",
 "doi": "https://doi.org/10.1109/TASC.2010.2090313",
-"num": 327
+"num": 364
 },
 {
 "year": 2011,
@@ -2967,7 +3647,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "21 (3): 452\u201355",
 "doi": "https://doi.org/10.1109/TASC.2010.2089403",
-"num": 328
+"num": 365
 },
 {
 "year": 2011,
@@ -2977,7 +3657,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "21 (3): 203\u20136",
 "doi": "https://doi.org/10.1109/TASC.2010.2090630",
-"num": 329
+"num": 366
 },
 {
 "year": 2011,
@@ -2987,7 +3667,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "21 (3): 298\u2013301",
 "doi": "https://doi.org/10.1109/TASC.2010.2091483",
-"num": 330
+"num": 367
 },
 {
 "year": 2011,
@@ -2997,7 +3677,7 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "106 (22): 220502",
 "doi": "https://doi.org/10.1103/PhysRevLett.106.220502",
-"num": 331
+"num": 368
 },
 {
 "year": 2011,
@@ -3005,9 +3685,9 @@
 "authors": "N. Sehgal, H. Trac, V. Acquaviva, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "732 (1)",
+"vol": "732 (1): 44",
 "doi": "https://doi.org/10.1088/0004-637X/732/1/44",
-"num": 332
+"num": 369
 },
 {
 "year": 2011,
@@ -3015,9 +3695,9 @@
 "authors": "T. A. Marriage, J. Baptiste Juin, Y. Lin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "731 (2)",
+"vol": "731 (2): 100",
 "doi": "https://doi.org/10.1088/0004-637X/731/2/100",
-"num": 333
+"num": 370
 },
 {
 "year": 2011,
@@ -3025,9 +3705,9 @@
 "authors": "S. Das, T. A. Marriage, P. A. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
-"vol": "729 (1)",
+"vol": "729 (1): 62",
 "doi": "https://doi.org/10.1088/0004-637X/729/1/62",
-"num": 334
+"num": 371
 },
 {
 "year": 2011,
@@ -3035,9 +3715,59 @@
 "authors": "D. Becker, C. Gentry, P. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "8022: 802206",
 "doi": "https://doi.org/10.1117/12.884374",
-"num": 335
+"num": 372
+},
+{
+"year": 2011,
+"title": "Superconducting microwave resonant circuits for the detection of photons from microwaves through gamma rays",
+"authors": "K. D. Irwin, J. Gao, G. C. Hilton, et al.",
+"venue": "2011 IEEE MTT-S International Microwave Symposium",
+"tag": "IEEE",
+"vol": "pp. 1\u20134",
+"doi": "https://doi.org/10.1109/mwsym.2011.5972694",
+"num": 373
+},
+{
+"year": 2011,
+"title": "The Ara OB1a association: stellar population and star formation history",
+"authors": "T. A. Marriage, V. Acquaviva, P. A. R. Ade, et al.",
+"venue": "Astronomy & Astrophysics",
+"tag": "A&A",
+"vol": "531: A73",
+"doi": "https://doi.org/10.1051/0004-6361/201015497",
+"num": 374
+},
+{
+"year": 2011,
+"title": "Enabling Technologies for the High-Resolution Imaging Spectrometer of the Next NASA X-Ray Astronomy Mission - Options, Status, and Roadmap",
+"authors": "C. A. Kilbourne, S. R. Bandler, J. A. Chervenak, et al.",
+"venue": "Workshop on X-ray Mission Architectural Concepts (Linthicum, MD, 2011)",
+"tag": "NTRS",
+"vol": "NASA NTRS 20120008251",
+"doi": "https://ntrs.nasa.gov/citations/20120008251",
+"num": 375
+},
+{
+"year": 2011,
+"title": "The Microsystem at the Centre of SCUBA-2 Detector Technology Installed in the James Clark Maxwell Telescope in Hawaii",
+"authors": "A. Walton, W. J. Parkes, J. G. Terry, et al.",
+"venue": "Proc. Smart Systems Integration 2011",
+"tag": "Search",
+"vol": "",
+"doi": "https://scholar.google.com/scholar?q=%22The%20Microsystem%20at%20the%20Centre%20of%20SCUBA-2%20Detector%20Technology%20Installed%20in%20the%20James%20Clark%20Maxwell%20Telescope%20in%20Hawaii%22",
+"num": 376
+},
+{
+"year": 2011,
+"title": "Electromagnetic and Particle Detection and Readout",
+"authors": "K. D. Irwin, J. Clarke",
+"venue": "100 Years of Superconductivity (CRC Press)",
+"tag": "CRC Press",
+"vol": "",
+"doi": "https://doi.org/10.1201/b11312-9",
+"num": 377
 },
 {
 "year": 2010,
@@ -3047,7 +3777,7 @@
 "tag": "ApJS",
 "vol": "191 (2): 423-438",
 "doi": "https://doi.org/10.1088/0067-0049/191/2/423",
-"num": 336
+"num": 378
 },
 {
 "year": 2010,
@@ -3057,7 +3787,7 @@
 "tag": "ApJ",
 "vol": "723 (2): 1523-1541",
 "doi": "https://doi.org/10.1088/0004-637X/723/2/1523",
-"num": 337
+"num": 379
 },
 {
 "year": 2010,
@@ -3067,7 +3797,7 @@
 "tag": "ApJ",
 "vol": "722 (2): 1148-1161",
 "doi": "https://doi.org/10.1088/0004-637X/722/2/1148",
-"num": 338
+"num": 380
 },
 {
 "year": 2010,
@@ -3075,9 +3805,9 @@
 "authors": "L. Spietz, K. Irwin, M. Lee, J. Aumentado",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "97 (14)",
+"vol": "97 (14): 142502",
 "doi": "https://doi.org/10.1063/1.3497008",
-"num": 339
+"num": 381
 },
 {
 "year": 2010,
@@ -3087,7 +3817,7 @@
 "tag": "ApJ",
 "vol": "716 (1): 739\u201345",
 "doi": "https://doi.org/10.1088/0004-637X/716/1/739",
-"num": 340
+"num": 382
 },
 {
 "year": 2010,
@@ -3095,19 +3825,19 @@
 "authors": "M. D. Niemack, J. Beyer, H. M. Cho, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "96 (16)",
+"vol": "96 (16): 163509",
 "doi": "https://doi.org/10.1063/1.3378772",
-"num": 341
+"num": 383
 },
 {
 "year": 2010,
 "title": "Code-division multiplexing of superconducting transition-edge sensor arrays",
 "authors": "K. D. Irwin, M. D. Niemack, J. Beyer, et al.",
-"venue": null,
-"tag": null,
-"vol": "",
+"venue": "Superconductor Science and Technology",
+"tag": "Supercond. Sci. Technol.",
+"vol": "23 (3): 034004",
 "doi": "https://doi.org/10.1088/0953-2048/23/3/034004",
-"num": 342
+"num": 384
 },
 {
 "year": 2010,
@@ -3115,9 +3845,9 @@
 "authors": "R. D. Horansky, G. M. Stiehl, J. A. Beall, et al.",
 "venue": "Journal of Applied Physics",
 "tag": "J. Appl. Phys.",
-"vol": "107 (4)",
+"vol": "107 (4): 044512",
 "doi": "https://doi.org/10.1063/1.3309279",
-"num": 343
+"num": 385
 },
 {
 "year": 2010,
@@ -3127,7 +3857,7 @@
 "tag": "Proc. SPIE",
 "vol": "",
 "doi": "https://doi.org/10.1117/12.857423",
-"num": 344
+"num": 386
 },
 {
 "year": 2010,
@@ -3135,9 +3865,9 @@
 "authors": "C. Ferkinhoff, T. Nikola, S. C. Parshley, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77410Y",
 "doi": "https://doi.org/10.1117/12.857018",
-"num": 345
+"num": 387
 },
 {
 "year": 2010,
@@ -3145,9 +3875,9 @@
 "authors": "D. Becker, J. Beall, H. Cho, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7670: 76700M",
 "doi": "https://doi.org/10.1117/12.852932",
-"num": 346
+"num": 388
 },
 {
 "year": 2010,
@@ -3155,9 +3885,9 @@
 "authors": "C. D. Sheehy, P. R. Ade, R. W. Aikin, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411R",
 "doi": "https://doi.org/10.1117/12.857871",
-"num": 347
+"num": 389
 },
 {
 "year": 2010,
@@ -3165,9 +3895,9 @@
 "authors": "R. W. Ogburn, P. A. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy V",
 "tag": null,
-"vol": "",
+"vol": "7741: 77411G",
 "doi": "https://doi.org/10.1117/12.857864",
-"num": 348
+"num": 390
 },
 {
 "year": 2010,
@@ -3175,9 +3905,9 @@
 "authors": "A. Orlando, R. W. Aikin, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77410H",
 "doi": "https://doi.org/10.1117/12.857914",
-"num": 349
+"num": 391
 },
 {
 "year": 2010,
@@ -3185,9 +3915,9 @@
 "authors": "J. W. Henning, J. W. Appel, J. E. Austermann, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 774122",
 "doi": "https://doi.org/10.1117/12.859478",
-"num": 350
+"num": 392
 },
 {
 "year": 2010,
@@ -3195,9 +3925,9 @@
 "authors": "M. C. Runyan, P. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411O",
 "doi": "https://doi.org/10.1117/12.857715",
-"num": 351
+"num": 393
 },
 {
 "year": 2010,
@@ -3205,9 +3935,9 @@
 "authors": "M. D. Niemack, P. R. Ade, J. Aguirre, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411S",
 "doi": "https://doi.org/10.1117/12.857464",
-"num": 352
+"num": 394
 },
 {
 "year": 2010,
@@ -3215,9 +3945,9 @@
 "authors": "J. P. Filippini, P. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411N",
 "doi": "https://doi.org/10.1117/12.857720",
-"num": 353
+"num": 395
 },
 {
 "year": 2010,
@@ -3225,9 +3955,9 @@
 "authors": "J. E. Gudmundsson, P. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411M",
 "doi": "https://doi.org/10.1117/12.857925",
-"num": 354
+"num": 396
 },
 {
 "year": 2010,
@@ -3235,9 +3965,9 @@
 "authors": "D. Bintley, M. J. MacIntosh, W. S. Holland, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 774106",
 "doi": "https://doi.org/10.1117/12.856839",
-"num": 355
+"num": 397
 },
 {
 "year": 2010,
@@ -3245,9 +3975,9 @@
 "authors": "P. Wikus, J. S. Adams, R. Baker, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7732: 77321P",
 "doi": "https://doi.org/10.1117/12.857034",
-"num": 356
+"num": 398
 },
 {
 "year": 2010,
@@ -3255,9 +3985,9 @@
 "authors": "J. W. den Herder, L. Kelley, K. Mitsuda, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7732: 77321H",
 "doi": "https://doi.org/10.1117/12.856018",
-"num": 357
+"num": 399
 },
 {
 "year": 2010,
@@ -3267,7 +3997,7 @@
 "tag": "IEEE",
 "vol": "",
 "doi": "https://ieeexplore.ieee.org/document/5612463",
-"num": 358
+"num": 400
 },
 {
 "year": 2010,
@@ -3275,9 +4005,9 @@
 "authors": "J. W. Britton, J. P. Nibarger, K. Yoon, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77410T",
 "doi": "https://doi.org/10.1117/12.857701",
-"num": 359
+"num": 401
 },
 {
 "year": 2010,
@@ -3285,9 +4015,9 @@
 "authors": "D. J. Benford, D. T. Chuss, G. C. Hilton, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411Q",
 "doi": "https://doi.org/10.1117/12.856491",
-"num": 360
+"num": 402
 },
 {
 "year": 2010,
@@ -3295,9 +4025,9 @@
 "authors": "S. A. Bryan, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77412B",
 "doi": "https://doi.org/10.1117/12.857837",
-"num": 361
+"num": 403
 },
 {
 "year": 2010,
@@ -3305,9 +4035,59 @@
 "authors": "D. T. Chuss, P. A. R. Ade, D. J. Benford, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7741: 77411P",
 "doi": "https://doi.org/10.1117/12.857119",
-"num": 362
+"num": 404
+},
+{
+"year": 2010,
+"title": "Initial performance of the BICEP2 antenna-coupled superconducting bolometers at the South Pole",
+"authors": "J. A. Brevik, R. W. Aikin, M. Amiri, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "7741: 77411H",
+"doi": "https://doi.org/10.1117/12.857861",
+"num": 405
+},
+{
+"year": 2010,
+"title": "IXO TES Microcalorimeters: from Focal Plane instruments to Anticoincidence Detectors",
+"authors": "C. Macculi, L. Colasanti, S. Lotti, et al.",
+"venue": "Proceedings of Science",
+"tag": "PoS",
+"vol": "PoS(extremesky2009): 086",
+"doi": "https://doi.org/10.22323/1.096.0086",
+"num": 406
+},
+{
+"year": 2010,
+"title": "Optical performance of the BICEP2 Telescope at the South Pole",
+"authors": "R. W. Aikin, P. A. R. Ade, S. J. Benton, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "7741: 77410V",
+"doi": "https://doi.org/10.1117/12.857868",
+"num": 407
+},
+{
+"year": 2010,
+"title": "The background-limited infrared-submillimeter spectrograph (BLISS) for SPICA: a design study",
+"authors": "C. M. Bradford, J. J. Bock, W. A. Holmes, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "7731: 77310S",
+"doi": "https://doi.org/10.1117/12.857779",
+"num": 408
+},
+{
+"year": 2010,
+"title": "Performance of a Microstrip-coupled TES Imaging Module for CMB Polarimetry",
+"authors": "M. D. Audley, D. Glowacka, D. J. Goldie, et al.",
+"venue": "Proc. 21st Int. Symp. on Space Terahertz Technology (Oxford, 2010)",
+"tag": "PDF",
+"vol": "pp. 76\u201384",
+"doi": "https://www.nrao.edu/meetings/isstt/papers/2010/2010076084.pdf",
+"num": 409
 },
 {
 "year": 2009,
@@ -3317,17 +4097,17 @@
 "tag": "ApJ",
 "vol": "705 (1): 226\u201336",
 "doi": "https://doi.org/10.1088/0004-637X/705/1/226",
-"num": 365
+"num": 410
 },
 {
 "year": 2009,
 "title": "Microcalorimeter arrays for ultra-high energy resolution X- and gamma-ray detection",
 "authors": "A. S. Hoover, M. K. Bacrania, N. J. Hoteling, et al.",
 "venue": "Journal of Radioanalytical and Nuclear Chemistry",
-"tag": null,
+"tag": "J. Radioanal. Nucl. Chem.",
 "vol": "282 (1): 227\u201332",
 "doi": "https://doi.org/10.1007/s10967-009-0223-3",
-"num": 366
+"num": 411
 },
 {
 "year": 2009,
@@ -3335,9 +4115,9 @@
 "authors": "L. Spietz, K. Irwin, J. Aumentado",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "95 (9)",
+"vol": "95 (9): 092505",
 "doi": "https://doi.org/10.1063/1.3220061",
-"num": 367
+"num": 412
 },
 {
 "year": 2009,
@@ -3347,7 +4127,7 @@
 "tag": "ApJ",
 "vol": "701 (2): 1872\u201379",
 "doi": "https://doi.org/10.1088/0004-637X/701/2/1872",
-"num": 368
+"num": 413
 },
 {
 "year": 2009,
@@ -3357,7 +4137,7 @@
 "tag": "IEEE Trans. Nucl. Sci.",
 "vol": "56 (4): 2299\u20132302",
 "doi": "https://doi.org/10.1109/TNS.2009.2022754",
-"num": 369
+"num": 414
 },
 {
 "year": 2009,
@@ -3367,7 +4147,7 @@
 "tag": "IEEE Trans. Nucl. Sci.",
 "vol": "56 (4): 2284\u201389",
 "doi": "https://doi.org/10.1109/TNS.2009.2022938",
-"num": 370
+"num": 415
 },
 {
 "year": 2009,
@@ -3377,17 +4157,17 @@
 "tag": "IEEE Trans. Nucl. Sci.",
 "vol": "56 (4): 2294\u201398",
 "doi": "https://doi.org/10.1109/TNS.2009.2022160",
-"num": 371
+"num": 416
 },
 {
 "year": 2009,
 "title": "Bandwidth and Dynamic Range of a Widely Tunable Josephson Parametric Amplifier",
-"authors": "M. A. Castellanos-Beltran, K. D. Irwin, L. R. Vale, G. C. Hilton,  Lehnert",
+"authors": "M. A. Castellanos-Beltran, K. D. Irwin, L. R. Vale, G. C. Hilton, K. W. Lehnert",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 944\u201347",
 "doi": "https://doi.org/10.1109/TASC.2009.2018119",
-"num": 372
+"num": 417
 },
 {
 "year": 2009,
@@ -3397,7 +4177,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 382\u201385",
 "doi": "https://doi.org/10.1109/TASC.2009.2018507",
-"num": 373
+"num": 418
 },
 {
 "year": 2009,
@@ -3407,7 +4187,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 536\u201339",
 "doi": "https://doi.org/10.1109/TASC.2009.2017945",
-"num": 374
+"num": 419
 },
 {
 "year": 2009,
@@ -3417,17 +4197,17 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 553\u201356",
 "doi": "https://doi.org/10.1109/TASC.2009.2019129",
-"num": 375
+"num": 420
 },
 {
 "year": 2009,
 "title": "Anomalous Thermal Behavior in Microcalorimeter Gamma-Ray Detectors",
-"authors": "R. D. Horansky, J. A. Beall, K. D. Irwin,  Ullom",
-"venue": null,
+"authors": "R. D. Horansky, J. A. Beall, K. D. Irwin, et al.",
+"venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 733\u201336",
 "doi": "https://doi.org/10.1063/1.3292446",
-"num": 376
+"num": 421
 },
 {
 "year": 2009,
@@ -3437,7 +4217,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 757",
 "doi": "https://doi.org/10.1063/1.3292449",
-"num": 377
+"num": 422
 },
 {
 "year": 2009,
@@ -3447,17 +4227,17 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 471",
 "doi": "https://doi.org/10.1063/1.3292380",
-"num": 378
+"num": 423
 },
 {
 "year": 2009,
 "title": "Shannon Limits for Low-Temperature Detector Readout",
-"authors": " Irwin",
+"authors": "K. D. Irwin, B. Young, B. Cabrera, A. Miller",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 229\u201336",
 "doi": "https://doi.org/10.1063/1.3292320",
-"num": 379
+"num": 424
 },
 {
 "year": 2009,
@@ -3467,7 +4247,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 375\u201378",
 "doi": "https://doi.org/10.1063/1.3292356",
-"num": 380
+"num": 425
 },
 {
 "year": 2009,
@@ -3477,7 +4257,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 34",
 "doi": "https://doi.org/10.1063/1.3292349",
-"num": 381
+"num": 426
 },
 {
 "year": 2009,
@@ -3487,7 +4267,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 426",
 "doi": "https://doi.org/10.1063/1.3292368",
-"num": 382
+"num": 427
 },
 {
 "year": 2009,
@@ -3497,7 +4277,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 450",
 "doi": "https://doi.org/10.1063/1.3292375",
-"num": 383
+"num": 428
 },
 {
 "year": 2009,
@@ -3507,7 +4287,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 211",
 "doi": "https://doi.org/10.1063/1.3292317",
-"num": 384
+"num": 429
 },
 {
 "year": 2009,
@@ -3517,17 +4297,17 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 237",
 "doi": "https://doi.org/10.1063/1.3292321",
-"num": 385
+"num": 430
 },
 {
 "year": 2009,
 "title": "The Detector and Readout Systems of the Micro-X High Resolution Microcalorimeter X-Ray Imaging Rocket",
 "authors": "P. Wikus, W. B. Doriese, M. E. Eckart, et al.",
-"venue": null,
+"venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 434",
 "doi": "https://doi.org/10.1063/1.3292371",
-"num": 386
+"num": 431
 },
 {
 "year": 2009,
@@ -3537,7 +4317,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 479",
 "doi": "https://doi.org/10.1063/1.3292382",
-"num": 387
+"num": 432
 },
 {
 "year": 2009,
@@ -3547,7 +4327,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 490",
 "doi": "https://doi.org/10.1063/1.3292386",
-"num": 388
+"num": 433
 },
 {
 "year": 2009,
@@ -3557,7 +4337,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 494",
 "doi": "https://doi.org/10.1063/1.3292387",
-"num": 389
+"num": 434
 },
 {
 "year": 2009,
@@ -3567,7 +4347,7 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 498",
 "doi": "https://doi.org/10.1063/1.3292388",
-"num": 390
+"num": 435
 },
 {
 "year": 2009,
@@ -3577,17 +4357,17 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 515",
 "doi": "https://doi.org/10.1063/1.3292392",
-"num": 391
+"num": 436
 },
 {
 "year": 2009,
 "title": "SPTpol: an instrument for CMB polarization",
 "authors": "J. J. McMahon, K. A. Aird, B. A. Benson, et al.",
-"venue": null,
+"venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 511",
 "doi": "https://doi.org/10.1063/1.3292391",
-"num": 392
+"num": 437
 },
 {
 "year": 2009,
@@ -3597,7 +4377,7 @@
 "tag": "Search",
 "vol": "pp. 573\u201377",
 "doi": "https://scholar.google.com/scholar?q=%22Micro-x%2C%20the%20high%20resolution%20sounding%20rocket%20X-ray%20imaging%20spectrometer%22",
-"num": 393
+"num": 438
 },
 {
 "year": 2009,
@@ -3607,7 +4387,67 @@
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 31",
 "doi": "https://doi.org/10.1063/1.3292343",
-"num": 394
+"num": 439
+},
+{
+"year": 2009,
+"title": "Multiplexed readout of CMB polarimeters",
+"authors": "M. Dobbs, M. Halpern, K. D. Irwin, et al.",
+"venue": "Journal of Physics: Conference Series",
+"tag": "J. Phys. Conf. Ser.",
+"vol": "155: 012004",
+"doi": "https://doi.org/10.1088/1742-6596/155/1/012004",
+"num": 440
+},
+{
+"year": 2009,
+"title": "SuperCDMS Detector Fabrication Advances",
+"authors": "P. L. Brink, Z. Ahmed, D. S. Akerib, et al.",
+"venue": "AIP Conference Proceedings",
+"tag": "AIP Conf. Proc.",
+"vol": "pp. 655\u2013658",
+"doi": "https://doi.org/10.1063/1.3292427",
+"num": 441
+},
+{
+"year": 2009,
+"title": "Superconducting Detector Arrays for Far-Infrared to mm-Wave Astrophysics",
+"authors": "J. J. Bock, L. Armus, J. Bally, et al.",
+"venue": "Astro2010 Decadal Survey technology white paper",
+"tag": "Search",
+"vol": "no. 45",
+"doi": "https://scholar.google.com/scholar?q=%22Superconducting%20Detector%20Arrays%20for%20Far-Infrared%20to%20mm-Wave%20Astrophysics%22",
+"num": 442
+},
+{
+"year": 2009,
+"title": "Clover - Measuring the Cosmic Microwave Background B-mode Polarization",
+"authors": "P. Grimes, P. A. R. Ade, M. D. Audley, et al.",
+"venue": "Proc. 20th Int. Symp. on Space Terahertz Technology (Charlottesville, 2009)",
+"tag": "PDF",
+"vol": "pp. 97\u2013106",
+"doi": "https://www.nrao.edu/meetings/isstt/papers/2009/2009097106.pdf",
+"num": 443
+},
+{
+"year": 2009,
+"title": "Observing the Evolution of the Universe",
+"authors": "J. Aguirre, A. Amblard, A. Ashoorioon, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:0903.0902",
+"doi": "https://arxiv.org/abs/0903.0902",
+"num": 444
+},
+{
+"year": 2009,
+"title": "Study of the Experimental Probe of Inflationary Cosmology (EPIC)-Intermediate Mission for NASA's Einstein Inflation Probe",
+"authors": "J. Bock, A. Aljabri, A. Amblard, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:0906.1188",
+"doi": "https://arxiv.org/abs/0906.1188",
+"num": 445
 },
 {
 "year": 2008,
@@ -3617,17 +4457,17 @@
 "tag": "ApJ",
 "vol": "689 (2): 655\u201365",
 "doi": "https://doi.org/10.1086/592732",
-"num": 395
+"num": 446
 },
 {
 "year": 2008,
 "title": "Amplification and squeezing of quantum noise with a tunable Josephson metamaterial",
-"authors": "M. A. Castellanos-Beltran, K. D. Irwin, G. C. Hilton, L. R. Vale,  Lehnert",
+"authors": "M. A. Castellanos-Beltran, K. D. Irwin, G. C. Hilton, L. R. Vale, K. W. Lehnert",
 "venue": "Nature Physics",
 "tag": "Nat. Phys.",
 "vol": "4 (12): 929\u201331",
 "doi": "https://doi.org/10.1038/nphys1090",
-"num": 396
+"num": 447
 },
 {
 "year": 2008,
@@ -3635,9 +4475,9 @@
 "authors": "R. D. Horansky, J. N. Ullom, J. A. Beall, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "93 (12)",
+"vol": "93 (12): 123504",
 "doi": "https://doi.org/10.1063/1.2978204",
-"num": 397
+"num": 448
 },
 {
 "year": 2008,
@@ -3645,9 +4485,9 @@
 "authors": "L. Spietz, K. Irwin, J. Aumentado",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "93 (8)",
+"vol": "93 (8): 082506",
 "doi": "https://doi.org/10.1063/1.2970967",
-"num": 398
+"num": 449
 },
 {
 "year": 2008,
@@ -3657,7 +4497,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 1067\u201373",
 "doi": "https://doi.org/10.1007/s10909-008-9789-3",
-"num": 399
+"num": 450
 },
 {
 "year": 2008,
@@ -3667,7 +4507,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 908\u201314",
 "doi": "https://doi.org/10.1007/s10909-008-9772-z",
-"num": 400
+"num": 451
 },
 {
 "year": 2008,
@@ -3677,7 +4517,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 1061\u201366",
 "doi": "https://doi.org/10.1007/s10909-008-9788-4",
-"num": 401
+"num": 452
 },
 {
 "year": 2008,
@@ -3687,7 +4527,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 635\u201339",
 "doi": "https://doi.org/10.1007/s10909-008-9727-4",
-"num": 402
+"num": 453
 },
 {
 "year": 2008,
@@ -3697,7 +4537,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 740\u201345",
 "doi": "https://doi.org/10.1007/s10909-008-9732-7",
-"num": 403
+"num": 454
 },
 {
 "year": 2008,
@@ -3707,7 +4547,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 690\u201396",
 "doi": "https://doi.org/10.1007/s10909-008-9729-2",
-"num": 404
+"num": 455
 },
 {
 "year": 2008,
@@ -3717,7 +4557,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 721\u201326",
 "doi": "https://doi.org/10.1007/s10909-008-9735-4",
-"num": 405
+"num": 456
 },
 {
 "year": 2008,
@@ -3727,7 +4567,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 777\u201383",
 "doi": "https://doi.org/10.1007/s10909-008-9746-1",
-"num": 406
+"num": 457
 },
 {
 "year": 2008,
@@ -3737,7 +4577,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 754\u201359",
 "doi": "https://doi.org/10.1007/s10909-008-9750-5",
-"num": 407
+"num": 458
 },
 {
 "year": 2008,
@@ -3747,7 +4587,7 @@
 "tag": "J. Low Temp. Phys.",
 "vol": "151 (3-4): 927\u201333",
 "doi": "https://doi.org/10.1007/s10909-008-9769-7",
-"num": 408
+"num": 459
 },
 {
 "year": 2008,
@@ -3755,29 +4595,29 @@
 "authors": "N. A. Miller, G. C. O'Neil, J. A. Beall, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "92 (16)",
+"vol": "92 (16): 163501",
 "doi": "https://doi.org/10.1063/1.2913160",
-"num": 409
+"num": 460
 },
 {
 "year": 2008,
 "title": "Design, fabrication, and multiplexing of magnetic calorimeter X-ray detectors with high-efficiency SQUID readout",
-"authors": "R. Sultan, B. L. Zink, K. D. Irwin, G. C. Hilton, J. N. Ullom,  Vale",
+"authors": "R. Sultan, B. L. Zink, K. D. Irwin, G. C. Hilton, J. N. Ullom, L. R. Vale",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 363\u201368",
 "doi": "https://doi.org/10.1007/s10909-007-9656-7",
-"num": 410
+"num": 461
 },
 {
 "year": 2008,
 "title": "Demonstration of a multiplexer of dissipationless superconducting quantum interference devices",
-"authors": "J. B. Mates, G. C. Hilton, K. D. Irwin, L. R. Vale,  Lehnert",
+"authors": "J. A. B. Mates, G. C. Hilton, K. D. Irwin, L. R. Vale, K. W. Lehnert",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "92 (2)",
+"vol": "92 (2): 023514",
 "doi": "https://doi.org/10.1063/1.2803852",
-"num": 411
+"num": 462
 },
 {
 "year": 2008,
@@ -3785,9 +4625,9 @@
 "authors": "C. A. Kilbourne, W. Doriese, S. R. Bandler, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7011: 701104",
 "doi": "https://doi.org/10.1117/12.790027",
-"num": 412
+"num": 463
 },
 {
 "year": 2008,
@@ -3795,9 +4635,9 @@
 "authors": "D. S. Swetz, P. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 702008",
 "doi": "https://doi.org/10.1117/12.789876",
-"num": 413
+"num": 464
 },
 {
 "year": 2008,
@@ -3805,9 +4645,9 @@
 "authors": "B. P. Crill, P. R. Ade, E. S. Battistelli, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7010: 70102P",
 "doi": "https://doi.org/10.1117/12.787446",
-"num": 414
+"num": 465
 },
 {
 "year": 2008,
@@ -3815,9 +4655,9 @@
 "authors": "S. R. Dicker, P. M. Korngut, B. S. Mason, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 702005",
 "doi": "https://doi.org/10.1117/12.788361",
-"num": 415
+"num": 466
 },
 {
 "year": 2008,
@@ -3825,9 +4665,9 @@
 "authors": "Y. Zhao, C. Allen, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 70200O",
 "doi": "https://doi.org/10.1117/12.789864",
-"num": 416
+"num": 467
 },
 {
 "year": 2008,
@@ -3835,9 +4675,9 @@
 "authors": "L. Piccirillo, P. Ade, M. D. Audley, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 70201E",
 "doi": "https://doi.org/10.1117/12.788927",
-"num": 417
+"num": 468
 },
 {
 "year": 2008,
@@ -3845,9 +4685,9 @@
 "authors": "A. D. Hincks, P. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 70201P",
 "doi": "https://doi.org/10.1117/12.790020",
-"num": 418
+"num": 469
 },
 {
 "year": 2008,
@@ -3855,9 +4695,9 @@
 "authors": "R. J. Thornton, P. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 70201R",
 "doi": "https://doi.org/10.1117/12.790078",
-"num": 419
+"num": 470
 },
 {
 "year": 2008,
@@ -3865,9 +4705,9 @@
 "authors": "X. Gao, D. Kelly, W. S. Holland, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 702025",
 "doi": "https://doi.org/10.1117/12.788816",
-"num": 420
+"num": 471
 },
 {
 "year": 2008,
@@ -3875,9 +4715,9 @@
 "authors": "E. S. Battistelli, M. Amiria, B. Burger, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 702028",
 "doi": "https://doi.org/10.1117/12.789738",
-"num": 421
+"num": 472
 },
 {
 "year": 2008,
@@ -3885,9 +4725,9 @@
 "authors": "E. R. Switzer, C. Allen, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7019: 70192L",
 "doi": "https://doi.org/10.1117/12.790006",
-"num": 422
+"num": 473
 },
 {
 "year": 2008,
@@ -3895,9 +4735,9 @@
 "authors": "E. Figueroa-Feliciano, P. Wikus, J. S. Adams, et al.",
 "venue": "Conference on Space Telescopes and Instrumentation 2008 - Ultraviolet to Gamma Ray",
 "tag": null,
-"vol": "",
+"vol": "7011: 70113U",
 "doi": "https://doi.org/10.1117/12.789904",
-"num": 423
+"num": 474
 },
 {
 "year": 2008,
@@ -3905,9 +4745,9 @@
 "authors": "H. Nguyen, J. Kovac, P. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7020: 70201F",
 "doi": "https://doi.org/10.1117/12.787997",
-"num": 424
+"num": 475
 },
 {
 "year": 2008,
@@ -3915,9 +4755,59 @@
 "authors": "A. J. Rausch, S. W. Deiker, G. Hilton, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "7011: 70113T",
 "doi": "https://doi.org/10.1117/12.790246",
-"num": 425
+"num": 476
+},
+{
+"year": 2008,
+"title": "Present Status of the SuperCDMS program",
+"authors": "D. S. Akerib, C. N. Bailey, D. A. Bauer, et al.",
+"venue": "Journal of Low Temperature Physics",
+"tag": "J. Low Temp. Phys.",
+"vol": "151 (3-4): 818\u2013823",
+"doi": "https://doi.org/10.1007/s10909-008-9740-7",
+"num": 477
+},
+{
+"year": 2008,
+"title": "Density of states measurements of Al lightly doped with Mn",
+"authors": "G. C. O'Neil, D. R. Schmidt, N. A. Tomlin, et al.",
+"venue": "Journal of Low Temperature Physics",
+"tag": "J. Low Temp. Phys.",
+"vol": "151 (1-2): 70\u201375",
+"doi": "https://doi.org/10.1007/s10909-007-9696-z",
+"num": 478
+},
+{
+"year": 2008,
+"title": "First Light with MUSTANG: A 90 GHz Bolometer Array for the Green Bank Telescope",
+"authors": "B. Mason, S. Dicker, P. Korngut, et al.",
+"venue": "ASP Conference Series",
+"tag": "Search",
+"vol": "395: 374",
+"doi": "https://scholar.google.com/scholar?q=%22First%20Light%20with%20MUSTANG%3A%20A%2090%20GHz%20Bolometer%20Array%20for%20the%20Green%20Bank%20Telescope%22",
+"num": 479
+},
+{
+"year": 2008,
+"title": "Microstrip-Coupled TES Bolometers for CLOVER",
+"authors": "M. D. Audley, D. Glowacka, D. J. Goldie, et al.",
+"venue": "Proc. 19th Int. Symp. on Space Terahertz Technology (Groningen, 2008)",
+"tag": "PDF",
+"vol": "pp. 143\u2013152",
+"doi": "https://www.nrao.edu/meetings/isstt/papers/2008/2008143152.pdf",
+"num": 480
+},
+{
+"year": 2008,
+"title": "Detecting the B-mode Polarisation of the CMB with Clover",
+"authors": "C. E. North, B. R. Johnson, P. A. R. Ade, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:0805.3690",
+"doi": "https://arxiv.org/abs/0805.3690",
+"num": 481
 },
 {
 "year": 2007,
@@ -3927,7 +4817,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 169\u201372",
 "doi": "https://doi.org/10.1016/j.nima.2007.04.032",
-"num": 426
+"num": 482
 },
 {
 "year": 2007,
@@ -3937,17 +4827,17 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 161\u201364",
 "doi": "https://doi.org/10.1016/j.nima.2007.04.030",
-"num": 427
+"num": 483
 },
 {
 "year": 2007,
 "title": "Evaluation of a microwave SQUID multiplexer prototype",
-"authors": "K. W. Lehnert, K. D. Irwin, M. A. Castellanos-Beltran, J. B. Mates,  Vale",
+"authors": "K. W. Lehnert, K. D. Irwin, M. A. Castellanos-Beltran, J. A. B. Mates, L. R. Vale",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 705\u20139",
 "doi": "https://doi.org/10.1109/TASC.2007.898118",
-"num": 428
+"num": 484
 },
 {
 "year": 2007,
@@ -3955,9 +4845,9 @@
 "authors": "W. B. Doriese, J. N. Ullom, J. A. Beall, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "90 (19)",
+"vol": "90 (19): 193508",
 "doi": "https://doi.org/10.1063/1.2738371",
-"num": 429
+"num": 485
 },
 {
 "year": 2007,
@@ -3967,7 +4857,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 208\u201310",
 "doi": "https://doi.org/10.1016/j.nima.2006.10.198",
-"num": 430
+"num": 486
 },
 {
 "year": 2007,
@@ -3977,7 +4867,7 @@
 "tag": "Rev. Sci. Instrum.",
 "vol": "78 (2): 024502",
 "doi": "https://doi.org/10.1063/1.2436839",
-"num": 431
+"num": 487
 },
 {
 "year": 2007,
@@ -3987,17 +4877,17 @@
 "tag": "IEEE",
 "vol": "pp. 325",
 "doi": "https://ieeexplore.ieee.org/document/4516520",
-"num": 432
+"num": 488
 },
 {
 "year": 2007,
 "title": "SCUBA-2: A large-format CCD-style imager for submillimeter astronomy",
 "authors": "M. D. Audley, W. Holland, D. Atkinson, et al.",
-"venue": null,
-"tag": null,
+"venue": "ESO Astrophysics Symposia European Southern Observatory",
+"tag": "ESO Astrophys. Symp.",
 "vol": "pp. 45",
 "doi": "https://doi.org/10.1007/978-3-540-39756-4_8",
-"num": 433
+"num": 489
 },
 {
 "year": 2007,
@@ -4007,7 +4897,7 @@
 "tag": "Search",
 "vol": "pp. 217",
 "doi": "https://scholar.google.com/scholar?q=%22Superconducting%20bolometers%20for%20submillimeter%20spectroscopy%20from%20ground-based%2C%20airborne%2C%20and%20space%20platforms%22",
-"num": 434
+"num": 490
 },
 {
 "year": 2007,
@@ -4017,7 +4907,7 @@
 "tag": "IEEE",
 "vol": "pp. 847\u201349",
 "doi": "https://doi.org/10.1109/NSSMIC.2007.4436461",
-"num": 435
+"num": 491
 },
 {
 "year": 2007,
@@ -4027,27 +4917,77 @@
 "tag": "Search",
 "vol": "pp. 175",
 "doi": "https://scholar.google.com/scholar?q=%22Tests%20of%20finline-coupled%20TES%20bolometers%20for%20ClOVER%22",
-"num": 436
+"num": 492
+},
+{
+"year": 2007,
+"title": "SPIDER: A Balloon-Borne Polarimeter for Measuring Large Angular Scale CMB B-modes",
+"authors": "C. J. MacTavish, D. Bond, O. Dor\u00e9, et al.",
+"venue": "Proceedings of Science",
+"tag": "PoS",
+"vol": "PoS(CMB2006): 071",
+"doi": "https://doi.org/10.22323/1.027.0071",
+"num": 493
+},
+{
+"year": 2007,
+"title": "Nadprzewodz\u0105cy wykrywacz foton\u00f3w",
+"authors": "K. D. Irwin",
+"venue": "\u015awiat Nauki (Polish edition of Scientific American)",
+"tag": "Search",
+"vol": "2007 (2)",
+"doi": "https://scholar.google.com/scholar?q=%22Nadprzewodz%C4%85cy%20wykrywacz%20foton%C3%B3w%22",
+"num": 494
+},
+{
+"year": 2007,
+"title": "Ver con superconductores",
+"authors": "K. D. Irwin",
+"venue": "Investigaci\u00f3n y Ciencia (Spanish edition of Scientific American)",
+"tag": "Search",
+"vol": "364: 54\u201361",
+"doi": "https://scholar.google.com/scholar?q=%22Ver%20con%20superconductores%22",
+"num": 495
+},
+{
+"year": 2007,
+"title": "Cryogenic TES Microcalorimeter Detectors: Safeguard Applications",
+"authors": "C. R. Rudy, M. W. Rabin, S. P. LaMont, et al.",
+"venue": "Los Alamos National Laboratory report",
+"tag": "Search",
+"vol": "",
+"doi": "https://scholar.google.com/scholar?q=%22Cryogenic%20TES%20Microcalorimeter%20Detectors%3A%20Safeguard%20Applications%22",
+"num": 496
+},
+{
+"year": 2007,
+"title": "Clover - Measuring the CMB B-mode polarisation",
+"authors": "C. E. North, P. A. R. Ade, M. D. Audley, et al.",
+"venue": "Proc. 18th Int. Symp. on Space Terahertz Technology (Pasadena, 2007)",
+"tag": "PDF",
+"vol": "",
+"doi": "https://gs66-vdclambda.ndc.nasa.gov/product/websites/CLOVER/www-astro.physics.ox.ac.uk/~cen/Papers/STT2007_Paper.pdf",
+"num": 497
 },
 {
 "year": 2006,
 "title": "PAPPA: Primordial anisotropy polarization pathfinder array",
 "authors": "A. Kogut, D. T. Chuss, D. Fixsen, et al.",
-"venue": null,
-"tag": null,
+"venue": "New Astronomy Reviews",
+"tag": "New Astron. Rev.",
 "vol": "pp. 1009\u201314",
 "doi": "https://doi.org/10.1016/j.newar.2006.09.024",
-"num": 437
+"num": 498
 },
 {
 "year": 2006,
 "title": "Seeing with superconductors",
-"authors": " Irwin",
+"authors": "K. D. Irwin",
 "venue": "Scientific American",
-"tag": null,
-"vol": "pp. 295 (5): 86",
+"tag": "Sci. Am.",
+"vol": "295 (5): 86\u201394",
 "doi": "https://doi.org/10.1038/scientificamerican1106-86",
-"num": 438
+"num": 499
 },
 {
 "year": 2006,
@@ -4055,9 +4995,9 @@
 "authors": "B. L. Zink, J. N. Ullom, J. A. Beall, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "89 (12)",
+"vol": "89 (12): 124101",
 "doi": "https://doi.org/10.1063/1.2352712",
-"num": 439
+"num": 500
 },
 {
 "year": 2006,
@@ -4067,7 +5007,7 @@
 "tag": null,
 "vol": "pp. 411\u201313",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.025",
-"num": 440
+"num": 501
 },
 {
 "year": 2006,
@@ -4077,17 +5017,17 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 513\u201315",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.042",
-"num": 441
+"num": 502
 },
 {
 "year": 2006,
 "title": "Normal metal-insulator-superconductor junction technology for bolometers",
-"authors": "D. R. Schmidt, W. D. Duncan, K. D. Irwin, K. W. Lehnert, N. A. Miller,  Ullom",
+"authors": "D. R. Schmidt, W. D. Duncan, K. D. Irwin, K. W. Lehnert, N. A. Miller, J. N. Ullom",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 516\u201318",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.043",
-"num": 442
+"num": 503
 },
 {
 "year": 2006,
@@ -4097,27 +5037,27 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 633\u201335",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.089",
-"num": 443
+"num": 504
 },
 {
 "year": 2006,
 "title": "Thermodynamics of nonlinear bolometers near equilibrium",
-"authors": " Irwin",
+"authors": "K. D. Irwin",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 718\u201320",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.115",
-"num": 444
+"num": 505
 },
 {
 "year": 2006,
 "title": "Digital readouts for large microwave low-temperature detector arrays",
-"authors": "B. A. Mazin, P. K. Day, K. D. Irwin, C. D. Reintsema,  Zmuidzinas",
+"authors": "B. A. Mazin, P. K. Day, K. D. Irwin, C. D. Reintsema, J. Zmuidzinas",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 799\u2013801",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.208",
-"num": 445
+"num": 506
 },
 {
 "year": 2006,
@@ -4127,7 +5067,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 808\u201310",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.146",
-"num": 446
+"num": 507
 },
 {
 "year": 2006,
@@ -4135,9 +5075,9 @@
 "authors": "M. D. Audley, R. W. Barker, M. Crane, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "6275: 627524",
 "doi": "https://doi.org/10.1117/12.670792",
-"num": 451
+"num": 508
 },
 {
 "year": 2006,
@@ -4145,9 +5085,9 @@
 "authors": "D. T. Chuss, A. Kogut, D. Fixsen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "6275: 62751J",
 "doi": "https://doi.org/10.1117/12.671940",
-"num": 452
+"num": 509
 },
 {
 "year": 2006,
@@ -4155,9 +5095,9 @@
 "authors": "W. Holland, M. MacIntosh, A. Fairley, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "6275: 62751E",
 "doi": "https://doi.org/10.1117/12.671186",
-"num": 453
+"num": 510
 },
 {
 "year": 2006,
@@ -4165,9 +5105,9 @@
 "authors": "A. L. Woodcraft, M. I. Hollister, D. Bintley, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "6275: 62751F",
 "doi": "https://doi.org/10.1117/12.671310",
-"num": 454
+"num": 511
 },
 {
 "year": 2006,
@@ -4177,7 +5117,7 @@
 "tag": "IEEE",
 "vol": "pp. 1268\u201372",
 "doi": "https://doi.org/10.1109/NSSMIC.2006.356074",
-"num": 455
+"num": 512
 },
 {
 "year": 2006,
@@ -4187,7 +5127,7 @@
 "tag": "Search",
 "vol": "pp. 544\u201347",
 "doi": "https://scholar.google.com/scholar?q=%22Microcalorimeter%20Nuclear%20Spectrometers%22",
-"num": 456
+"num": 513
 },
 {
 "year": 2006,
@@ -4197,7 +5137,7 @@
 "tag": "Search",
 "vol": "pp. 1630\u201332",
 "doi": "https://scholar.google.com/scholar?q=%22High%20Resolution%20Alpha%20Particle%20Spectroscopy%20with%20Cryogenic%20Microcalorimeters%22",
-"num": 457
+"num": 514
 },
 {
 "year": 2006,
@@ -4207,7 +5147,7 @@
 "tag": "Search",
 "vol": "pp. 1611",
 "doi": "https://scholar.google.com/scholar?q=%22First%20tests%20of%20prototype%20SCUBA-2%20superconducting%20bolometer%20array%22",
-"num": 458
+"num": 515
 },
 {
 "year": 2006,
@@ -4215,9 +5155,9 @@
 "authors": "S. R. Dicker, J. A. Abrahams, P. R. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "",
+"vol": "6275: 62751B",
 "doi": "https://doi.org/10.1117/12.672166",
-"num": 459
+"num": 516
 },
 {
 "year": 2006,
@@ -4225,9 +5165,79 @@
 "authors": "E. Figueroa-Feliciano, S. R. Bandler, M. Bautz, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
-"vol": "A2660",
+"vol": "6266: 62660A",
 "doi": "https://doi.org/10.1117/12.672680",
-"num": 460
+"num": 517
+},
+{
+"year": 2006,
+"title": "Antenna-coupled TES bolometers for CMB polarimetry",
+"authors": "C. L. Kuo, J. J. Bock, G. Chattopadhyay, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "6275: 62751M",
+"doi": "https://doi.org/10.1117/12.672737",
+"num": 518
+},
+{
+"year": 2006,
+"title": "Antenna-coupled TES bolometers for the SPIDER experiment",
+"authors": "C. L. Kuo, P. A. R. Ade, J. J. Bock, et al.",
+"venue": "Nuclear Instruments and Methods in Physics Research A",
+"tag": "Nucl. Instrum. Methods A",
+"vol": "559 (2): 608\u2013610",
+"doi": "https://doi.org/10.1016/j.nima.2005.12.092",
+"num": 519
+},
+{
+"year": 2006,
+"title": "Erbium-doped gold sensor films for magnetic microcalorimeter x-ray detectors",
+"authors": "B. L. Zink, K. D. Irwin, G. C. Hilton, et al.",
+"venue": "Journal of Applied Physics",
+"tag": "J. Appl. Phys.",
+"vol": "99 (8): 08B303",
+"doi": "https://doi.org/10.1063/1.2159207",
+"num": 520
+},
+{
+"year": 2006,
+"title": "Microwave SQUID multiplexers for low-temperature detectors",
+"authors": "K. D. Irwin, J. A. Beall, W. B. Doriese, et al.",
+"venue": "Nuclear Instruments and Methods in Physics Research A",
+"tag": "Nucl. Instrum. Methods A",
+"vol": "559 (2): 802\u2013804",
+"doi": "https://doi.org/10.1016/j.nima.2005.12.144",
+"num": 521
+},
+{
+"year": 2006,
+"title": "Optimization of transition-edge calorimeter performance",
+"authors": "J. N. Ullom, J. A. Beall, W. B. Doriese, et al.",
+"venue": "Nuclear Instruments and Methods in Physics Research A",
+"tag": "Nucl. Instrum. Methods A",
+"vol": "559 (2): 422\u2013425",
+"doi": "https://doi.org/10.1016/j.nima.2005.12.173",
+"num": 522
+},
+{
+"year": 2006,
+"title": "SPIDER: a new balloon-borne experiment to measure CMB polarization on large angular scales",
+"authors": "T. E. Montroy, P. A. R. Ade, R. Bihary, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "6267: 62670R",
+"doi": "https://doi.org/10.1117/12.670339",
+"num": 523
+},
+{
+"year": 2006,
+"title": "Prototype finline-coupled TES bolometers for CLOVER",
+"authors": "M. D. Audley, R. W. Barker, M. Crane, et al.",
+"venue": "arXiv preprint",
+"tag": "arXiv",
+"vol": "arXiv:astro-ph/0608285",
+"doi": "https://arxiv.org/abs/astro-ph/0608285",
+"num": 524
 },
 {
 "year": 2005,
@@ -4235,9 +5245,9 @@
 "authors": "J. N. Ullom, J. A. Beall, W. B. Doriese, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "87 (19)",
+"vol": "87 (19): 194103",
 "doi": "https://doi.org/10.1063/1.2061865",
-"num": 461
+"num": 525
 },
 {
 "year": 2005,
@@ -4247,7 +5257,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 556\u201359",
 "doi": "https://doi.org/10.1109/TASC.2005.849917",
-"num": 462
+"num": 526
 },
 {
 "year": 2005,
@@ -4255,9 +5265,9 @@
 "authors": "A. M. Clark, N. A. Miller, A. Williams, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "86 (17)",
+"vol": "86 (17): 173508",
 "doi": "https://doi.org/10.1063/1.1914966",
-"num": 463
+"num": 527
 },
 {
 "year": 2005,
@@ -4267,7 +5277,7 @@
 "tag": null,
 "vol": "219 (1): 11\u201321",
 "doi": "https://doi.org/10.1243/174034905X77337",
-"num": 464
+"num": 528
 },
 {
 "year": 2005,
@@ -4275,9 +5285,9 @@
 "authors": "D. R. Schmidt, K. W. Lehnert, A. M. Clark, et al.",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
-"vol": "86 (5)",
+"vol": "86 (5): 053505",
 "doi": "https://doi.org/10.1063/1.1855411",
-"num": 465
+"num": 529
 },
 {
 "year": 2005,
@@ -4287,27 +5297,47 @@
 "tag": "Search",
 "vol": "pp. 1154\u201358",
 "doi": "https://scholar.google.com/scholar?q=%22Development%20of%20large%20arrays%20of%20microcalorimeters%20for%20precision%20gamma-ray%20Spectroscopy%22",
-"num": 466
+"num": 530
 },
 {
 "year": 2005,
 "title": "Transition-edge sensors",
-"authors": "K. D. Irwin,  Hilton",
+"authors": "K. D. Irwin, G. C. Hilton",
 "venue": "Cryogenic Particle Detection",
 "tag": "Springer",
 "vol": "99: 63\u2013149",
 "doi": "https://doi.org/10.1007/10933596_3",
-"num": 467
+"num": 531
 },
 {
 "year": 2005,
 "title": "Electron probe microanalysis with cryogenic detectors",
-"authors": "D. E. Newbury, K. D. Irwin, G. C. Hilton, D. A. Wollman, J. A. Small,  Martinis",
+"authors": "D. E. Newbury, K. D. Irwin, G. C. Hilton, D. A. Wollman, J. A. Small, J. M. Martinis",
 "venue": "Cryogenic Particle Detection",
 "tag": "Search",
 "vol": "99: 267\u2013312",
 "doi": "https://scholar.google.com/scholar?q=%22Electron%20probe%20microanalysis%20with%20cryogenic%20detectors%22",
-"num": 468
+"num": 532
+},
+{
+"year": 2005,
+"title": "The SuperCDMS Experiment",
+"authors": "R. W. Schnee, D. S. Akerib, M. J. Attisha, et al.",
+"venue": "Dark Matter in Astro- and Particle Physics",
+"tag": "Springer",
+"vol": "pp. 259\u2013268",
+"doi": "https://doi.org/10.1007/3-540-26373-x_20",
+"num": 533
+},
+{
+"year": 2005,
+"title": "Beyond the CDMS-II Dark Matter Search: SuperCDMS",
+"authors": "P. L. Brink, B. Cabrera, C. L. Chang, et al.",
+"venue": "eConf C041213 (22nd Texas Symposium on Relativistic Astrophysics)",
+"tag": "arXiv",
+"vol": "2529",
+"doi": "https://arxiv.org/abs/astro-ph/0503583",
+"num": 534
 },
 {
 "year": 2004,
@@ -4317,7 +5347,7 @@
 "tag": "Appl. Phys. Lett.",
 "vol": "85 (20): 4762\u201364",
 "doi": "https://doi.org/10.1063/1.1823041",
-"num": 469
+"num": 535
 },
 {
 "year": 2004,
@@ -4327,17 +5357,17 @@
 "tag": "Appl. Phys. Lett.",
 "vol": "85 (11): 2137\u201339",
 "doi": "https://doi.org/10.1063/1.1789575",
-"num": 470
+"num": 536
 },
 {
 "year": 2004,
 "title": "Microwave SQUID multiplexer",
-"authors": "K. D. Irwin,  Lehnert",
+"authors": "K. D. Irwin, K. W. Lehnert",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
 "vol": "85 (11): 2107\u20139",
 "doi": "https://doi.org/10.1063/1.1791733",
-"num": 471
+"num": 537
 },
 {
 "year": 2004,
@@ -4347,7 +5377,7 @@
 "tag": "Appl. Phys. Lett.",
 "vol": "84 (21): 4206\u20138",
 "doi": "https://doi.org/10.1063/1.1753058",
-"num": 472
+"num": 538
 },
 {
 "year": 2004,
@@ -4357,7 +5387,7 @@
 "tag": null,
 "vol": "pp. 372\u201375",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.270",
-"num": 473
+"num": 539
 },
 {
 "year": 2004,
@@ -4367,7 +5397,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 427\u201330",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.355",
-"num": 474
+"num": 540
 },
 {
 "year": 2004,
@@ -4377,17 +5407,17 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 544\u201347",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.310",
-"num": 475
+"num": 541
 },
 {
 "year": 2004,
 "title": "Lithographically patterned magnetic calorimeter X-ray detectors with integrated SQUID readout",
-"authors": "B. L. Zink, K. D. Irwin, G. C. Hilton, D. P. Pappas, J. N. Ullom,  Huber",
+"authors": "B. L. Zink, K. D. Irwin, G. C. Hilton, D. P. Pappas, J. N. Ullom, M. E. Huber",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 52\u201355",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.218",
-"num": 476
+"num": 542
 },
 {
 "year": 2004,
@@ -4397,7 +5427,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 333\u201335",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.260",
-"num": 477
+"num": 543
 },
 {
 "year": 2004,
@@ -4407,7 +5437,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 387\u201389",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.341",
-"num": 478
+"num": 544
 },
 {
 "year": 2004,
@@ -4417,7 +5447,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 435\u201338",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.357",
-"num": 479
+"num": 545
 },
 {
 "year": 2004,
@@ -4427,7 +5457,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 483\u201386",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.379",
-"num": 480
+"num": 546
 },
 {
 "year": 2004,
@@ -4437,7 +5467,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 559\u201361",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.314",
-"num": 481
+"num": 547
 },
 {
 "year": 2004,
@@ -4447,7 +5477,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 638\u201340",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.364",
-"num": 482
+"num": 548
 },
 {
 "year": 2004,
@@ -4457,7 +5487,7 @@
 "tag": null,
 "vol": "pp. 479\u201382",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.378",
-"num": 483
+"num": 549
 },
 {
 "year": 2004,
@@ -4467,7 +5497,7 @@
 "tag": null,
 "vol": "pp. 502\u20134",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.298",
-"num": 484
+"num": 550
 },
 {
 "year": 2004,
@@ -4477,17 +5507,17 @@
 "tag": null,
 "vol": "151 (2): 110\u201320",
 "doi": "https://doi.org/10.1049/ip-smt:20040088",
-"num": 485
+"num": 551
 },
 {
 "year": 2004,
 "title": "Bias conditions of dc-SQUID for a time-domain SQUID multiplexer",
-"authors": "J. Beyer, D. Drung,  Irwin",
+"authors": "J. Beyer, D. Drung, K. D. Irwin",
 "venue": "Review of Scientific Instruments",
 "tag": "Rev. Sci. Instrum.",
 "vol": "75 (2): 502\u20136",
 "doi": "https://doi.org/10.1063/1.1638877",
-"num": 486
+"num": 552
 },
 {
 "year": 2004,
@@ -4497,7 +5527,7 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 647\u201358",
 "doi": "https://doi.org/10.1117/12.552108",
-"num": 487
+"num": 553
 },
 {
 "year": 2004,
@@ -4507,7 +5537,7 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 1221\u201329",
 "doi": "https://doi.org/10.1117/12.580192",
-"num": 488
+"num": 554
 },
 {
 "year": 2004,
@@ -4517,7 +5547,27 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 208\u201319",
 "doi": "https://doi.org/10.1117/12.552094",
-"num": 489
+"num": 555
+},
+{
+"year": 2004,
+"title": "An update on the SCUBA-2 project",
+"authors": "M. D. Audley, W. S. Holland, T. Hodson, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "5498",
+"doi": "https://doi.org/10.1117/12.551259",
+"num": 556
+},
+{
+"year": 2004,
+"title": "SQUID Multiplexers for Cryogenic Detector Arrays",
+"authors": "K. D. Irwin, J. A. Beall, S. Deiker, et al.",
+"venue": "Proc. International Thermal Detectors Workshop (TDW 2003)",
+"tag": "NTRS",
+"vol": "",
+"doi": "https://ntrs.nasa.gov/citations/20040068215",
+"num": 557
 },
 {
 "year": 2003,
@@ -4527,7 +5577,7 @@
 "tag": "Rev. Sci. Instrum.",
 "vol": "74 (10): 4500\u20134508",
 "doi": "https://doi.org/10.1063/1.1605259",
-"num": 490
+"num": 558
 },
 {
 "year": 2003,
@@ -4537,7 +5587,7 @@
 "tag": "Rev. Sci. Instrum.",
 "vol": "74 (8): 3807\u201315",
 "doi": "https://doi.org/10.1063/1.1593809",
-"num": 491
+"num": 559
 },
 {
 "year": 2003,
@@ -4547,17 +5597,17 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 664\u201367",
 "doi": "https://doi.org/10.1109/TASC.2003.813989",
-"num": 492
+"num": 560
 },
 {
 "year": 2003,
 "title": "Electronics for arrays of transition edge sensors using digital signal processing",
-"authors": "S. Nam, J. Beyer, G. Hilton, K. Irwin, C. Reintsema,  Martinis",
+"authors": "S. Nam, J. Beyer, G. Hilton, K. Irwin, C. Reintsema, J. M. Martinis",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 618\u201321",
 "doi": "https://doi.org/10.1109/TASC.2003.813963",
-"num": 493
+"num": 561
 },
 {
 "year": 2003,
@@ -4567,7 +5617,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 649\u201352",
 "doi": "https://doi.org/10.1109/TASC.2003.813983",
-"num": 494
+"num": 562
 },
 {
 "year": 2003,
@@ -4577,7 +5627,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 661\u201363",
 "doi": "https://doi.org/10.1109/TASC.2003.813988",
-"num": 495
+"num": 563
 },
 {
 "year": 2003,
@@ -4587,17 +5637,17 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 1\u201318",
 "doi": "https://doi.org/10.1117/12.459152",
-"num": 496
+"num": 564
 },
 {
 "year": 2003,
 "title": "Ultralow-background large-format bolometer arrays",
-"authors": "D. J. Benford, J. A. Chervenak, K. D. Irwin,  Moseley",
+"authors": "D. J. Benford, J. A. Chervenak, K. D. Irwin, H. S. Moseley",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "pp. 944\u201353",
 "doi": "https://doi.org/10.1117/12.461576",
-"num": 497
+"num": 565
 },
 {
 "year": 2003,
@@ -4607,7 +5657,7 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 19\u201329",
 "doi": "https://doi.org/10.1117/12.459107",
-"num": 498
+"num": 566
 },
 {
 "year": 2003,
@@ -4617,17 +5667,47 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 148\u201362",
 "doi": "https://doi.org/10.1117/12.459423",
-"num": 499
+"num": 567
+},
+{
+"year": 2003,
+"title": "Astronomical demonstration of superconducting bolometer arrays",
+"authors": "J. G. Staguhn, D. J. Benford, F. Pajot, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "4855",
+"doi": "https://doi.org/10.1117/12.459377",
+"num": 568
+},
+{
+"year": 2003,
+"title": "Design and fabrication of a 2D superconducting bolometer array for SAFIRE",
+"authors": "D. J. Benford, G. M. Voellmer, J. A. Chervenak, et al.",
+"venue": "Proceedings of SPIE",
+"tag": "Proc. SPIE",
+"vol": "4857",
+"doi": "https://doi.org/10.1117/12.458816",
+"num": 569
+},
+{
+"year": 2003,
+"title": "Superconducting Multiplexers for Transition-Edge Sensors",
+"authors": "K. D. Irwin, J. A. Beall, J. Beyer, et al.",
+"venue": "International Progress on Advanced Optics and Sensors (Universal Academy Press, Tokyo)",
+"tag": "NIST",
+"vol": "pp. 437\u2013442",
+"doi": "https://www.nist.gov/publications/superconducting-multiplexers-transition-edge-sensors",
+"num": 570
 },
 {
 "year": 2002,
 "title": "SQUID multiplexers for transition-edge sensors",
-"authors": " Irwin",
+"authors": "K. D. Irwin",
 "venue": "Physica C",
 "tag": "Physica C",
 "vol": "pp. 203\u201310",
 "doi": "https://doi.org/10.1016/S0921-4534(01)01167-4",
-"num": 500
+"num": 571
 },
 {
 "year": 2002,
@@ -4637,17 +5717,17 @@
 "tag": "Search",
 "vol": "pp. 125\u201335",
 "doi": "https://scholar.google.com/scholar?q=%22Design%20and%20fabrication%20of%20a%20two-dimensional%20superconducting%20bolometer%20array%20for%20SAFIRE%22",
-"num": 501
+"num": 572
 },
 {
 "year": 2002,
 "title": "Energy dispersive X-ray spectrometry by microcalorimetry for the SEM",
 "authors": "D. Newbury, D. Wollman, S. W. Nam, et al.",
-"venue": null,
-"tag": null,
+"venue": "Microchimica Acta",
+"tag": "Microchim. Acta",
 "vol": "pp. 265\u201374",
 "doi": "https://doi.org/10.1007/s006040200030",
-"num": 502
+"num": 573
 },
 {
 "year": 2002,
@@ -4657,17 +5737,17 @@
 "tag": "Search",
 "vol": "pp. 589\u201392",
 "doi": "https://scholar.google.com/scholar?q=%22First%20astronomical%20use%20of%20multiplexed%20transition%20edge%20bolometers%22",
-"num": 503
+"num": 574
 },
 {
 "year": 2002,
 "title": "Time-division SQUID multiplexers",
 "authors": "K. D. Irwin, L. R. Vale, N. E. Bergren, et al.",
-"venue": null,
+"venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "pp. 301\u20134",
 "doi": "https://doi.org/10.1063/1.1457650",
-"num": 504
+"num": 575
 },
 {
 "year": 2002,
@@ -4677,7 +5757,57 @@
 "tag": "Search",
 "vol": "pp. 321\u201324",
 "doi": "https://scholar.google.com/scholar?q=%22TES%20detector%20noise%20limited%20readout%20using%20SQUID%20multiplexers%22",
-"num": 505
+"num": 576
+},
+{
+"year": 2002,
+"title": "SCUBA-2: Application of LTD technology",
+"authors": "W. Duncan, W. S. Holland, M. D. Audley, et al.",
+"venue": "AIP Conference Proceedings",
+"tag": "AIP Conf. Proc.",
+"vol": "pp. 577\u2013580",
+"doi": "https://doi.org/10.1063/1.1457712",
+"num": 577
+},
+{
+"year": 2002,
+"title": "Dual Transition Edge Sensor Bolometer for Enhanced Dynamic Range",
+"authors": "J. A. Chervenak, D. J. Benford, S. H. Moseley, K. D. Irwin",
+"venue": "New Concepts for Far-Infrared and Submillimeter Space Astronomy, NASA/CP-2003-212233",
+"tag": "NTRS",
+"vol": "pp. 378\u2013381",
+"doi": "https://ntrs.nasa.gov/citations/20040074260",
+"num": 578
+},
+{
+"year": 2002,
+"title": "Detector technology for SCUBA-2, the new generation submillimeter imager for the JCMT",
+"authors": "W. D. Duncan, W. S. Holland, M. D. Audley, et al.",
+"venue": "New Concepts for Far-Infrared and Submillimeter Space Astronomy, NASA/CP-2003-212233",
+"tag": "NTRS",
+"vol": "pp. 295\u2013300",
+"doi": "https://ntrs.nasa.gov/citations/20040074260",
+"num": 579
+},
+{
+"year": 2002,
+"title": "Multiplexing Superconducting Bolometer Arrays",
+"authors": "R. A. Shafer, K. D. Irwin, S. H. Moseley, et al.",
+"venue": "Proc. Far-IR, Sub-mm & MM Detector Technology Workshop, NASA/CP-2003-211408",
+"tag": "Search",
+"vol": "p. 45",
+"doi": "https://scholar.google.com/scholar?q=%22Multiplexing%20Superconducting%20Bolometer%20Arrays%22",
+"num": 580
+},
+{
+"year": 2002,
+"title": "Thousand-Element Multiplexed Superconducting Bolometer Arrays",
+"authors": "D. J. Benford, J. A. Chervenak, G. M. Voellmer, et al.",
+"venue": "Proc. Far-IR, Sub-mm & MM Detector Technology Workshop, NASA/CP-2003-211408",
+"tag": "Search",
+"vol": "p. 44",
+"doi": "https://scholar.google.com/scholar?q=%22Thousand-Element%20Multiplexed%20Superconducting%20Bolometer%20Arrays%22",
+"num": 581
 },
 {
 "year": 2001,
@@ -4687,7 +5817,7 @@
 "tag": "IEEE",
 "vol": "pp. 739\u201342",
 "doi": "https://doi.org/10.1109/77.919451",
-"num": 506
+"num": 582
 },
 {
 "year": 2001,
@@ -4697,27 +5827,27 @@
 "tag": "IEEE",
 "vol": "pp. 469\u201372",
 "doi": "https://doi.org/10.1109/77.919384",
-"num": 507
+"num": 583
 },
 {
 "year": 2001,
 "title": "Sub-picowatt precision radiometry using superconducting transition edge sensor bolometers",
-"authors": "J. A. Chervenak, E. N. Grossman, C. D. Reintsema, K. D. Irwin, S. H. Moseley,  Allen",
+"authors": "J. A. Chervenak, E. N. Grossman, C. D. Reintsema, K. D. Irwin, S. H. Moseley, C. A. Allen",
 "venue": "IEEE",
 "tag": "IEEE",
 "vol": "pp. 593\u201396",
 "doi": "https://doi.org/10.1109/77.919415",
-"num": 508
+"num": 584
 },
 {
 "year": 2001,
 "title": "SQUID operational amplifier",
-"authors": "K. D. Irwin,  Huber",
+"authors": "K. D. Irwin, M. E. Huber",
 "venue": "IEEE",
 "tag": "IEEE",
 "vol": "pp. 1265\u201370",
 "doi": "https://doi.org/10.1109/77.919580",
-"num": 509
+"num": 585
 },
 {
 "year": 2001,
@@ -4727,7 +5857,7 @@
 "tag": "Search",
 "vol": "pp. 107\u2013118",
 "doi": "https://scholar.google.com/scholar?q=%22Status%20of%20CDMS%20search%20for%20dark%20matter%20WIMPs%22",
-"num": 510
+"num": 586
 },
 {
 "year": 2001,
@@ -4737,7 +5867,7 @@
 "tag": "Search",
 "vol": "pp. 75\u201380",
 "doi": "https://scholar.google.com/scholar?q=%22Energy%20dispersive%20x-ray%20spectrometry%20with%20the%20transition%20edge%20sensor%20microcalorimeter%3A%20A%20revolutionary%20advance%20in%20materials%20microanalysis%22",
-"num": 511
+"num": 587
 },
 {
 "year": 2001,
@@ -4747,7 +5877,7 @@
 "tag": "Search",
 "vol": "pp. 506\u201310",
 "doi": "https://scholar.google.com/scholar?q=%22Low%20voltage%20microanalysis%20using%20microcalorimeter%20EDS%22",
-"num": 512
+"num": 588
 },
 {
 "year": 2001,
@@ -4757,7 +5887,7 @@
 "tag": "Search",
 "vol": "pp. 569\u2013574",
 "doi": "https://scholar.google.com/scholar?q=%22Results%20of%20the%20Cryogenic%20Dark%20Matter%20Search%22",
-"num": 513
+"num": 589
 },
 {
 "year": 2001,
@@ -4767,7 +5897,17 @@
 "tag": "Search",
 "vol": "pp. 322\u2013332",
 "doi": "https://scholar.google.com/scholar?q=%22Recent%20results%20from%20the%20Cryogenic%20Dark%20Matter%20Search%20for%20weakly%20interacting%20massive%20particles%22",
-"num": 514
+"num": 590
+},
+{
+"year": 2001,
+"title": "Data Handling Considerations for Large Microcalorimeter Arrays",
+"authors": "K. R. Boyce, K. D. Irwin, E. Figueroa-Feliciano, et al.",
+"venue": "ASP Conference Series",
+"tag": "Search",
+"vol": "251: 522",
+"doi": "https://scholar.google.com/scholar?q=%22Data%20Handling%20Considerations%20for%20Large%20Microcalorimeter%20Arrays%22",
+"num": 591
 },
 {
 "year": 2000,
@@ -4777,7 +5917,7 @@
 "tag": null,
 "vol": "21 (12): 1909\u201316",
 "doi": "https://doi.org/10.1023/A:1006752416612",
-"num": 515
+"num": 592
 },
 {
 "year": 2000,
@@ -4787,7 +5927,7 @@
 "tag": "J. Microsc.",
 "vol": "199: 37\u201344",
 "doi": "https://doi.org/10.1046/j.1365-2818.2000.00705.x",
-"num": 516
+"num": 593
 },
 {
 "year": 2000,
@@ -4797,17 +5937,17 @@
 "tag": "Phys. Rev. Lett.",
 "vol": "84 (25): 5699-5703",
 "doi": "https://doi.org/10.1103/PhysRevLett.84.5699",
-"num": 518
+"num": 594
 },
 {
 "year": 2000,
 "title": "The approaching revolution in X-ray microanalysis: The microcalorimeter energy dispersive spectrometer",
 "authors": "D. E. Newbury, D. A. Wollman, G. C. Hilton, et al.",
-"venue": null,
-"tag": null,
+"venue": "Journal of Radioanalytical and Nuclear Chemistry",
+"tag": "J. Radioanal. Nucl. Chem.",
 "vol": "pp. 627\u201335",
 "doi": "https://doi.org/10.1023/A:1006777606703",
-"num": 519
+"num": 595
 },
 {
 "year": 2000,
@@ -4817,7 +5957,7 @@
 "tag": "Search",
 "vol": "pp. 345\u201349",
 "doi": "https://scholar.google.com/scholar?q=%22Exclusion%20limits%20on%20the%20WIMP-nucleon%20scattering%20cross-section%20from%20the%20Cryogenic%20Dark%20Matter%20Search%22",
-"num": 520
+"num": 596
 },
 {
 "year": 2000,
@@ -4827,7 +5967,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 145\u201350",
 "doi": "https://doi.org/10.1016/S0168-9002(99)01351-0",
-"num": 521
+"num": 597
 },
 {
 "year": 2000,
@@ -4837,17 +5977,17 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 107\u201310",
 "doi": "https://doi.org/10.1016/S0168-9002(99)01339-X",
-"num": 522
+"num": 598
 },
 {
 "year": 2000,
 "title": "Calculation of T-c in a normal-superconductor bilayer using the microscopic-based Usadel theory",
-"authors": "J. M. Martinis, G. C. Hilton, K. D. Irwin,  Wollman",
+"authors": "J. M. Martinis, G. C. Hilton, K. D. Irwin, D. A. Wollman",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 23\u201327",
 "doi": "https://doi.org/10.1016/S0168-9002(99)01320-0",
-"num": 523
+"num": 599
 },
 {
 "year": 2000,
@@ -4857,7 +5997,7 @@
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 184\u201387",
 "doi": "https://doi.org/10.1016/S0168-9002(99)01354-6",
-"num": 524
+"num": 600
 },
 {
 "year": 2000,
@@ -4867,7 +6007,7 @@
 "tag": "Search",
 "vol": "pp. 134\u201339",
 "doi": "https://scholar.google.com/scholar?q=%22Superconducting%20bolometer%20arrays%20for%20submillimeter%20astronomy%22",
-"num": 525
+"num": 601
 },
 {
 "year": 2000,
@@ -4877,17 +6017,17 @@
 "tag": "Search",
 "vol": "pp. 384\u2013396",
 "doi": "https://scholar.google.com/scholar?q=%22A%20sounding%20rocket%20mission%20to%20study%20the%20solar%20soft%20X-ray%20and%20EUV%20emission%20using%20transition-edge%20sensor%20technology%22",
-"num": 526
+"num": 602
 },
 {
 "year": 2000,
 "title": "Superconducting transition-edge bolometer arrays for ultra-low power radiometry",
-"authors": "E. N. Grossman, J. A. Chervenak, K. D. Irwin, C. D. Reintsema, C. Allen,  Moseley",
+"authors": "E. N. Grossman, J. A. Chervenak, K. D. Irwin, C. D. Reintsema, C. Allen, S. H. Moseley",
 "venue": "IEEE",
 "tag": "IEEE",
 "vol": "pp. 349\u201350",
 "doi": "https://doi.org/10.1109/CPEM.2000.851019",
-"num": 527
+"num": 603
 },
 {
 "year": 2000,
@@ -4897,7 +6037,7 @@
 "tag": "Search",
 "vol": "pp. 125\u201326",
 "doi": "https://scholar.google.com/scholar?q=%22Microcalorimeter%20EDS%20for%20low%20voltage%20microanalysis%22",
-"num": 528
+"num": 604
 },
 {
 "year": 2000,
@@ -4907,37 +6047,67 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 360\u201366",
 "doi": "https://doi.org/10.1117/12.409130",
-"num": 529
+"num": 605
+},
+{
+"year": 2000,
+"title": "Microcalorimeter Energy Dispersive X-ray Spectrometer for Low Voltage Microanalysis",
+"authors": "D. A. Wollman, J. M. Martinis, S. W. Nam, et al.",
+"venue": "EDFA Technical Articles",
+"tag": "EDFA",
+"vol": "2 (4): 1\u201321",
+"doi": "https://doi.org/10.31399/asm.edfa.2000-4.p001",
+"num": 606
+},
+{
+"year": 2000,
+"title": "Superconducting Bolometer Arrays for Far-Infrared and Submillimeter Astronomy",
+"authors": "D. J. Benford, C. A. Allen, J. A. Chervenak, et al.",
+"venue": "ASP Conference Series",
+"tag": "Search",
+"vol": "217: 134",
+"doi": "https://scholar.google.com/scholar?q=%22Superconducting%20Bolometer%20Arrays%20for%20Far-Infrared%20and%20Submillimeter%20Astronomy%22",
+"num": 607
+},
+{
+"year": 2000,
+"title": "Superconducting Transition Edge Sensor Bolometer Arrays for Submillimeter Astronomy",
+"authors": "D. J. Benford, C. A. Allen, A. S. Kutyrev, et al.",
+"venue": "Proc. 11th Int. Symp. on Space Terahertz Technology (Ann Arbor, 2000)",
+"tag": "PDF",
+"vol": "pp. 187\u2013196",
+"doi": "https://www.nrao.edu/meetings/isstt/papers/2000/2000187196.pdf",
+"num": 608
 },
 {
 "year": 1999,
 "title": "Quantum calorimetry",
-"authors": "C. K. Stahle, D. McCammon,  Irwin",
+"authors": "C. K. Stahle, D. McCammon, K. D. Irwin",
 "venue": "Physics Today",
 "tag": "Physics Today",
 "vol": "52 (8): 32\u201337",
 "doi": "https://doi.org/10.1063/1.882776",
-"num": 530
+"num": 609
 },
 {
 "year": 1999,
 "title": "Superconducting multiplexer for arrays of transition edge sensors",
-"authors": "J. A. Chervenak, K. D. Irwin, E. N. Grossman, J. M. Martinis, C. D. Reintsema,  Huber",
+"authors": "J. A. Chervenak, K. D. Irwin, E. N. Grossman, J. M. Martinis, C. D. Reintsema, M. E. Huber",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
 "vol": "74 (26): 4043\u201345",
 "doi": "https://doi.org/10.1063/1.123255",
-"num": 531
+"num": 610
 },
 {
 "year": 1999,
 "title": "Superconducting transition-edge microcalorimeters for X-ray microanalysis",
-"authors": "G. C. Hilton, D. A. Wollman, K. D. Irwin, L. L. Dulcie, N. F. Bergren,  Martinis",
+"authors": "G. C. Hilton, D. A. Wollman, K. D. Irwin, L. L. Dulcie, N. F. Bergren, J. M. Martinis",
 "venue": "IEEE",
 "tag": "IEEE",
 "vol": "pp. 3177\u201381",
 "doi": "https://doi.org/10.1109/77.783704",
-"num": 532
+"num": 611
 },
 {
 "year": 1999,
@@ -4947,7 +6117,7 @@
 "tag": "Search",
 "vol": "pp. 64\u201368",
 "doi": "https://scholar.google.com/scholar?q=%22Preliminary%20limits%20on%20the%20WIMP-nucleon%20cross%20section%20from%20the%20Cryogenic%20Dark%20Matter%20Search%20%28CDMS%29%22",
-"num": 533
+"num": 612
 },
 {
 "year": 1999,
@@ -4957,7 +6127,7 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 82\u201393",
 "doi": "https://doi.org/10.1117/12.366490",
-"num": 534
+"num": 613
 },
 {
 "year": 1999,
@@ -4967,17 +6137,27 @@
 "tag": "Search",
 "vol": "pp. 811\u201319",
 "doi": "https://scholar.google.com/scholar?q=%22Cryogenic%20microcalorimeters%20for%20x-ray%20microanalysis%22",
-"num": 535
+"num": 614
 },
 {
 "year": 1999,
 "title": "Application of microcalorimeter EDS x-ray detectors to particle analysis",
-"authors": "A. C. Diebold, D. A. Wollman, G. C. Hilton, K. D. Irwin, J. M. Martinis,  Liu",
+"authors": "A. C. Diebold, D. A. Wollman, G. C. Hilton, K. D. Irwin, J. M. Martinis, B. Y. H. Liu",
 "venue": "Solid State Phenomena",
 "tag": null,
 "vol": "65-6: 199\u2013202",
 "doi": "https://doi.org/10.4028/www.scientific.net/SSP.65-66.199",
-"num": 536
+"num": 615
+},
+{
+"year": 1999,
+"title": "Lowering the limit of detection in high spatial resolution electron beam microanalysis with the microcalorimeter energy dispersive X-ray spectrometer",
+"authors": "D. E. Newbury, D. A. Wollman, K. D. Irwin, et al.",
+"venue": "Ultramicroscopy",
+"tag": "Ultramicroscopy",
+"vol": "78 (1-4): 73\u201388",
+"doi": "https://doi.org/10.1016/s0304-3991(99)00028-5",
+"num": 616
 },
 {
 "year": 1998,
@@ -4987,17 +6167,17 @@
 "tag": "Search",
 "vol": "pp. 283\u201390",
 "doi": "https://scholar.google.com/scholar?q=%22Results%20and%20status%20of%20the%20Cryogenic%20Dark%20Matter%20Search%20%28CDMS%29%22",
-"num": 537
+"num": 617
 },
 {
 "year": 1998,
 "title": "Thermal-response time of superconducting transition-edge microcalorimeters",
-"authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman,  Martinis",
+"authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman, J. M. Martinis",
 "venue": "Journal of Applied Physics",
 "tag": "J. Appl. Phys.",
 "vol": "83 (8): 3978\u201385",
 "doi": "https://doi.org/10.1063/1.367153",
-"num": 538
+"num": 618
 },
 {
 "year": 1998,
@@ -5007,7 +6187,7 @@
 "tag": "Nature",
 "vol": "391 (6668): 672\u201375",
 "doi": "https://doi.org/10.1038/35582",
-"num": 539
+"num": 619
 },
 {
 "year": 1998,
@@ -5017,7 +6197,7 @@
 "tag": "Search",
 "vol": "pp. 781\u2013785",
 "doi": "https://scholar.google.com/scholar?q=%22Status%20and%20results%20from%20the%20cryogenic%20dark%20matter%20search%20%28CDMS%29%22",
-"num": 540
+"num": 620
 },
 {
 "year": 1998,
@@ -5027,7 +6207,7 @@
 "tag": "Search",
 "vol": "pp. 799\u2013804",
 "doi": "https://scholar.google.com/scholar?q=%22High-resolution%20microcalorimeter%20energy-dispersive%20spectrometer%20for%20x-ray%20microanalysis%20and%20particle%20analysis%22",
-"num": 541
+"num": 621
 },
 {
 "year": 1998,
@@ -5037,7 +6217,7 @@
 "tag": "Search",
 "vol": "pp. 573\u201374",
 "doi": "https://scholar.google.com/scholar?q=%22Microcalorimeter%20EDS%20with%203%20eV%20energy%20resolution%22",
-"num": 542
+"num": 622
 },
 {
 "year": 1998,
@@ -5047,27 +6227,57 @@
 "tag": "Proc. SPIE",
 "vol": "pp. 297\u2013304",
 "doi": "https://doi.org/10.1117/12.317365",
-"num": 543
+"num": 623
 },
 {
 "year": 1997,
 "title": "High-resolution, energy-dispersive microcalorimeter spectrometer for X-ray microanalysis",
-"authors": "D. A. Wollman, K. D. Irwin, G. C. Hilton, L. L. Dulcie, D. E. Newbury,  Martinis",
+"authors": "D. A. Wollman, K. D. Irwin, G. C. Hilton, L. L. Dulcie, D. E. Newbury, J. M. Martinis",
 "venue": "Journal of Microscopy",
 "tag": "J. Microsc.",
 "vol": "188: 196\u2013223",
 "doi": "https://doi.org/10.1046/j.1365-2818.1997.2670824.x",
-"num": 544
+"num": 624
 },
 {
 "year": 1997,
-"title": "Technique for fabricating tungsten thin film sensors with T-c <=100 mK on germanium and silicon substrates",
+"title": "Technique for fabricating tungsten thin film sensors with Tc \u2264 100 mK on germanium and silicon substrates",
 "authors": "B. A. Young, S. W. Nam, P. L. Brink, et al.",
-"venue": "1996 Applied Superconductivity Conference",
+"venue": "IEEE Transactions on Applied Superconductivity",
+"tag": "IEEE Trans. Appl. Supercond.",
+"vol": "7 (2): 3367\u20133370",
+"doi": "https://doi.org/10.1109/77.622094",
+"num": 625
+},
+{
+"year": 1997,
+"title": "The Cryogenic Dark Matter Search (CDMS)",
+"authors": "A. Sonnenschein, D. Bauer, D. O. Caldwell, et al.",
+"venue": "Generation of Cosmological Large-Scale Structure",
+"tag": "Springer",
+"vol": "pp. 311\u2013316",
+"doi": "https://doi.org/10.1007/978-94-009-0053-0_25",
+"num": 626
+},
+{
+"year": 1997,
+"title": "Looking for WIMPs: The Cryogenic Dark Matter Search",
+"authors": "J. Jochum, P. D. Barnes Jr., A. M. Da Silva, et al.",
+"venue": "Dark Matter in Astro- and Particle Physics (DARK96)",
 "tag": "Search",
-"vol": "pp. 3367\u201370",
-"doi": "https://scholar.google.com/scholar?q=%22Technique%20for%20fabricating%20tungsten%20thin%20film%20sensors%20with%20T-c%20%3C%3D100%20mK%20on%20germanium%20and%20silicon%20substrates%22",
-"num": 545
+"vol": "p. 445",
+"doi": "https://scholar.google.com/scholar?q=%22Looking%20for%20WIMPs%3A%20The%20Cryogenic%20Dark%20Matter%20Search%22",
+"num": 627
+},
+{
+"year": 1997,
+"title": "Microcalorimeter X-Ray Spectrometers",
+"authors": "J. M. Martinis, D. A. Wollman, K. D. Irwin, et al.",
+"venue": "Future Fab International",
+"tag": "Search",
+"vol": "pp. 333\u2013337",
+"doi": "https://scholar.google.com/scholar?q=%22Microcalorimeter%20X-Ray%20Spectrometers%22",
+"num": 628
 },
 {
 "year": 1996,
@@ -5077,27 +6287,27 @@
 "tag": "Search",
 "vol": "pp. 318\u2013322",
 "doi": "https://scholar.google.com/scholar?q=%22Progress%20of%20the%20cryogenic%20dark%20matter%20search%20%28CDMS%29%20experiment%22",
-"num": 546
+"num": 629
 },
 {
 "year": 1996,
 "title": "X-ray detection using a superconducting transition-edge sensor microcalorimeter with electrothermal feedback",
-"authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman,  Martinis",
+"authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman, J. M. Martinis",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
 "vol": "69 (13): 1945\u201347",
 "doi": "https://doi.org/10.1063/1.117630",
-"num": 547
+"num": 630
 },
 {
 "year": 1996,
 "title": "A superconducting bolometer with strong electrothermal feedback",
-"authors": "A. T. Lee, P. L. Richards, S. W. Nam, B. Cabrera,  Irwin",
+"authors": "A. T. Lee, P. L. Richards, S. W. Nam, B. Cabrera, K. D. Irwin",
 "venue": "Applied Physics Letters",
 "tag": "Appl. Phys. Lett.",
 "vol": "69 (12): 1801-1803",
 "doi": "https://doi.org/10.1063/1.117491",
-"num": 548
+"num": 631
 },
 {
 "year": 1996,
@@ -5107,17 +6317,17 @@
 "tag": "Search",
 "vol": "pp. 744\u2013747",
 "doi": "https://scholar.google.com/scholar?q=%22Advances%20in%20Stanford%20phonon-mediated%20elementary%20particle%20detectors%22",
-"num": 549
+"num": 632
 },
 {
 "year": 1996,
 "title": "A hot-electron microcalorimeter for X-ray detection using a superconducting transition edge sensor with electrothermal feedback",
-"authors": "K. D. Irwin, G. C. Hilton, J. M. Martinis,  Cabrera",
+"authors": "K. D. Irwin, G. C. Hilton, J. M. Martinis, B. Cabrera",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
 "vol": "pp. 177\u201379",
 "doi": "https://doi.org/10.1016/0168-9002(95)01076-9",
-"num": 550
+"num": 633
 },
 {
 "year": 1996,
@@ -5127,7 +6337,7 @@
 "tag": "Search",
 "vol": "pp. 187\u201389",
 "doi": "https://scholar.google.com/scholar?q=%22SQUID%20based%20W-Al%20quasiparticle%20trapping%20assisted%20transition%20edge%20sensor%22",
-"num": 551
+"num": 634
 },
 {
 "year": 1996,
@@ -5137,17 +6347,17 @@
 "tag": "Search",
 "vol": "pp. 233\u201336",
 "doi": "https://scholar.google.com/scholar?q=%22Installation%20of%20the%20Cryogenic%20Dark%20Matter%20Search%20%28CDMS%29%22",
-"num": 552
+"num": 635
 },
 {
 "year": 1995,
 "title": "A quasi-particle-trap-assisted transition-edge sensor for phonon-mediated particle-detection",
-"authors": "K. D. Irwin, S. W. Nam, B. Cabrera, B. Chugg,  Young",
+"authors": "K. D. Irwin, S. W. Nam, B. Cabrera, B. Chugg, B. A. Young",
 "venue": "Review of Scientific Instruments",
 "tag": "Rev. Sci. Instrum.",
 "vol": "66 (11): 5322-5326",
 "doi": "https://doi.org/10.1063/1.1146105",
-"num": 553
+"num": 636
 },
 {
 "year": 1995,
@@ -5157,7 +6367,7 @@
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "pp. 2690\u201393",
 "doi": "https://ieeexplore.ieee.org/document/403145",
-"num": 554
+"num": 637
 },
 {
 "year": 1995,
@@ -5167,17 +6377,17 @@
 "tag": "Appl. Phys. Lett.",
 "vol": "66 (15): 1998\u20132000",
 "doi": "https://doi.org/10.1063/1.113674",
-"num": 555
+"num": 638
 },
 {
 "year": 1993,
 "title": "Design of kilogram mass scale TES for the cryogenic dark-matter search",
-"authors": "B. Chugg, K. D. Irwin,  Cabrera",
+"authors": "B. Chugg, K. D. Irwin, B. Cabrera",
 "venue": "5th international workshop on low temperature detectors ( LTD-5 )",
 "tag": "Search",
 "vol": "pp. 429\u201332",
 "doi": "https://scholar.google.com/scholar?q=%22Design%20of%20kilogram%20mass%20scale%20TES%20for%20the%20cryogenic%20dark-matter%20search%22",
-"num": 556
+"num": 639
 },
 {
 "year": 1993,
@@ -5187,7 +6397,7 @@
 "tag": "Search",
 "vol": "pp. 791\u201396",
 "doi": "https://scholar.google.com/scholar?q=%22The%201st%20cryogenic%20dark-matter%20experiment%205th%20international%20workshop%20on%20low%20temperature%20detectors%20%28%20LTD-5%20%29%22",
-"num": 557
+"num": 640
 },
 {
 "year": 1993,
@@ -5197,7 +6407,7 @@
 "tag": "Search",
 "vol": "pp. 486\u2013487",
 "doi": "https://scholar.google.com/scholar?q=%22Quantum%20efficient%20detection%20of%20phonons%20with%20tungsten%20thin-films%22",
-"num": 558
+"num": 641
 },
 {
 "year": 1993,
@@ -5207,7 +6417,17 @@
 "tag": "Search",
 "vol": "pp. 1260\u20131265",
 "doi": "https://scholar.google.com/scholar?q=%22A%20pilot%20dark-matter%20particle%20search%20experiment%22",
-"num": 559
+"num": 642
+},
+{
+"year": 1993,
+"title": "The first cryogenic dark matter experiment",
+"authors": "P. D. Barnes Jr., A. Da Silva, \u00c9. Aubourg, et al.",
+"venue": "Journal of Low Temperature Physics",
+"tag": "J. Low Temp. Phys.",
+"vol": "93 (3-4): 791\u2013796",
+"doi": "https://doi.org/10.1007/bf00693514",
+"num": 643
 },
 {
 "year": 1992,
@@ -5217,16 +6437,26 @@
 "tag": "Search",
 "vol": "pp. 209\u2013215",
 "doi": "https://scholar.google.com/scholar?q=%22Tungsten%20thin-films%20for%20use%20in%20cryogenic%20particle%20detectors%22",
-"num": 560
+"num": 644
 },
 {
 "year": 1992,
 "title": "Phonon-mediated detectors for dark matter searches and neutrino experiments",
-"authors": "B. Cabrera, B. L. Dougherty, K. D. Irwin, A. T. Lee, J. G. Pronko,  Young",
+"authors": "B. Cabrera, B. L. Dougherty, K. D. Irwin, A. T. Lee, J. G. Pronko, B. A. Young",
 "venue": "2nd international workshop on theoretical and phenomenological aspects of underground physics ( taup 91 )",
 "tag": "Search",
 "vol": "pp. 449\u2013461",
 "doi": "https://scholar.google.com/scholar?q=%22Phonon-mediated%20detectors%20for%20dark%20matter%20searches%20and%20neutrino%20experiments%22",
-"num": 561
+"num": 645
+},
+{
+"year": 1985,
+"title": "A planar antenna-coupled superconductor-insulator-superconductor detector",
+"authors": "K. D. Irwin, T. Van Duzer, S. E. Schwarz",
+"venue": "IEEE Transactions on Magnetics",
+"tag": "IEEE Trans. Magn.",
+"vol": "21 (2): 216\u2013218",
+"doi": "https://doi.org/10.1109/tmag.1985.1063704",
+"num": 646
 }
 ]
