@@ -2,7 +2,7 @@
 {
 "year": 2026,
 "title": "Design and Performance of 220 and 270 GHz Bandpass Filters for BICEP Array",
-"authors": "A. Steiger, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Steiger, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "36 (6)",
@@ -22,7 +22,7 @@
 {
 "year": 2026,
 "title": "BICEP/Keck XXI: Constraints on early-Universe parity violation from multipole-dependent birefringence",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "113 (12): 123536",
@@ -52,7 +52,7 @@
 {
 "year": 2026,
 "title": "Measurement of the Full Shape of the Thermal Sunyaev-Zel'dovich Power Spectrum from the South Pole Telescope and Herschel-SPIRE Observations",
-"authors": "S. Raghunathan, P. R. Ade, D. Anbajagane, et al.",
+"authors": "S. Raghunathan, P. A. R. Ade, D. Anbajagane, et al.",
 "venue": "Astrophysical Journal Letters",
 "tag": "ApJL",
 "vol": "1002 (1): L22",
@@ -72,7 +72,7 @@
 {
 "year": 2026,
 "title": "BICEP/Keck. XIX. Extremely Thin Composite Polymer Vacuum Windows for BICEP and Other High-throughput Millimeter-wave Telescopes",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "1000 (2): 238",
@@ -82,7 +82,7 @@
 {
 "year": 2026,
 "title": "BICEP/Keck. XX. Component-separated Maps of the Polarized Cosmic Microwave Background and Thermal Dust Emission Using Planck and BICEP/Keck Observations through the 2018 Observing Season",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "999 (1): 89",
@@ -92,7 +92,7 @@
 {
 "year": 2026,
 "title": "Improved Absolute Polarization Calibrator for BICEP CMB Polarimeters",
-"authors": "A. R. Polish, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. R. Polish, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "EPJ Web of Conferences",
 "tag": "EPJ Web Conf.",
 "vol": "353: 01013",
@@ -232,7 +232,7 @@
 {
 "year": 2025,
 "title": "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models",
-"authors": "E. Calabrese, J. Hill, H. T. Jense, et al.",
+"authors": "E. Calabrese, J. C. Hill, H. T. Jense, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
 "vol": "2025 (11): 063",
@@ -242,7 +242,7 @@
 {
 "year": 2025,
 "title": "The Atacama Cosmology Telescope: DR6 maps",
-"authors": "S. Naess, Y. Guan, A. J. Duivenvoorden, M. Hasselfield, Y. Wang",
+"authors": "S. Naess, Y. Guan, A. J. Duivenvoorden, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
 "vol": "2025 (11): 061",
@@ -252,7 +252,7 @@
 {
 "year": 2025,
 "title": "The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and \u039bCDM parameters",
-"authors": "T. Louis, A. La Posta, Z. Atkins, H. T. Jense, Atacama Cosmology Telescope Collaboration",
+"authors": "T. Louis, A. La Posta, Z. Atkins, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
 "vol": "2025 (11): 062",
@@ -302,7 +302,7 @@
 {
 "year": 2025,
 "title": "Measurements of the temperature and E-mode polarization of the cosmic microwave background from the full 500-square-degree SPTpol dataset",
-"authors": "T. Chou, P. R. Ade, A. J. Anderson, et al.",
+"authors": "T. Chou, P. A. R. Ade, A. J. Anderson, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "111 (12): 123513",
@@ -332,7 +332,7 @@
 {
 "year": 2025,
 "title": "BICEP/Keck XVIII: Measurement of BICEP3 polarization angles and consequences for constraining cosmic birefringence and inflation",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "111 (6): 063505",
@@ -342,7 +342,7 @@
 {
 "year": 2025,
 "title": "Analysis of Polarized Dust Emission Using Data from the First Flight of SPIDER",
-"authors": "P. R. Ade, M. Amiri, S. J. Benton, et al.",
+"authors": "P. A. R. Ade, M. Amiri, S. J. Benton, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "978 (2): 130",
@@ -382,7 +382,7 @@
 {
 "year": 2024,
 "title": "First Constraints on the Epoch of Reionization Using the Non-Gaussianity of the Kinematic Sunyaev-Zel'dovich Effect from the South Pole Telescope and Herschel-SPIRE Observations",
-"authors": "S. Raghunathan, P. A. Ade, A. J. Anderson, et al.",
+"authors": "S. Raghunathan, P. A. R. Ade, A. J. Anderson, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "133 (12): 121004",
@@ -392,7 +392,7 @@
 {
 "year": 2024,
 "title": "Results and Limits of Time-Division Multiplexing for the BICEP Array High-Frequency Receivers",
-"authors": "S. Fatigoni, P. R. Ade, Z. Ahmed, et al.",
+"authors": "S. Fatigoni, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "216 (1-2): 29\u201338",
@@ -422,7 +422,7 @@
 {
 "year": 2024,
 "title": "The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth",
-"authors": "F. Qu, B. D. Sherwin, M. S. Madhavacheril, et al.",
+"authors": "F. J. Qu, B. D. Sherwin, M. S. Madhavacheril, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "962 (2): 112",
@@ -492,7 +492,7 @@
 {
 "year": 2023,
 "title": "Measurement of gravitational lensing of the cosmic microwave background using SPT-3G 2018 data",
-"authors": "Z. Pan, F. Bianchini, W. K. Wu, et al.",
+"authors": "Z. Pan, F. Bianchini, W. L. K. Wu, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "108 (12): 122005",
@@ -502,7 +502,7 @@
 {
 "year": 2023,
 "title": "BICEP Array: 150 GHz Detector Module Development",
-"authors": "A. Schillaci, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Schillaci, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "213 (5-6): 317-326",
@@ -522,7 +522,7 @@
 {
 "year": 2023,
 "title": "BICEP/Keck. XVII. Line-of-sight Distortion Analysis: Estimates of Gravitational Lensing, Anisotropic Cosmic Birefringence, Patchy Reionization, and Systematic Errors",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "949 (2): 43",
@@ -532,7 +532,7 @@
 {
 "year": 2023,
 "title": "Plastic Laminate Antireflective Coatings for Millimeter-Wave Optics in BICEP Array",
-"authors": "M. Dierickx, P. R. Ade, Z. Ahmed, et al.",
+"authors": "M. Dierickx, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "211 (5-6): 366\u2013374",
@@ -542,7 +542,7 @@
 {
 "year": 2023,
 "title": "BICEP/Keck. XVI. Characterizing Dust Polarization through Correlations with Neutral Hydrogen",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "945 (1): 72",
@@ -562,7 +562,7 @@
 {
 "year": 2023,
 "title": "The Athena X-ray Integral Field Unit: a consolidated design for the system requirement review of the preliminary definition phase",
-"authors": "D. Barret, V. Albouys, J. den Herder, et al.",
+"authors": "D. Barret, V. Albouys, J.-W. den Herder, et al.",
 "venue": "Experimental Astronomy",
 "tag": "Exp. Astron.",
 "vol": "55 (2): 373\u2013426",
@@ -571,7 +571,7 @@
 },
 {
 "year": 2023,
-"title": "SLAC microresonator RF (SMuRF) electronics: A tone-tracking readout system for superconducting microwave resonator arrays. The Review of scientific instruments",
+"title": "SLAC microresonator RF (SMuRF) electronics: A tone-tracking readout system for superconducting microwave resonator arrays",
 "authors": "C. Yu, Z. Ahmed, J. C. Frisch, et al.",
 "venue": "Review of Scientific Instruments",
 "tag": "Rev. Sci. Instrum.",
@@ -652,7 +652,7 @@
 {
 "year": 2022,
 "title": "A Constraint on Primordial B-modes from the First Flight of the Spider Balloon-borne Telescope",
-"authors": "P. R. Ade, M. Amiri, S. J. Benton, et al.",
+"authors": "P. A. R. Ade, M. Amiri, S. J. Benton, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "927 (2): 174",
@@ -662,7 +662,7 @@
 {
 "year": 2022,
 "title": "BICEP/Keck XV: The BICEP3 Cosmic Microwave Background Polarimeter and the First Three-year Data Set",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "927 (1): 77",
@@ -692,7 +692,7 @@
 {
 "year": 2022,
 "title": "BICEP/Keck XIV: Improved constraints on axionlike polarization oscillations in the cosmic microwave background",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "105 (2): 022006",
@@ -712,7 +712,7 @@
 {
 "year": 2022,
 "title": "Improved Polarization Calibration of the BICEP3 CMB Polarimeter at the South Pole",
-"authors": "J. Cornelison, C. Verges, P. R. Ade, et al.",
+"authors": "J. Cornelison, C. Verges, P. A. R. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "12190",
@@ -722,7 +722,7 @@
 {
 "year": 2022,
 "title": "2022 Upgrade and Improved Low Frequency Camera Sensitivity for CMB Observation at the South Pole",
-"authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Soliman, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "12190",
@@ -732,7 +732,7 @@
 {
 "year": 2022,
 "title": "Thermal Testing for Cryogenic CMB Instrument Optical Design",
-"authors": "D. C. Goldfinger, P. R. Ade, Z. Ahmed, et al.",
+"authors": "D. C. Goldfinger, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "12190",
@@ -812,7 +812,7 @@
 {
 "year": 2021,
 "title": "Constraints on Lambda CDM extensions from the SPT-3G 2018 EE and TE power spectra",
-"authors": "L. Balkenhol, D. Dutcher, P. R. Ade, et al.",
+"authors": "L. Balkenhol, D. Dutcher, P. A. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "104 (8): 083509",
@@ -862,7 +862,7 @@
 {
 "year": 2021,
 "title": "Measurements of the E-mode polarization and temperature-E-mode correlation of the CMB from SPT-3G 2018 data",
-"authors": "D. Dutcher, L. Balkenhol, P. R. Ade, et al.",
+"authors": "D. Dutcher, L. Balkenhol, P. A. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "104 (2): 022003",
@@ -872,7 +872,7 @@
 {
 "year": 2021,
 "title": "BICEP/Keck XII: Constraints on axionlike polarization oscillations in the cosmic microwave background",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "103 (4): 042002",
@@ -881,8 +881,8 @@
 },
 {
 "year": 2021,
-"title": "An Improved Measurement of the Secondary Cosmic Microwave Background Anisotropies from the SPT-SZ plus SPTpol Surveys",
-"authors": "C. L. Reichardt, S. Patil, P. R. Ade, et al.",
+"title": "An Improved Measurement of the Secondary Cosmic Microwave Background Anisotropies from the SPT-SZ + SPTpol Surveys",
+"authors": "C. L. Reichardt, S. Patil, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "908 (2): 199",
@@ -892,7 +892,7 @@
 {
 "year": 2021,
 "title": "A demonstration of improved constraints on primordial gravitational waves with delensing",
-"authors": "P. R. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "103 (2): 022004",
@@ -902,7 +902,7 @@
 {
 "year": 2021,
 "title": "Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season",
-"authors": "P. A. Ade, Z. Ahmed, M. Amiri, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "127 (15): 151301",
@@ -932,7 +932,7 @@
 {
 "year": 2020,
 "title": "The Atacama Cosmology Telescope: a measurement of the Cosmic Microwave Background power spectra at 98 and 150 GHz",
-"authors": "S. K. Choi, M. Hasselfield, S. Ho, et al.",
+"authors": "S. K. Choi, M. Hasselfield, S.-P. P. Ho, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
 "vol": "2020 (12): 045",
@@ -962,7 +962,7 @@
 {
 "year": 2020,
 "title": "Searching for anisotropic cosmic birefringence with polarization data from SPTpol",
-"authors": "F. Bianchini, W. K. Wu, P. R. Ade, et al.",
+"authors": "F. Bianchini, W. K. Wu, P. A. R. Ade, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "102 (8): 083504",
@@ -1012,7 +1012,7 @@
 {
 "year": 2020,
 "title": "Performance of Al-Mn Transition-Edge Sensor Bolometers in SPT-3G",
-"authors": "A. J. Anderson, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. J. Anderson, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 320\u201329",
@@ -1072,7 +1072,7 @@
 {
 "year": 2020,
 "title": "Characterizing the Sensitivity of 40 GHz TES Bolometers for BICEP Array",
-"authors": "C. Zhang, P. R. Ade, Z. Ahmed, et al.",
+"authors": "C. Zhang, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 968\u2013975",
@@ -1082,7 +1082,7 @@
 {
 "year": 2020,
 "title": "Optical Design and Characterization of 40-GHz Detector and Module for the BICEP Array",
-"authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Soliman, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 1118\u20131126",
@@ -1092,7 +1092,7 @@
 {
 "year": 2020,
 "title": "Optical Characterization of the Keck Array and BICEP3 CMB Polarimeters from 2016 to 2019",
-"authors": "T. St Germaine, P. R. Ade, Z. Ahmed, et al.",
+"authors": "T. St Germaine, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 824\u2013832",
@@ -1112,7 +1112,7 @@
 {
 "year": 2020,
 "title": "Design and Performance of the First BICEP Array Receiver",
-"authors": "A. Schillaci, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Schillaci, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "199 (3-4): 976\u2013984",
@@ -1122,7 +1122,7 @@
 {
 "year": 2020,
 "title": "Constraints on Cosmological Parameters from the 500 deg(2) SPTPOL Lensing Power Spectrum",
-"authors": "F. Bianchini, W. K. Wu, P. R. Ade, et al.",
+"authors": "F. Bianchini, W. K. Wu, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "888 (2): 119",
@@ -1192,7 +1192,7 @@
 {
 "year": 2019,
 "title": "Fractional polarization of extragalactic sources in the 500 deg(2) SPTpol survey",
-"authors": "N. Gupta, C. L. Reichardt, P. R. Ade, et al.",
+"authors": "N. Gupta, C. L. Reichardt, P. A. R. Ade, et al.",
 "venue": "Monthly Notices of the Royal Astronomical Society",
 "tag": "MNRAS",
 "vol": "490 (4): 5712\u201321",
@@ -1212,7 +1212,7 @@
 {
 "year": 2019,
 "title": "BICEP2/Keck Array XI: Beam Characterization and Temperature-to-Polarization Leakage in the BK15 Data Set",
-"authors": "P. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "884 (2): 114",
@@ -1222,7 +1222,7 @@
 {
 "year": 2019,
 "title": "A Measurement of the Cosmic Microwave Background Lensing Potential and Power Spectrum from 500 deg(2) of SPTpol Temperature and Polarization Data",
-"authors": "W. K. Wu, L. M. Mocanu, P. R. Ade, et al.",
+"authors": "W. K. Wu, L. M. Mocanu, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "884 (1): 70",
@@ -1231,18 +1231,18 @@
 },
 {
 "year": 2019,
-"title": "Synthesis of a copper-supported triplet nitrene complex pertinent to copper-catalyzed amination. Science (New",
+"title": "Synthesis of a copper-supported triplet nitrene complex pertinent to copper-catalyzed amination",
 "authors": "K. M. Carsch, I. M. DiMucci, D. A. Iovan, et al.",
 "venue": "Science",
 "tag": "Science",
-"vol": "365 (6458): 1138\u201343",
+"vol": "365 (6458): 1138\u20131143",
 "doi": "https://doi.org/10.1126/science.aax4423",
 "num": 124
 },
 {
 "year": 2019,
 "title": "Sub-Kelvin cooling for two kilopixel bolometer arrays in the PIPER receiver. The Review of scientific instruments",
-"authors": "E. R. Switzer, P. A. Ade, T. Baildon, et al.",
+"authors": "E. R. Switzer, P. A. R. Ade, T. Baildon, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
 "vol": "90 (9): 095104",
@@ -1352,7 +1352,7 @@
 {
 "year": 2019,
 "title": "LiteBIRD: A Satellite for the Studies of B-Mode Polarization and Inflation from Cosmic Background Radiation Detection",
-"authors": "M. Hazumi, P. R. Ade, Y. Akiba, et al.",
+"authors": "M. Hazumi, P. A. R. Ade, Y. Akiba, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 443\u201352",
@@ -1391,10 +1391,10 @@
 },
 {
 "year": 2019,
-"title": "Soft X-ray spectroscopy with transition-edge sensors at Stanford Synchrotron Radiation Lightsource beamline 10-1. The Review of scientific instruments",
+"title": "Soft X-ray spectroscopy with transition-edge sensors at Stanford Synchrotron Radiation Lightsource beamline 10-1",
 "authors": "S. J. Lee, C. J. Titus, Alonso Mori, et al.",
-"venue": "AIP Conference Proceedings",
-"tag": "AIP Conf. Proc.",
+"venue": "Review of Scientific Instruments",
+"tag": "Rev. Sci. Instrum.",
 "vol": "90 (11): 113101",
 "doi": "https://doi.org/10.1063/1.5119155",
 "num": 140
@@ -1472,7 +1472,7 @@
 {
 "year": 2018,
 "title": "The LiteBIRD Satellite Mission: Sub-Kelvin Instrument",
-"authors": "A. Suzuki, P. R. Ade, Y. Akiba, et al.",
+"authors": "A. Suzuki, P. A. R. Ade, Y. Akiba, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1048\u201356",
@@ -1482,7 +1482,7 @@
 {
 "year": 2018,
 "title": "Fabrication of Detector Arrays for the SPT-3G Receiver",
-"authors": "C. M. Posada, P. R. Ade, Z. Ahmed, et al.",
+"authors": "C. M. Posada, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 703\u201311",
@@ -1492,7 +1492,7 @@
 {
 "year": 2018,
 "title": "SPT-3G: A Multichroic Receiver for the South Pole Telescope",
-"authors": "A. J. Anderson, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. J. Anderson, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1057\u201365",
@@ -1502,7 +1502,7 @@
 {
 "year": 2018,
 "title": "Thermal Links and Microstrip Transmission Lines in SPT-3G Bolometers",
-"authors": "J. Ding, P. R. Ade, Z. Ahmed, et al.",
+"authors": "J. Ding, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 712\u201319",
@@ -1512,7 +1512,7 @@
 {
 "year": 2018,
 "title": "Design and Bolometer Characterization of the SPT-3G First-Year Focal Plane",
-"authors": "W. Everett, P. R. Ade, Z. Ahmed, et al.",
+"authors": "W. Everett, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1085\u201393",
@@ -1522,7 +1522,7 @@
 {
 "year": 2018,
 "title": "Tuning SPT-3G Transition-Edge-Sensor Electrical Properties with a Four-Layer Ti-Au-Ti-Au Thin-Film-Stack",
-"authors": "F. W. Carter, P. R. Ade, Z. Ahmed, et al.",
+"authors": "F. W. Carter, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 695\u2013702",
@@ -1532,7 +1532,7 @@
 {
 "year": 2018,
 "title": "280 GHz Focal Plane Unit Design and Characterization for the SPIDER-2 Suborbital Polarimeter",
-"authors": "A. S. Bergman, P. R. Ade, S. Akers, et al.",
+"authors": "A. S. Bergman, P. A. R. Ade, S. Akers, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1075\u201384",
@@ -1542,7 +1542,7 @@
 {
 "year": 2018,
 "title": "Concept Study of Optical Configurations for High-Frequency Telescope for LiteBIRD",
-"authors": "T. Hasebe, S. Kashima, P. R. Ade, et al.",
+"authors": "T. Hasebe, S. Kashima, P. A. R. Ade, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 841\u201350",
@@ -1552,7 +1552,7 @@
 {
 "year": 2018,
 "title": "SPIDER: CMB Polarimetry from the Edge of Space",
-"authors": "R. Gualtieri, J. P. Filippini, P. R. Ade, et al.",
+"authors": "R. Gualtieri, J. P. Filippini, P. A. R. Ade, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "193 (5-6): 1112\u201321",
@@ -1572,7 +1572,7 @@
 {
 "year": 2018,
 "title": "Constraints on Primordial Gravitational Waves Using Planck, WMAP, and New BICEP2/Keck Observations through the 2015 Season",
-"authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "121 (22): 221301",
@@ -1592,7 +1592,7 @@
 {
 "year": 2018,
 "title": "Design and Assembly of SPT-3G Cold Readout Hardware",
-"authors": "J. S. Avva, P. R. Ade, Z. Ahmed, et al.",
+"authors": "J. S. Avva, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 547\u201355",
@@ -1602,7 +1602,7 @@
 {
 "year": 2018,
 "title": "Optical Characterization of the SPT-3G Camera",
-"authors": "Z. Pan, P. R. Ade, Z. Ahmed, et al.",
+"authors": "Z. Pan, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "pp. 305\u201313",
@@ -1702,7 +1702,7 @@
 {
 "year": 2018,
 "title": "BICEP Array: a multi-frequency degree-scale CMB polarimeter",
-"authors": "H. Hui, P. R. Ade, Z. Ahmed, et al.",
+"authors": "H. Hui, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "10708",
@@ -1722,7 +1722,7 @@
 {
 "year": 2018,
 "title": "Design and performance of wide-band corrugated walls for the BICEP Array detector modules at 30/40 GHz",
-"authors": "A. Soliman, P. R. Ade, Z. Ahmed, et al.",
+"authors": "A. Soliman, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "10708",
@@ -1752,7 +1752,7 @@
 {
 "year": 2018,
 "title": "2017 upgrade and performance of BICEP3: a 95GHz refracting telescope for degree-scale CMB polarization",
-"authors": "J. Kang, P. R. Ade, Z. Ahmed, et al.",
+"authors": "J. Kang, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "10708",
@@ -1872,7 +1872,7 @@
 {
 "year": 2017,
 "title": "BICEP2 / Keck Array IX: New bounds on anisotropies of CMB polarization rotation and implications for axionlike particles and primordial magnetic fields",
-"authors": "P. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "96 (10): 102003",
@@ -1892,7 +1892,7 @@
 {
 "year": 2017,
 "title": "A New Limit on CMB Circular Polarization from SPIDER",
-"authors": "J. M. Nagy, P. R. Ade, M. Amiri, et al.",
+"authors": "J. M. Nagy, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "844 (2): 151",
@@ -1912,7 +1912,7 @@
 {
 "year": 2017,
 "title": "Optimization of Transition Edge Sensor Arrays for Cosmic Microwave Background Observations With the South Pole Telescope",
-"authors": "J. Ding, P. A. Ade, A. J. Anderson, et al.",
+"authors": "J. Ding, P. A. R. Ade, A. J. Anderson, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "27 (4)",
@@ -1982,7 +1982,7 @@
 {
 "year": 2016,
 "title": "Bicep2/keck array viii: measurement of gravitational lensing from large-scale b-mode polarization",
-"authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "833 (2): 228",
@@ -1992,7 +1992,7 @@
 {
 "year": 2016,
 "title": "THE ATACAMA COSMOLOGY TELESCOPE: THE POLARIZATION-SENSITIVE ACTPol INSTRUMENT",
-"authors": "R. J. Thornton, P. A. Ade, S. Aiola, et al.",
+"authors": "R. J. Thornton, P. A. R. Ade, S. Aiola, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
 "vol": "227 (2): 21",
@@ -2002,7 +2002,7 @@
 {
 "year": 2016,
 "title": "MILLIMETER TRANSIENT POINT SOURCES IN THE SPTpol 100 SQUARE DEGREE SURVEY",
-"authors": "N. Whitehorn, T. Natoli, P. A. Ade, et al.",
+"authors": "N. Whitehorn, T. Natoli, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "830 (2): 143",
@@ -2032,7 +2032,7 @@
 {
 "year": 2016,
 "title": "Initial Performance of Bicep3: A Degree Angular Scale 95 GHz Band Polarimeter",
-"authors": "W. L. Wu, P. A. Ade, Z. Ahmed, et al.",
+"authors": "W. L. Wu, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (3-4): 765-771",
@@ -2082,7 +2082,7 @@
 {
 "year": 2016,
 "title": "Development of a Microwave SQUID-Multiplexed TES Array for MUSTANG-2",
-"authors": "S. M. Stanchfield, P. A. Ade, J. Aguirre, et al.",
+"authors": "S. M. Stanchfield, P. A. R. Ade, J. Aguirre, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "184 (1-2): 460-465",
@@ -2102,7 +2102,7 @@
 {
 "year": 2016,
 "title": "Bicep2/keck array. vii. matrix based e/b separation applied to bicep2 and the keck array",
-"authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "825 (1): 66",
@@ -2122,7 +2122,7 @@
 {
 "year": 2016,
 "title": "Evidence for the kinematic Sunyaev-Zel'dovich effect with the Atacama Cosmology Telescope and velocity reconstruction from the Baryon Oscillation Spectroscopic Survey",
-"authors": "E. Schaan, S. Ferraro, M. Vargas-Magana, et al.",
+"authors": "E. Schaan, S. Ferraro, M. Vargas-Maga\u00f1a, et al.",
 "venue": "Physical Review D",
 "tag": "Phys. Rev. D",
 "vol": "93 (8): 082002",
@@ -2142,7 +2142,7 @@
 {
 "year": 2016,
 "title": "Improved Constraints on Cosmology and Foregrounds from BICEP2 and Keck Array Cosmic Microwave Background Data with Inclusion of 95 GHz Band",
-"authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "116 (3): 031302",
@@ -2162,7 +2162,7 @@
 {
 "year": 2016,
 "title": "Optical characterization of the BICEP3 CMB polarimeter at the South Pole",
-"authors": "K. S. Karkare, P. R. Ade, Z. Ahmed, et al.",
+"authors": "K. S. Karkare, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "9914: 991430",
@@ -2312,7 +2312,7 @@
 {
 "year": 2015,
 "title": "Bicep2. III. instrumental systematics",
-"authors": "P. A. Ade, R. W. Aikin, D. Barkats, et al.",
+"authors": "P. A. R. Ade, R. W. Aikin, D. Barkats, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "814 (2): 110",
@@ -2322,7 +2322,7 @@
 {
 "year": 2015,
 "title": "The thermal design, characterization, and performance of the SPIDER long-duration balloon cryostat",
-"authors": "J. E. Gudmundsson, P. A. Ade, M. Amiri, et al.",
+"authors": "J. E. Gudmundsson, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Cryogenics",
 "tag": "Cryogenics",
 "vol": "72: 65-76",
@@ -2332,7 +2332,7 @@
 {
 "year": 2015,
 "title": "ANTENNA-COUPLED TES BOLOMETERS USED IN BICEP2, Keck Array, AND SPIDER",
-"authors": "P. A. Ade, R. W. Aikin, M. Amiri, et al.",
+"authors": "P. A. R. Ade, R. W. Aikin, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "812 (2): 176",
@@ -2352,7 +2352,7 @@
 {
 "year": 2015,
 "title": "BICEP2/KECK ARRAY V: MEASUREMENTS OF B-MODE POLARIZATION AT DEGREE ANGULAR SCALES AND 150 GHz BY THE KECK ARRAY",
-"authors": "P. A. Ade, Z. Ahmed, R. W. Aikin, et al.",
+"authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "811 (2): 126",
@@ -2362,7 +2362,7 @@
 {
 "year": 2015,
 "title": "Fabrication of large dual-polarized multichroic TES bolometer arrays for CMB measurements with the SPT-3G camera",
-"authors": "C. M. Posada, P. A. Ade, Z. Ahmed, et al.",
+"authors": "C. M. Posada, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Superconductor Science and Technology",
 "tag": "Supercond. Sci. Technol.",
 "vol": "28 (9): 094002",
@@ -2371,8 +2371,8 @@
 },
 {
 "year": 2015,
-"title": "A measurement of the cosmic microwave background gravitational lensing potential from 100 square degrees of sptpol data",
-"authors": "K. T. Story, D. Hanson, P. A. Ade, et al.",
+"title": "A measurement of the cosmic microwave background gravitational lensing potential from 100 square degrees of SPTpol data",
+"authors": "K. T. Story, D. Hanson, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "810 (1): 50",
@@ -2392,7 +2392,7 @@
 {
 "year": 2015,
 "title": "Bicep2/keck array. iv. optical characterization and performance of the bicep2 and keck array experiments",
-"authors": "P. A. Ade, R. W. Aikin, D. Barkats, et al.",
+"authors": "P. A. R. Ade, R. W. Aikin, D. Barkats, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "806 (2): 206",
@@ -2412,7 +2412,7 @@
 {
 "year": 2015,
 "title": "Low Loss Superconducting Microstrip Development at Argonne National Lab",
-"authors": "C. L. Chang, P. A. Ade, Z. Ahmed, et al.",
+"authors": "C. L. Chang, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "IEEE Transactions on Applied Superconductivity",
 "tag": "IEEE Trans. Appl. Supercond.",
 "vol": "25 (3)",
@@ -2422,7 +2422,7 @@
 {
 "year": 2015,
 "title": "Measurements of e-mode polarization and temperature-e-mode correlation in the cosmic microwave background from 100 square degrees of sptpol data",
-"authors": "A. T. Crites, J. W. Henning, P. A. Ade, et al.",
+"authors": "A. T. Crites, J. W. Henning, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "805 (1): 36",
@@ -2451,8 +2451,8 @@
 },
 {
 "year": 2015,
-"title": "Joint analysis of BICEP2/keck array and Planck Data",
-"authors": "P. A. Ade, N. Aghanim, Z. Ahmed, et al.",
+"title": "Joint Analysis of BICEP2/Keck Array and Planck Data",
+"authors": "P. A. R. Ade, N. Aghanim, Z. Ahmed, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "114 (10): 101301",
@@ -2491,7 +2491,7 @@
 },
 {
 "year": 2014,
-"title": "The Atacama Cosmology Telescope: CMB polarization at 200 < l < 9000",
+"title": "The Atacama Cosmology Telescope: CMB polarization at 200 < \u2113 < 9000",
 "authors": "S. Naess, M. Hasselfield, J. McMahon, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
@@ -2542,7 +2542,7 @@
 {
 "year": 2014,
 "title": "MUSTANG 2: A Large Focal Plane Array for the 100 m Green Bank Telescope",
-"authors": "S. R. Dicker, P. R. Ade, J. Aguirre, et al.",
+"authors": "S. R. Dicker, P. A. R. Ade, J. Aguirre, et al.",
 "venue": "Journal of Low Temperature Physics",
 "tag": "J. Low Temp. Phys.",
 "vol": "176 (5-6): 808\u201314",
@@ -2562,7 +2562,7 @@
 {
 "year": 2014,
 "title": "Bicep2. II. experiment and three-year data set",
-"authors": "P. A. Ade, R. W. Aikin, M. Amiri, et al.",
+"authors": "P. A. R. Ade, R. W. Aikin, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "792 (1): 62",
@@ -2642,7 +2642,7 @@
 {
 "year": 2014,
 "title": "Detection of B-Mode Polarization at Degree Angular Scales by BICEP2",
-"authors": "P. A. Ade, R. W. Aikin, D. Barkats, et al.",
+"authors": "P. A. R. Ade, R. W. Aikin, D. Barkats, et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "112 (24): 241101",
@@ -2752,7 +2752,7 @@
 {
 "year": 2014,
 "title": "MUSTANG 2-a large focal plane array for the 100 meter Green Bank Telescope",
-"authors": "S. R. Dicker, P. R. Ade, J. Aguirre, et al.",
+"authors": "S. R. Dicker, P. A. R. Ade, J. Aguirre, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "9153: 91530J",
@@ -2772,7 +2772,7 @@
 {
 "year": 2014,
 "title": "Pointing control for the SPIDER balloon-borne telescope",
-"authors": "J. A. Shariff, P. A. Ade, M. Amiri, et al.",
+"authors": "J. A. Shariff, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
 "vol": "9145: 91450U",
@@ -2782,7 +2782,7 @@
 {
 "year": 2014,
 "title": "Design and construction of a carbon fiber gondola for the SPIDER balloon-borne telescope",
-"authors": "J. D. Soler, P. A. Ade, M. Amiri, et al.",
+"authors": "J. D. Soler, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
 "vol": "9145: 91450T",
@@ -2792,7 +2792,7 @@
 {
 "year": 2014,
 "title": "Attitude determination for balloon-borne experiments",
-"authors": "N. N. Gandilo, P. A. Ade, M. Amiri, et al.",
+"authors": "N. N. Gandilo, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
 "vol": "9145: 91452U",
@@ -2802,7 +2802,7 @@
 {
 "year": 2014,
 "title": "BLASTbus electronics: general-purpose readout and control for balloon-borne experiments",
-"authors": "S. J. Benton, P. A. Ade, M. Amiri, et al.",
+"authors": "S. J. Benton, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Conference on Ground-Based and Airborne Telescopes V",
 "tag": null,
 "vol": "9145: 91450V",
@@ -2812,7 +2812,7 @@
 {
 "year": 2014,
 "title": "BICEP2 and Keck Array: upgrades and improved beam characterization",
-"authors": "I. Buder, P. A. Ade, Z. Ahmed, et al.",
+"authors": "I. Buder, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VII",
 "tag": null,
 "vol": "9153: 915312",
@@ -2822,7 +2822,7 @@
 {
 "year": 2014,
 "title": "Keck Array and BICEP3: Spectral Characterization of 5000+Detectors",
-"authors": "K. S. Karkare, P. A. Ade, Z. Ahmed, et al.",
+"authors": "K. S. Karkare, P. A. R. Ade, Z. Ahmed, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VII",
 "tag": null,
 "vol": "9153: 91533B",
@@ -3062,7 +3062,7 @@
 {
 "year": 2013,
 "title": "SPIDER: probing the early Universe with a suborbital polarimeter",
-"authors": "A. A. Fraisse, P. A. Ade, M. Amiri, et al.",
+"authors": "A. A. Fraisse, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Journal of Cosmology and Astroparticle Physics",
 "tag": "JCAP",
 "vol": "2013 (04): 047",
@@ -3342,7 +3342,7 @@
 {
 "year": 2012,
 "title": "Optimization and sensitivity of the Keck Array",
-"authors": "S. Kernasovskiy, P. A. Ade, R. W. Aikin, et al.",
+"authors": "S. Kernasovskiy, P. A. R. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VI",
 "tag": null,
 "vol": "8452: 84521B",
@@ -3352,7 +3352,7 @@
 {
 "year": 2012,
 "title": "BICEP2 and Keck Array operational overview and status of observations",
-"authors": "R. W. Ogburn, P. A. Ade, R. W. Aikin, et al.",
+"authors": "R. W. Ogburn, P. A. R. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy VI",
 "tag": null,
 "vol": "8452: 84521A",
@@ -3522,7 +3522,7 @@
 {
 "year": 2011,
 "title": "The atacama cosmology telescope: calibration with the wilkinson microwave anisotropy probe using cross-correlations",
-"authors": "A. Hajian, V. Acquaviva, P. A. Ade, et al.",
+"authors": "A. Hajian, V. Acquaviva, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "740 (2): 86",
@@ -3541,7 +3541,7 @@
 },
 {
 "year": 2011,
-"title": "The atacama cosmology telescope: cosmological parameters from the 2008 power spectrum",
+"title": "The Atacama Cosmology Telescope: cosmological parameters from the 2008 power spectrum",
 "authors": "J. Dunkley, R. Hlozek, J. Sievers, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
@@ -3552,7 +3552,7 @@
 {
 "year": 2011,
 "title": "Spider optimization. II. optical, magnetic, and foreground effects",
-"authors": "D. T. O'Dea, P. A. Ade, M. Amiri, et al.",
+"authors": "D. T. O'Dea, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "738 (1): 63",
@@ -3562,7 +3562,7 @@
 {
 "year": 2011,
 "title": "THE ATACAMA COSMOLOGY TELESCOPE: SUNYAEV-ZEL'DOVICH-SELECTED GALAXY CLUSTERS AT 148 GHz IN THE 2008 SURVEY",
-"authors": "T. A. Marriage, V. Acquaviva, P. A. Ade, et al.",
+"authors": "T. A. Marriage, V. Acquaviva, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "737 (2): 61",
@@ -3622,7 +3622,7 @@
 {
 "year": 2011,
 "title": "Overview of the atacama cosmology telescope: receiver, instrumentation, and telescope systems",
-"authors": "D. S. Swetz, P. A. Ade, M. Amiri, et al.",
+"authors": "D. S. Swetz, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
 "vol": "194 (2): 41",
@@ -3681,7 +3681,7 @@
 },
 {
 "year": 2011,
-"title": "The atacama cosmology telescope: cosmology from galaxy clusters detected via the sunyaev-zel'dovich effect",
+"title": "The Atacama Cosmology Telescope: cosmology from galaxy clusters detected via the Sunyaev-Zel'dovich effect",
 "authors": "N. Sehgal, H. Trac, V. Acquaviva, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
@@ -3701,8 +3701,8 @@
 },
 {
 "year": 2011,
-"title": "THE ATACAMA COSMOLOGY TELESCOPE: A MEASUREMENT OF THE COSMIC MICROWAVE BACKGROUND POWER SPECTRUM AT 148 AND 218 GHz FROM THE 2008 SOUTHERN SURVEY",
-"authors": "S. Das, T. A. Marriage, P. A. Ade, et al.",
+"title": "The Atacama Cosmology Telescope: a measurement of the cosmic microwave background power spectrum at 148 and 218 GHz from the 2008 southern survey",
+"authors": "S. Das, T. A. Marriage, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "729 (1): 62",
@@ -3772,7 +3772,7 @@
 {
 "year": 2010,
 "title": "The atacama cosmology telescope (ACT): beam profiles and first sz cluster maps",
-"authors": "A. D. Hincks, V. Acquaviva, P. A. Ade, et al.",
+"authors": "A. D. Hincks, V. Acquaviva, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal Supplement Series",
 "tag": "ApJS",
 "vol": "191 (2): 423-438",
@@ -3791,8 +3791,8 @@
 },
 {
 "year": 2010,
-"title": "THE ATACAMA COSMOLOGY TELESCOPE: A MEASUREMENT OF THE 600 < l < 8000 COSMIC MICROWAVE BACKGROUND POWER SPECTRUM AT 148 GHz",
-"authors": "J. W. Fowler, V. Acquaviva, P. A. Ade, et al.",
+"title": "The Atacama Cosmology Telescope: A measurement of the 600 < \u2113 < 8000 cosmic microwave background power spectrum at 148 GHz",
+"authors": "J. W. Fowler, V. Acquaviva, P. A. R. Ade, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "722 (2): 1148-1161",
@@ -3882,7 +3882,7 @@
 {
 "year": 2010,
 "title": "The Keck Array: a pulse tube cooled CMB polarimeter",
-"authors": "C. D. Sheehy, P. R. Ade, R. W. Aikin, et al.",
+"authors": "C. D. Sheehy, P. A. R. Ade, R. W. Aikin, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7741: 77411R",
@@ -3892,7 +3892,7 @@
 {
 "year": 2010,
 "title": "The BICEP2 CMB polarization experiment",
-"authors": "R. W. Ogburn, P. A. Ade, R. W. Aikin, et al.",
+"authors": "R. W. Ogburn, P. A. R. Ade, R. W. Aikin, et al.",
 "venue": "Conference on Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy V",
 "tag": null,
 "vol": "7741: 77411G",
@@ -3922,7 +3922,7 @@
 {
 "year": 2010,
 "title": "Design and performance of the Spider instrument",
-"authors": "M. C. Runyan, P. R. Ade, M. Amiri, et al.",
+"authors": "M. C. Runyan, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7741: 77411O",
@@ -3932,7 +3932,7 @@
 {
 "year": 2010,
 "title": "ACTPol: A polarization-sensitive receiver for the Atacama Cosmology Telescope",
-"authors": "M. D. Niemack, P. R. Ade, J. Aguirre, et al.",
+"authors": "M. D. Niemack, P. A. R. Ade, J. Aguirre, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7741: 77411S",
@@ -3942,7 +3942,7 @@
 {
 "year": 2010,
 "title": "SPIDER: a balloon-borne CMB polarimeter for large angular scales",
-"authors": "J. P. Filippini, P. R. Ade, M. Amiri, et al.",
+"authors": "J. P. Filippini, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7741: 77411N",
@@ -3952,7 +3952,7 @@
 {
 "year": 2010,
 "title": "Thermal Architecture for the SPIDER flight cryostat",
-"authors": "J. E. Gudmundsson, P. R. Ade, M. Amiri, et al.",
+"authors": "J. E. Gudmundsson, P. A. R. Ade, M. Amiri, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7741: 77411M",
@@ -4202,10 +4202,10 @@
 {
 "year": 2009,
 "title": "Anomalous Thermal Behavior in Microcalorimeter Gamma-Ray Detectors",
-"authors": "R. D. Horansky, J. A. Beall, K. D. Irwin, et al.",
+"authors": "R. D. Horansky, J. A. Beall, K. D. Irwin, J. N. Ullom",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 733\u201336",
+"vol": "1185: 733\u2013736",
 "doi": "https://doi.org/10.1063/1.3292446",
 "num": 421
 },
@@ -4215,7 +4215,7 @@
 "authors": "R. L. Kelley, S. R. Bandler, W. B. Doriese, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 757",
+"vol": "1185: 757\u2013760",
 "doi": "https://doi.org/10.1063/1.3292449",
 "num": 422
 },
@@ -4225,17 +4225,17 @@
 "authors": "A. Orlando, R. W. Aikin, M. Amiri, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 471",
+"vol": "1185: 471\u2013474",
 "doi": "https://doi.org/10.1063/1.3292380",
 "num": 423
 },
 {
 "year": 2009,
 "title": "Shannon Limits for Low-Temperature Detector Readout",
-"authors": "K. D. Irwin, B. Young, B. Cabrera, A. Miller",
+"authors": "K. D. Irwin",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 229\u201336",
+"vol": "1185: 229\u2013236",
 "doi": "https://doi.org/10.1063/1.3292320",
 "num": 424
 },
@@ -4245,7 +4245,7 @@
 "authors": "J. Britton, K. W. Yoon, J. A. Beall, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 375\u201378",
+"vol": "1185: 375\u2013378",
 "doi": "https://doi.org/10.1063/1.3292356",
 "num": 425
 },
@@ -4255,7 +4255,7 @@
 "authors": "N. Jethava, J. N. Ullom, D. A. Bennett, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 34",
+"vol": "1185: 34\u201337",
 "doi": "https://doi.org/10.1063/1.3292349",
 "num": 426
 },
@@ -4265,7 +4265,7 @@
 "authors": "E. Figueroa-Feliciano, J. S. Adams, R. Baker, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 426",
+"vol": "1185: 426\u2013429",
 "doi": "https://doi.org/10.1063/1.3292368",
 "num": 427
 },
@@ -4275,7 +4275,7 @@
 "authors": "W. B. Doriese, J. S. Adams, G. C. Hilton, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 450",
+"vol": "1185: 450\u2013453",
 "doi": "https://doi.org/10.1063/1.3292375",
 "num": 428
 },
@@ -4285,7 +4285,7 @@
 "authors": "J. W. Appel, J. E. Austermann, J. A. Beall, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 211",
+"vol": "1185: 211\u2013214",
 "doi": "https://doi.org/10.1063/1.3292317",
 "num": 429
 },
@@ -4295,7 +4295,7 @@
 "authors": "C. D. Reintsema, J. S. Adams, R. Baker, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 237",
+"vol": "1185: 237\u2013240",
 "doi": "https://doi.org/10.1063/1.3292321",
 "num": 430
 },
@@ -4305,7 +4305,7 @@
 "authors": "P. Wikus, W. B. Doriese, M. E. Eckart, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 434",
+"vol": "1185: 434\u2013437",
 "doi": "https://doi.org/10.1063/1.3292371",
 "num": 431
 },
@@ -4315,7 +4315,7 @@
 "authors": "L. E. Bleem, J. W. Appel, J. E. Austermann, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 479",
+"vol": "1185: 479\u2013482",
 "doi": "https://doi.org/10.1063/1.3292382",
 "num": 432
 },
@@ -4325,17 +4325,17 @@
 "authors": "J. McMahon, J. W. Appel, J. E. Austermann, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 490",
+"vol": "1185: 490\u2013493",
 "doi": "https://doi.org/10.1063/1.3292386",
 "num": 433
 },
 {
 "year": 2009,
 "title": "The Atacama B-Mode Search: CMB Polarimetry with Transition-Edge-Sensor Bolometers",
-"authors": "T. Essinger-Hileman, J. W. Appel, J. A. Beall, et al.",
+"authors": "T. Essinger-Hileman, J. W. Appel, J. A. Beal, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 494",
+"vol": "1185: 494\u2013497",
 "doi": "https://doi.org/10.1063/1.3292387",
 "num": 434
 },
@@ -4345,7 +4345,7 @@
 "authors": "J. E. Austermann, M. D. Niemack, J. W. Appel, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 498",
+"vol": "1185: 498\u2013501",
 "doi": "https://doi.org/10.1063/1.3292388",
 "num": 435
 },
@@ -4355,7 +4355,7 @@
 "authors": "K. W. Yoon, J. W. Appel, J. E. Austermann, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 515",
+"vol": "1185: 515\u2013518",
 "doi": "https://doi.org/10.1063/1.3292392",
 "num": 436
 },
@@ -4365,7 +4365,7 @@
 "authors": "J. J. McMahon, K. A. Aird, B. A. Benson, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 511",
+"vol": "1185: 511\u2013514",
 "doi": "https://doi.org/10.1063/1.3292391",
 "num": 437
 },
@@ -4385,7 +4385,7 @@
 "authors": "N. Jethava, J. N. Ullom, K. D. Irwin, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 31",
+"vol": "1185: 31\u201333",
 "doi": "https://doi.org/10.1063/1.3292343",
 "num": 439
 },
@@ -4405,7 +4405,7 @@
 "authors": "P. L. Brink, Z. Ahmed, D. S. Akerib, et al.",
 "venue": "AIP Conference Proceedings",
 "tag": "AIP Conf. Proc.",
-"vol": "pp. 655\u2013658",
+"vol": "1185: 655\u2013658",
 "doi": "https://doi.org/10.1063/1.3292427",
 "num": 441
 },
@@ -4452,7 +4452,7 @@
 {
 "year": 2008,
 "title": "Spider optimization: probing the systematics of a large-scale b-mode experiment",
-"authors": "C. J. MacTavish, P. R. Ade, E. S. Battistelli, et al.",
+"authors": "C. J. MacTavish, P. A. R. Ade, E. S. Battistelli, et al.",
 "venue": "Astrophysical Journal",
 "tag": "ApJ",
 "vol": "689 (2): 655\u201365",
@@ -4632,7 +4632,7 @@
 {
 "year": 2008,
 "title": "Instrument design and characterization of the Millimeter Bolometer Array Camera on the Atacama Cosmology Telescope",
-"authors": "D. S. Swetz, P. R. Ade, C. Allen, et al.",
+"authors": "D. S. Swetz, P. A. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7020: 702008",
@@ -4642,7 +4642,7 @@
 {
 "year": 2008,
 "title": "SPIDER: a balloon-borne large-scale CMB polarimeter",
-"authors": "B. P. Crill, P. R. Ade, E. S. Battistelli, et al.",
+"authors": "B. P. Crill, P. A. R. Ade, E. S. Battistelli, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7010: 70102P",
@@ -4682,7 +4682,7 @@
 {
 "year": 2008,
 "title": "The effects of the mechanical performance and alignment of the Atacama Cosmology Telescope on the sensitivity of microwave observations",
-"authors": "A. D. Hincks, P. R. Ade, C. Allen, et al.",
+"authors": "A. D. Hincks, P. A. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7020: 70201P",
@@ -4692,7 +4692,7 @@
 {
 "year": 2008,
 "title": "Opto-mechanical design and performance of a compact three-frequency camera for the Millimeter Bolometer Array Camera on the Atacama Cosmology Telescope",
-"authors": "R. J. Thornton, P. R. Ade, C. Allen, et al.",
+"authors": "R. J. Thornton, P. A. R. Ade, C. Allen, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "7020: 70201R",
@@ -5045,7 +5045,7 @@
 "authors": "K. D. Irwin",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
-"vol": "pp. 718\u201320",
+"vol": "559 (2): 718\u2013720",
 "doi": "https://doi.org/10.1016/j.nima.2005.12.115",
 "num": 505
 },
@@ -5152,7 +5152,7 @@
 {
 "year": 2006,
 "title": "A 90 GHz bolometer array for the Green Bank Telescope",
-"authors": "S. R. Dicker, J. A. Abrahams, P. R. Ade, et al.",
+"authors": "S. R. Dicker, J. A. Abrahams, P. A. R. Ade, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "6275: 62751B",
@@ -5405,7 +5405,7 @@
 "authors": "K. D. Irwin, M. D. Audley, J. A. Beall, et al.",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
-"vol": "pp. 544\u201347",
+"vol": "520 (1-3): 544\u2013547",
 "doi": "https://doi.org/10.1016/j.nima.2003.11.310",
 "num": 541
 },
@@ -5532,7 +5532,7 @@
 {
 "year": 2004,
 "title": "A 90 GHz array for use on the Green Bank Telescope Dicker,",
-"authors": "P. A. Ade, D. J. Benford, M. J. Devlin, et al.",
+"authors": "P. A. R. Ade, D. J. Benford, M. J. Devlin, et al.",
 "venue": "Proceedings of SPIE",
 "tag": "Proc. SPIE",
 "vol": "pp. 1221\u201329",
@@ -5582,7 +5582,7 @@
 {
 "year": 2003,
 "title": "Time-division superconducting quantum interference device multiplexer for transition-edge sensors",
-"authors": "P. A. de Korte, J. Beyer, S. Deiker, et al.",
+"authors": "P. A. J. de Korte, J. Beyer, S. Deiker, et al.",
 "venue": "Review of Scientific Instruments",
 "tag": "Rev. Sci. Instrum.",
 "vol": "74 (8): 3807\u201315",
@@ -5705,7 +5705,7 @@
 "authors": "K. D. Irwin",
 "venue": "Physica C",
 "tag": "Physica C",
-"vol": "pp. 203\u201310",
+"vol": "368 (1-4): 203\u2013210",
 "doi": "https://doi.org/10.1016/S0921-4534(01)01167-4",
 "num": 571
 },
@@ -5843,9 +5843,9 @@
 "year": 2001,
 "title": "SQUID operational amplifier",
 "authors": "K. D. Irwin, M. E. Huber",
-"venue": "IEEE",
-"tag": "IEEE",
-"vol": "pp. 1265\u201370",
+"venue": "IEEE Transactions on Applied Superconductivity",
+"tag": "IEEE Trans. Appl. Supercond.",
+"vol": "11 (1): 1265\u20131270",
 "doi": "https://doi.org/10.1109/77.919580",
 "num": 585
 },
@@ -5932,7 +5932,7 @@
 {
 "year": 2000,
 "title": "Exclusion limits on the WIMP-nucleon cross section from the Cryogenic Dark Matter Search",
-"authors": "R. Abusaidi, D. S. Akerib, P. D. Barnes, et al.",
+"authors": "R. Abusaidi, D. S. Akerib, P. D. Barnes Jr., et al.",
 "venue": "Physical Review Letters",
 "tag": "Phys. Rev. Lett.",
 "vol": "84 (25): 5699-5703",
@@ -5995,7 +5995,7 @@
 "authors": "K. D. Irwin, G. C. Hilton, J. M. Martinis, et al.",
 "venue": "Nuclear Instruments and Methods in Physics Research A",
 "tag": "Nucl. Instrum. Methods A",
-"vol": "pp. 184\u201387",
+"vol": "444 (1-2): 184\u2013187",
 "doi": "https://doi.org/10.1016/S0168-9002(99)01354-6",
 "num": 600
 },
@@ -6235,7 +6235,7 @@
 "authors": "D. A. Wollman, K. D. Irwin, G. C. Hilton, L. L. Dulcie, D. E. Newbury, J. M. Martinis",
 "venue": "Journal of Microscopy",
 "tag": "J. Microsc.",
-"vol": "188: 196\u2013223",
+"vol": "188 (3): 196\u2013223",
 "doi": "https://doi.org/10.1046/j.1365-2818.1997.2670824.x",
 "num": 624
 },
