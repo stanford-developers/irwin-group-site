@@ -16,6 +16,14 @@
   "tag": "Phys. Rev. D"
  },
  {
+  "year": 2026,
+  "authors": "T. C. Cheung, C. X. Stokes, J. A. Lopez-Rosas, et al.",
+  "title": "Magic Diamond: Covalent Bond Formation of Melamine and Other Amines on Nanodiamond Surfaces",
+  "venue": "<em>ACS Omega</em>, 11(17), 25526&ndash;25536",
+  "doi": "https://doi.org/10.1021/acsomega.5c13652",
+  "tag": "ACS Omega"
+ },
+ {
   "year": 2025,
   "authors": "A. AlShirawi, et al.",
   "title": "Electromagnetic modeling and science reach of DMRadio-m<sup>3</sup>",
@@ -48,6 +56,70 @@
   "tag": "JACS"
  },
  {
+  "year": 2025,
+  "authors": "T. Louis, A. La Posta, Z. Atkins, et al.",
+  "title": "The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and ΛCDM parameters",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2025(11), 062",
+  "doi": "https://doi.org/10.1088/1475-7516/2025/11/062",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2025,
+  "authors": "E. Calabrese, J. C. Hill, H. T. Jense, et al.",
+  "title": "The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2025(11), 063",
+  "doi": "https://doi.org/10.1088/1475-7516/2025/11/063",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2025,
+  "authors": "S. Naess, Y. Guan, A. J. Duivenvoorden, et al.",
+  "title": "The Atacama Cosmology Telescope: DR6 maps",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2025(11), 061",
+  "doi": "https://doi.org/10.1088/1475-7516/2025/11/061",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2024,
+  "authors": "M. S. Madhavacheril, F. J. Qu, B. D. Sherwin, et al.",
+  "title": "The Atacama Cosmology Telescope: DR6 Gravitational Lensing Map and Cosmological Parameters",
+  "venue": "<em>Astrophysical Journal</em>, 962(2), 113",
+  "doi": "https://doi.org/10.3847/1538-4357/acff5f",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2024,
+  "authors": "F. J. Qu, B. D. Sherwin, M. S. Madhavacheril, et al.",
+  "title": "The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and Its Implications for Structure Growth",
+  "venue": "<em>Astrophysical Journal</em>, 962(2), 112",
+  "doi": "https://doi.org/10.3847/1538-4357/acfe06",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2024,
+  "authors": "S. Bocquet, S. Grandis, L. E. Bleem, et al.",
+  "title": "SPT clusters with DES and HST weak lensing. II. Cosmological constraints from the abundance of massive halos",
+  "venue": "<em>Physical Review D</em>, 110(8), 083510",
+  "doi": "https://doi.org/10.1103/PhysRevD.110.083510",
+  "tag": "Phys. Rev. D"
+ },
+ {
+  "year": 2024,
+  "authors": "W. Coulton, M. S. Madhavacheril, A. J. Duivenvoorden, et al.",
+  "title": "Atacama Cosmology Telescope: High-resolution component-separated maps across one third of the sky",
+  "venue": "<em>Physical Review D</em>, 109(6), 063530",
+  "doi": "https://doi.org/10.1103/PhysRevD.109.063530",
+  "tag": "Phys. Rev. D"
+ },
+ {
+  "year": 2024,
+  "authors": "L. E. Bleem, M. Klein, T. M. C. Abbott, et al.",
+  "title": "Galaxy Clusters Discovered via the Thermal Sunyaev-Zel’dovich Effect in the 500-square-degree SPTpol Survey",
+  "venue": "<em>Open Journal of Astrophysics</em>, 7, astro.2311.07512",
+  "doi": "https://doi.org/10.21105/astro.2311.07512",
+  "tag": "OJAp"
+ },
+ {
   "year": 2023,
   "authors": "A. Chou, K. Irwin, R. H. Maruyama, et al.",
   "title": "Quantum sensors for high energy physics",
@@ -70,6 +142,22 @@
   "venue": "<em>SciPost Physics Proceedings</em>, 12, 036",
   "doi": "https://scipost.org/SciPostPhysProc.12.036",
   "tag": "SciPost Phys. Proc."
+ },
+ {
+  "year": 2023,
+  "authors": "D. Barret, V. Albouys, J.-W. den Herder, et al.",
+  "title": "The Athena X-ray Integral Field Unit: a consolidated design for the system requirement review of the preliminary definition phase",
+  "venue": "<em>Experimental Astronomy</em>, 55(2), 373&ndash;426",
+  "doi": "https://doi.org/10.1007/s10686-022-09880-7",
+  "tag": "Exp. Astron."
+ },
+ {
+  "year": 2023,
+  "authors": "Z. Pan, F. Bianchini, W. L. K. Wu, et al.",
+  "title": "Measurement of gravitational lensing of the cosmic microwave background using SPT-3G 2018 data",
+  "venue": "<em>Physical Review D</em>, 108(12), 122005",
+  "doi": "https://doi.org/10.1103/PhysRevD.108.122005",
+  "tag": "Phys. Rev. D"
  },
  {
   "year": 2022,
@@ -96,12 +184,68 @@
   "tag": "arXiv"
  },
  {
+  "year": 2021,
+  "authors": "P. A. R. Ade, Z. Ahmed, M. Amiri, et al.",
+  "title": "Improved Constraints on Primordial Gravitational Waves using Planck, WMAP, and BICEP/Keck Observations through the 2018 Observing Season",
+  "venue": "<em>Physical Review Letters</em>, 127(15), 151301",
+  "doi": "https://doi.org/10.1103/PhysRevLett.127.151301",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2021,
+  "authors": "D. Dutcher, L. Balkenhol, P. A. R. Ade, et al.",
+  "title": "Measurements of the E-mode polarization and temperature-E-mode correlation of the CMB from SPT-3G 2018 data",
+  "venue": "<em>Physical Review D</em>, 104(2), 022003",
+  "doi": "https://doi.org/10.1103/PhysRevD.104.022003",
+  "tag": "Phys. Rev. D"
+ },
+ {
+  "year": 2021,
+  "authors": "C. L. Reichardt, S. Patil, P. A. R. Ade, et al.",
+  "title": "An Improved Measurement of the Secondary Cosmic Microwave Background Anisotropies from the SPT-SZ + SPTpol Surveys",
+  "venue": "<em>Astrophysical Journal</em>, 908(2), 199",
+  "doi": "https://doi.org/10.3847/1538-4357/abd407",
+  "tag": "ApJ"
+ },
+ {
   "year": 2020,
   "authors": "Phipps, A., et al.",
   "title": "Exclusion Limits on Hidden-Photon Dark Matter near 2 neV from a Fixed-Frequency Superconducting Lumped-Element Resonator",
   "venue": "<em>Microwave Cavities and Detectors for Axion Research</em> (Springer), pp. 139&ndash;145",
   "doi": "https://arxiv.org/abs/1906.08814",
   "tag": "Springer Proceedings"
+ },
+ {
+  "year": 2020,
+  "authors": "S. Aiola, E. Calabrese, L. Maurin, et al.",
+  "title": "The Atacama Cosmology Telescope: DR4 maps and cosmological parameters",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2020(12), 047",
+  "doi": "https://doi.org/10.1088/1475-7516/2020/12/047",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2020,
+  "authors": "S. K. Choi, M. Hasselfield, S.-P. P. Ho, et al.",
+  "title": "The Atacama Cosmology Telescope: a measurement of the Cosmic Microwave Background power spectra at 98 and 150 GHz",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2020(12), 045",
+  "doi": "https://doi.org/10.1088/1475-7516/2020/12/045",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2020,
+  "authors": "L. E. Bleem, S. Bocquet, B. Stalder, et al.",
+  "title": "The SPTpol Extended Cluster Survey",
+  "venue": "<em>Astrophysical Journal Supplement Series</em>, 247(1), 25",
+  "doi": "https://doi.org/10.3847/1538-4365/ab6993",
+  "tag": "ApJS"
+ },
+ {
+  "year": 2020,
+  "authors": "K. D. Irwin",
+  "title": "SQUIDs and Transition-Edge Sensors",
+  "venue": "<em>Journal of Superconductivity and Novel Magnetism</em>, 34(6), 1601&ndash;1606",
+  "doi": "https://doi.org/10.1007/s10948-020-05730-9",
+  "tag": "J. Supercond. Nov. Magn."
  },
  {
   "year": 2019,
@@ -112,6 +256,30 @@
   "tag": "arXiv"
  },
  {
+  "year": 2019,
+  "authors": "K. M. Carsch, I. M. DiMucci, D. A. Iovan, et al.",
+  "title": "Synthesis of a copper-supported triplet nitrene complex pertinent to copper-catalyzed amination",
+  "venue": "<em>Science</em>, 365(6458), 1138&ndash;1143",
+  "doi": "https://doi.org/10.1126/science.aax4423",
+  "tag": "Science"
+ },
+ {
+  "year": 2018,
+  "authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
+  "title": "Constraints on Primordial Gravitational Waves Using Planck, WMAP, and New BICEP2/Keck Observations through the 2015 Season",
+  "venue": "<em>Physical Review Letters</em>, 121(22), 221301",
+  "doi": "https://doi.org/10.1103/PhysRevLett.121.221301",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2018,
+  "authors": "J. W. Henning, J. T. Sayre, C. L. Reichardt, et al.",
+  "title": "Measurements of the Temperature and E-mode Polarization of the CMB from 500 Square Degrees of SPTpol Data",
+  "venue": "<em>Astrophysical Journal</em>, 852(2), 97",
+  "doi": "https://doi.org/10.3847/1538-4357/aa9ff4",
+  "tag": "ApJ"
+ },
+ {
   "year": 2017,
   "authors": "Silva-Feaver, M., et al.",
   "title": "Design Overview of DM Radio Pathfinder Experiment",
@@ -120,11 +288,387 @@
   "tag": "IEEE Trans. Appl. Supercond."
  },
  {
+  "year": 2017,
+  "authors": "T. Louis, E. Grace, M. Hasselfield, et al.",
+  "title": "The Atacama Cosmology Telescope: two-season ACTPol spectra and parameters",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2017(06), 031",
+  "doi": "https://doi.org/10.1088/1475-7516/2017/06/031",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2017,
+  "authors": "S. Chaudhuri, D. Li, K. D. Irwin, et al.",
+  "title": "Broadband parametric amplifiers based on nonlinear kinetic inductance artificial transmission lines",
+  "venue": "<em>Applied Physics Letters</em>, 110(15), 152601",
+  "doi": "https://doi.org/10.1063/1.4980102",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 2016,
+  "authors": "P. A. R. Ade, Z. Ahmed, R. W. Aikin, et al.",
+  "title": "Improved Constraints on Cosmology and Foregrounds from BICEP2 and Keck Array Cosmic Microwave Background Data with Inclusion of 95 GHz Band",
+  "venue": "<em>Physical Review Letters</em>, 116(3), 031302",
+  "doi": "https://doi.org/10.1103/PhysRevLett.116.031302",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2016,
+  "authors": "S. W. Henderson, R. Allison, J. Austermann, et al.",
+  "title": "Advanced ACTPol Cryogenic Detector Arrays and Readout",
+  "venue": "<em>Journal of Low Temperature Physics</em>, 184(3-4), 772&ndash;779",
+  "doi": "https://doi.org/10.1007/s10909-016-1575-z",
+  "tag": "J. Low Temp. Phys."
+ },
+ {
+  "year": 2016,
+  "authors": "E. Schaan, S. Ferraro, M. Vargas-Magaña, et al.",
+  "title": "Evidence for the kinematic Sunyaev-Zel'dovich effect with the Atacama Cosmology Telescope and velocity reconstruction from the Baryon Oscillation Spectroscopic Survey",
+  "venue": "<em>Physical Review D</em>, 93(8), 082002",
+  "doi": "https://doi.org/10.1103/PhysRevD.93.082002",
+  "tag": "Phys. Rev. D"
+ },
+ {
   "year": 2015,
   "authors": "Chaudhuri, S., Graham, P., Irwin, K., Mardon, J., Rajendran, S., &amp; Zhao, Y.",
   "title": "Radio for hidden-photon dark matter detection",
   "venue": "<em>Physical Review D</em>, 92(7), 075012",
   "doi": "https://doi.org/10.1103/PhysRevD.92.075012",
   "tag": "Phys. Rev. D"
+ },
+ {
+  "year": 2015,
+  "authors": "P. A. R. Ade, N. Aghanim, Z. Ahmed, et al.",
+  "title": "Joint Analysis of BICEP2/Keck Array and Planck Data",
+  "venue": "<em>Physical Review Letters</em>, 114(10), 101301",
+  "doi": "https://doi.org/10.1103/PhysRevLett.114.101301",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2015,
+  "authors": "K. T. Story, D. Hanson, P. A. R. Ade, et al.",
+  "title": "A measurement of the cosmic microwave background gravitational lensing potential from 100 square degrees of SPTpol data",
+  "venue": "<em>Astrophysical Journal</em>, 810(1), 50",
+  "doi": "https://doi.org/10.1088/0004-637X/810/1/50",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2014,
+  "authors": "B. A. Benson, P. A. R. Ade, Z. Ahmed, et al.",
+  "title": "SPT-3G: a next-generation cosmic microwave background polarization experiment on the South Pole telescope",
+  "venue": "<em>Proceedings of SPIE</em>, 9153, 91531P",
+  "doi": "https://doi.org/10.1117/12.2057305",
+  "tag": "Proc. SPIE"
+ },
+ {
+  "year": 2014,
+  "authors": "S. Das, T. Louis, M. R. Nolta, et al.",
+  "title": "The Atacama Cosmology Telescope: temperature and gravitational lensing power spectrum measurements from three seasons of data",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2014(04), 014",
+  "doi": "https://doi.org/10.1088/1475-7516/2014/04/014",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2014,
+  "authors": "S. Naess, M. Hasselfield, J. McMahon, et al.",
+  "title": "The Atacama Cosmology Telescope: CMB polarization at 200 &lt; ℓ &lt; 9000",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2014(10), 007",
+  "doi": "https://doi.org/10.1088/1475-7516/2014/10/007",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2013,
+  "authors": "M. Hasselfield, M. Hilton, T. A. Marriage, et al.",
+  "title": "The Atacama Cosmology Telescope: Sunyaev-Zel'dovich selected galaxy clusters at 148 GHz from three seasons of data",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2013(07), 008",
+  "doi": "https://doi.org/10.1088/1475-7516/2013/07/008",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2013,
+  "authors": "J. L. Sievers, R. A. Hlozek, M. R. Nolta, et al.",
+  "title": "The Atacama Cosmology Telescope: cosmological parameters from three seasons of data",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2013(10), 060",
+  "doi": "https://doi.org/10.1088/1475-7516/2013/10/060",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2013,
+  "authors": "D. Hanson, S. Hoover, A. Crites, et al.",
+  "title": "Detection of B-Mode Polarization in the Cosmic Microwave Background with Data from the South Pole Telescope",
+  "venue": "<em>Physical Review Letters</em>, 111(14), 141301",
+  "doi": "https://doi.org/10.1103/PhysRevLett.111.141301",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2013,
+  "authors": "J. Dunkley, E. Calabrese, J. Sievers, et al.",
+  "title": "The Atacama Cosmology Telescope: likelihood for small-scale CMB data",
+  "venue": "<em>Journal of Cosmology and Astroparticle Physics</em>, 2013(07), 025",
+  "doi": "https://doi.org/10.1088/1475-7516/2013/07/025",
+  "tag": "JCAP"
+ },
+ {
+  "year": 2012,
+  "authors": "N. Hand, G. E. Addison, E. Aubourg, et al.",
+  "title": "Evidence of Galaxy Cluster Motions with the Kinematic Sunyaev-Zel'dovich Effect",
+  "venue": "<em>Physical Review Letters</em>, 109(4), 041101",
+  "doi": "https://doi.org/10.1103/PhysRevLett.109.041101",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2012,
+  "authors": "J. E. Austermann, K. A. Aird, J. A. Beall, et al.",
+  "title": "SPTpol: an instrument for CMB polarization measurements with the South Pole Telescope",
+  "venue": "<em>Proceedings of SPIE</em>, 8452, 84521E",
+  "doi": "https://doi.org/10.1117/12.927286",
+  "tag": "Proc. SPIE"
+ },
+ {
+  "year": 2012,
+  "authors": "J. A. B. Mates, K. D. Irwin, L. R. Vale, G. C. Hilton, J. Gao, K. W. Lehnert",
+  "title": "Flux-Ramp Modulation for SQUID Multiplexing",
+  "venue": "<em>Journal of Low Temperature Physics</em>, 167(5-6), 707&ndash;712",
+  "doi": "https://doi.org/10.1007/s10909-012-0518-6",
+  "tag": "J. Low Temp. Phys."
+ },
+ {
+  "year": 2012,
+  "authors": "D. A. Bennett, R. D. Horansky, D. R. Schmidt, et al.",
+  "title": "A high resolution gamma-ray spectrometer based on superconducting microcalorimeters",
+  "venue": "<em>Review of Scientific Instruments</em>, 83(9), 093113",
+  "doi": "https://doi.org/10.1063/1.4754630",
+  "tag": "Rev. Sci. Instrum."
+ },
+ {
+  "year": 2012,
+  "authors": "K. D. Irwin, H. M. Cho, W. B. Doriese, et al.",
+  "title": "Advanced Code-Division Multiplexers for Superconducting Detector Arrays",
+  "venue": "<em>Journal of Low Temperature Physics</em>, 167(5-6), 588&ndash;594",
+  "doi": "https://doi.org/10.1007/s10909-012-0586-7",
+  "tag": "J. Low Temp. Phys."
+ },
+ {
+  "year": 2011,
+  "authors": "J. Dunkley, R. Hlozek, J. Sievers, et al.",
+  "title": "The Atacama Cosmology Telescope: cosmological parameters from the 2008 power spectrum",
+  "venue": "<em>Astrophysical Journal</em>, 739(1), 52",
+  "doi": "https://doi.org/10.1088/0004-637X/739/1/52",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2011,
+  "authors": "S. Das, B. D. Sherwin, P. Aguirre, et al.",
+  "title": "Detection of the Power Spectrum of Cosmic Microwave Background Lensing by the Atacama Cosmology Telescope",
+  "venue": "<em>Physical Review Letters</em>, 107(2), 021301",
+  "doi": "https://doi.org/10.1103/PhysRevLett.107.021301",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2011,
+  "authors": "F. Mallet, M. A. Castellanos-Beltran, H. S. Ku, et al.",
+  "title": "Quantum State Tomography of an Itinerant Squeezed Microwave Field",
+  "venue": "<em>Physical Review Letters</em>, 106(22), 220502",
+  "doi": "https://doi.org/10.1103/PhysRevLett.106.220502",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2011,
+  "authors": "S. Das, T. A. Marriage, P. A. R. Ade, et al.",
+  "title": "The Atacama Cosmology Telescope: a measurement of the cosmic microwave background power spectrum at 148 and 218 GHz from the 2008 southern survey",
+  "venue": "<em>Astrophysical Journal</em>, 729(1), 62",
+  "doi": "https://doi.org/10.1088/0004-637X/729/1/62",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2011,
+  "authors": "N. Sehgal, H. Trac, V. Acquaviva, et al.",
+  "title": "The Atacama Cosmology Telescope: cosmology from galaxy clusters detected via the Sunyaev-Zel'dovich effect",
+  "venue": "<em>Astrophysical Journal</em>, 732(1), 44",
+  "doi": "https://doi.org/10.1088/0004-637X/732/1/44",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2010,
+  "authors": "M. D. Niemack, P. A. R. Ade, J. Aguirre, et al.",
+  "title": "ACTPol: A polarization-sensitive receiver for the Atacama Cosmology Telescope",
+  "venue": "<em>Proceedings of SPIE</em>, 7741, 77411S",
+  "doi": "https://doi.org/10.1117/12.857464",
+  "tag": "Proc. SPIE"
+ },
+ {
+  "year": 2010,
+  "authors": "J. W. Fowler, V. Acquaviva, P. A. R. Ade, et al.",
+  "title": "The Atacama Cosmology Telescope: A measurement of the 600 &lt; ℓ &lt; 8000 cosmic microwave background power spectrum at 148 GHz",
+  "venue": "<em>Astrophysical Journal</em>, 722(2), 1148&ndash;1161",
+  "doi": "https://doi.org/10.1088/0004-637X/722/2/1148",
+  "tag": "ApJ"
+ },
+ {
+  "year": 2010,
+  "authors": "K. D. Irwin, M. D. Niemack, J. Beyer, et al.",
+  "title": "Code-division multiplexing of superconducting transition-edge sensor arrays",
+  "venue": "<em>Superconductor Science and Technology</em>, 23(3), 034004",
+  "doi": "https://doi.org/10.1088/0953-2048/23/3/034004",
+  "tag": "Supercond. Sci. Technol."
+ },
+ {
+  "year": 2009,
+  "authors": "K. D. Irwin",
+  "title": "Shannon Limits for Low-Temperature Detector Readout",
+  "venue": "<em>AIP Conference Proceedings</em>, 1185, 229&ndash;236",
+  "doi": "https://doi.org/10.1063/1.3292320",
+  "tag": "AIP Conf. Proc."
+ },
+ {
+  "year": 2008,
+  "authors": "M. A. Castellanos-Beltran, K. D. Irwin, G. C. Hilton, L. R. Vale, K. W. Lehnert",
+  "title": "Amplification and squeezing of quantum noise with a tunable Josephson metamaterial",
+  "venue": "<em>Nature Physics</em>, 4(12), 929&ndash;931",
+  "doi": "https://doi.org/10.1038/nphys1090",
+  "tag": "Nat. Phys."
+ },
+ {
+  "year": 2008,
+  "authors": "J. A. B. Mates, G. C. Hilton, K. D. Irwin, L. R. Vale, K. W. Lehnert",
+  "title": "Demonstration of a multiplexer of dissipationless superconducting quantum interference devices",
+  "venue": "<em>Applied Physics Letters</em>, 92(2), 023514",
+  "doi": "https://doi.org/10.1063/1.2803852",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 2006,
+  "authors": "K. D. Irwin",
+  "title": "Thermodynamics of nonlinear bolometers near equilibrium",
+  "venue": "<em>Nuclear Instruments and Methods in Physics Research A</em>, 559(2), 718&ndash;720",
+  "doi": "https://doi.org/10.1016/j.nima.2005.12.115",
+  "tag": "Nucl. Instrum. Methods A"
+ },
+ {
+  "year": 2006,
+  "authors": "K. D. Irwin",
+  "title": "Seeing with superconductors",
+  "venue": "<em>Scientific American</em>, 295(5), 86&ndash;94",
+  "doi": "https://doi.org/10.1038/scientificamerican1106-86",
+  "tag": "Sci. Am."
+ },
+ {
+  "year": 2006,
+  "authors": "K. D. Irwin, J. A. Beall, W. B. Doriese, et al.",
+  "title": "Microwave SQUID multiplexers for low-temperature detectors",
+  "venue": "<em>Nuclear Instruments and Methods in Physics Research A</em>, 559(2), 802&ndash;804",
+  "doi": "https://doi.org/10.1016/j.nima.2005.12.144",
+  "tag": "Nucl. Instrum. Methods A"
+ },
+ {
+  "year": 2005,
+  "authors": "K. D. Irwin, G. C. Hilton",
+  "title": "Transition-edge sensors",
+  "venue": "<em>Cryogenic Particle Detection</em>, 99, 63&ndash;149",
+  "doi": "https://doi.org/10.1007/10933596_3",
+  "tag": "Springer"
+ },
+ {
+  "year": 2004,
+  "authors": "K. D. Irwin, K. W. Lehnert",
+  "title": "Microwave SQUID multiplexer",
+  "venue": "<em>Applied Physics Letters</em>, 85(11), 2107&ndash;2109",
+  "doi": "https://doi.org/10.1063/1.1791733",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 2004,
+  "authors": "K. D. Irwin, M. D. Audley, J. A. Beall, et al.",
+  "title": "In-focal-plane SQUID multiplexer",
+  "venue": "<em>Nuclear Instruments and Methods in Physics Research A</em>, 520(1-3), 544&ndash;547",
+  "doi": "https://doi.org/10.1016/j.nima.2003.11.310",
+  "tag": "Nucl. Instrum. Methods A"
+ },
+ {
+  "year": 2003,
+  "authors": "P. A. J. de Korte, J. Beyer, S. Deiker, et al.",
+  "title": "Time-division superconducting quantum interference device multiplexer for transition-edge sensors",
+  "venue": "<em>Review of Scientific Instruments</em>, 74(8), 3807&ndash;3815",
+  "doi": "https://doi.org/10.1063/1.1593809",
+  "tag": "Rev. Sci. Instrum."
+ },
+ {
+  "year": 2002,
+  "authors": "K. D. Irwin",
+  "title": "SQUID multiplexers for transition-edge sensors",
+  "venue": "<em>Physica C</em>, 368(1-4), 203&ndash;210",
+  "doi": "https://doi.org/10.1016/S0921-4534(01)01167-4",
+  "tag": "Physica C"
+ },
+ {
+  "year": 2001,
+  "authors": "K. D. Irwin, M. E. Huber",
+  "title": "SQUID operational amplifier",
+  "venue": "<em>IEEE Transactions on Applied Superconductivity</em>, 11(1), 1265&ndash;1270",
+  "doi": "https://doi.org/10.1109/77.919580",
+  "tag": "IEEE Trans. Appl. Supercond."
+ },
+ {
+  "year": 2000,
+  "authors": "R. Abusaidi, D. S. Akerib, P. D. Barnes Jr., et al.",
+  "title": "Exclusion limits on the WIMP-nucleon cross section from the Cryogenic Dark Matter Search",
+  "venue": "<em>Physical Review Letters</em>, 84(25), 5699&ndash;5703",
+  "doi": "https://doi.org/10.1103/PhysRevLett.84.5699",
+  "tag": "Phys. Rev. Lett."
+ },
+ {
+  "year": 2000,
+  "authors": "K. D. Irwin, G. C. Hilton, J. M. Martinis, et al.",
+  "title": "A Mo-Cu superconducting transition-edge microcalorimeter with 4.5 eV energy resolution at 6 keV",
+  "venue": "<em>Nuclear Instruments and Methods in Physics Research A</em>, 444(1-2), 184&ndash;187",
+  "doi": "https://doi.org/10.1016/S0168-9002(99)01354-6",
+  "tag": "Nucl. Instrum. Methods A"
+ },
+ {
+  "year": 1999,
+  "authors": "J. A. Chervenak, K. D. Irwin, E. N. Grossman, J. M. Martinis, C. D. Reintsema, M. E. Huber",
+  "title": "Superconducting multiplexer for arrays of transition edge sensors",
+  "venue": "<em>Applied Physics Letters</em>, 74(26), 4043&ndash;4045",
+  "doi": "https://doi.org/10.1063/1.123255",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 1998,
+  "authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman, J. M. Martinis",
+  "title": "Thermal-response time of superconducting transition-edge microcalorimeters",
+  "venue": "<em>Journal of Applied Physics</em>, 83(8), 3978&ndash;3985",
+  "doi": "https://doi.org/10.1063/1.367153",
+  "tag": "J. Appl. Phys."
+ },
+ {
+  "year": 1997,
+  "authors": "D. A. Wollman, K. D. Irwin, G. C. Hilton, L. L. Dulcie, D. E. Newbury, J. M. Martinis",
+  "title": "High-resolution, energy-dispersive microcalorimeter spectrometer for X-ray microanalysis",
+  "venue": "<em>Journal of Microscopy</em>, 188(3), 196&ndash;223",
+  "doi": "https://doi.org/10.1046/j.1365-2818.1997.2670824.x",
+  "tag": "J. Microsc."
+ },
+ {
+  "year": 1996,
+  "authors": "K. D. Irwin, G. C. Hilton, D. A. Wollman, J. M. Martinis",
+  "title": "X-ray detection using a superconducting transition-edge sensor microcalorimeter with electrothermal feedback",
+  "venue": "<em>Applied Physics Letters</em>, 69(13), 1945&ndash;1947",
+  "doi": "https://doi.org/10.1063/1.117630",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 1995,
+  "authors": "K. D. Irwin",
+  "title": "An application of electrothermal feedback for high-resolution cryogenic particle-detection",
+  "venue": "<em>Applied Physics Letters</em>, 66(15), 1998&ndash;2000",
+  "doi": "https://doi.org/10.1063/1.113674",
+  "tag": "Appl. Phys. Lett."
+ },
+ {
+  "year": 1995,
+  "authors": "K. D. Irwin, S. W. Nam, B. Cabrera, B. Chugg, B. A. Young",
+  "title": "A quasi-particle-trap-assisted transition-edge sensor for phonon-mediated particle-detection",
+  "venue": "<em>Review of Scientific Instruments</em>, 66(11), 5322&ndash;5326",
+  "doi": "https://doi.org/10.1063/1.1146105",
+  "tag": "Rev. Sci. Instrum."
  }
 ]
